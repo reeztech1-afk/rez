@@ -34,6 +34,7 @@
 - `tools/new_leads_2026-11-29.csv` — shareable CSV of unsent queue (200 rows, 2026-11-29).
 - `tools/us_business_pool_1500.csv` — bonus pool: 1,500 US businesses with email+phone (not all Shopify; process before use).
 - `tools/signature_nico.html` — verbatim signature card.
+- `mcp_server.py` + `README_MCP.md` — MCP server exposing the flow as tools (queue, send, sweep, ad research, add leads, suppression, Higgsfield passthrough, commit/push).
 - `state/` — durable copies of sandbox state: master CSV, bounce log, replies log, SB7 template, verify_email.py, gateway helper (gw.py), harvest/processing scripts.
 - `.github/workflows/cold_sender.yml` — cron 14:00 + 20:00 UTC (9AM + 3PM NY). Commit step hardened: `git pull --rebase` + retry push (after a push conflict once lost a send log).
 - `.github/workflows/lead_replies.yml` — every 6h.
@@ -106,6 +107,7 @@ Processing pipeline (proven): fetch dataset → dedupe (queue + cold_sent_log + 
 | Ad-research (Bot 3) | BUILT, GREEN (local smoke test: 7/10 transcripts, 2 concepts) | manual-trigger only, user clicks Run workflow (Ad Research Bot); runner IPs may hit YouTube 429s (bot degrades to NO_TRANSCRIPT rows) | — spec in §10 |
 | YouTube portfolio (Bot 1) | spec'd | blocked on user's Composio YouTube MCP setup |
 | Goodnow Pages workflow | fails until user enables GitHub Pages once in repo settings | — |
+| MCP server (`mcp_server.py`) | BUILT, GREEN (stdio handshake + tools verified locally) | runs client-side; see README_MCP.md |
 
 ## 10. Next Task Queue (priority order)
 
