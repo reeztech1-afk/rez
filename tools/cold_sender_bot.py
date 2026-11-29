@@ -26,9 +26,9 @@ MAILBOXES = ["gmail_cred11788539", "irebamiwaree", "shopify"]
 PER_MAILBOX_CAP = 170
 HARD_CEILING = 500
 # User-approved one-day pushes past the ramp (date -> total cap).
-# 2026-11-29: 300 total, 100 per mailbox (queue holds 299, so it drains the queue).
-DAILY_OVERRIDES = {"2026-11-29": 300}
-PER_MAILBOX_OVERRIDES = {"2026-11-29": 100}
+# 2026-11-29: user approved clearing all 83 purged-queue leads today (369 total).
+DAILY_OVERRIDES = {"2026-11-29": 400}
+PER_MAILBOX_OVERRIDES = {}
 RAMP_START = 40
 RAMP_STEP = 60
 RAMP_START_DATE = "2026-11-29"
