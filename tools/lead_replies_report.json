@@ -1,7 +1,27 @@
 {
- "run": "2026-11-29 15:21 UTC",
+ "run": "2026-11-29 17:12 UTC",
  "bounces": {
   "PERMANENT": [
+   {
+    "addr": "?",
+    "kind": "PERMANENT",
+    "detail": "Message blocked Your message to symcnyc@siddhayoganyc.org has been blocked. See technical details below for more informa"
+   },
+   {
+    "addr": "hello@onyxpilates.com",
+    "kind": "PERMANENT",
+    "detail": "550 5.1.1 address not found"
+   },
+   {
+    "addr": "memberships@rephormpilates.com",
+    "kind": "PERMANENT",
+    "detail": "550 5.1.1 address not found"
+   },
+   {
+    "addr": "contact@yogasix.com",
+    "kind": "PERMANENT",
+    "detail": "550 5.1.1 address not found"
+   },
    {
     "addr": "samuel@byforgo.com",
     "kind": "PERMANENT",
@@ -48,6 +68,33 @@
  },
  "replies": [
   {
+   "thread": "1a22848a3ba47e20",
+   "msg": "1a22848a3ba47e20",
+   "from": "Tori.Trexler@corepoweryoga.com",
+   "tag": "HUMAN",
+   "subject": "Automatic reply: A video idea for CorePower Yoga - Tribeca",
+   "date": "2026-11-29T17:09:36+00:00",
+   "snippet": "Thank you for your message! I am no longer with CorePower Yoga and have transitioned out of my role. For any studio-related questions or assistance, please reac"
+  },
+  {
+   "thread": "1a2283d4c7757ef4",
+   "msg": "1a2283d7226023a2",
+   "from": "support@aloyoga.com",
+   "tag": "HUMAN",
+   "subject": "Re: A video idea for ALO",
+   "date": "2026-11-29T16:57:25+00:00",
+   "snippet": "Hi there, Thanks for emailing ALO! We&#39;ve received your message and look forward to answering your questions. Your inquiry is important to us and we will get"
+  },
+  {
+   "thread": "1a2283b6e095cd4f",
+   "msg": "1a2283bdae1bc962",
+   "from": "support@blackbird.xyz",
+   "tag": "HUMAN",
+   "subject": "Re: A video idea for Fyra Yoga",
+   "date": "2026-11-29T16:55:40+00:00",
+   "snippet": "Thanks for reaching out to Blackbird Support! We&#39;ve received your request. We&#39;re seeing higher volume right now, so replies may take a little longer, bu"
+  },
+  {
    "thread": "1a2256beb194b742",
    "msg": "1a2256bf0d707bc6",
    "from": "info@goodnowfarms.com",
@@ -55,15 +102,6 @@
    "subject": "Re: A video for Goodnow's single origin story",
    "date": "2026-11-28T22:49:20-05:00",
    "snippet": "Hi and thanks for reaching out to us! This is an automated response. Since we&#39;re very small and most of our time is spent making chocolate, so it may take u"
-  },
-  {
-   "thread": "1a217d567fedc6ee",
-   "msg": "1a22282c89502251",
-   "from": "support@avlaboratories.com",
-   "tag": "HUMAN",
-   "subject": "Re: A Christmas video for AV Laboratories' 28-day promise",
-   "date": "2026-11-28T14:15:23+00:00",
-   "snippet": "Hi Irebami, Thank you for reaching out and sharing your creative concept with us. However, when it comes to before-and-after content, we prefer to showcase real"
   },
   {
    "thread": "1a1f60b063506d10",
@@ -118,6 +156,15 @@
    "subject": "RE: A Christmas video for Sue Phillips' bespoke scent story",
    "date": "2026-11-28T16:44:43+00:00",
    "snippet": "That&#39;s fine Thankyou! Look forward to seeing them Please explain who you are and what you do THanks Scentfully, Sue From: Irebami Wareez &lt;nicostudiogloba"
+  },
+  {
+   "thread": "1a217d567fedc6ee",
+   "msg": "1a22282c89502251",
+   "from": "support@avlaboratories.com",
+   "tag": "HUMAN",
+   "subject": "Re: A Christmas video for AV Laboratories' 28-day promise",
+   "date": "2026-11-28T14:15:23+00:00",
+   "snippet": "Hi Irebami, Thank you for reaching out and sharing your creative concept with us. However, when it comes to before-and-after content, we prefer to showcase real"
   }
  ]
 }
