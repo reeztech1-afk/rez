@@ -26,7 +26,7 @@
 ## 3. Repository Layout (branch `vibe/higgsfield-driver-a4cc2b`)
 
 - `tools/cold_sender_bot.py` — Cold Sender v2. Rotates 3 mailboxes, daily cap ramp, dedupe vs `tools/cold_sent_log.csv`, suppression check, sanitize, per-lead try/except (SKIPPED_BAD_CHAR / SKIPPED_ERROR), logs SUPPRESSED. Key constants: `MAILBOXES=["gmail_cred11788539","irebamiwaree","shopify"]`, `PER_MAILBOX_CAP=170`, `HARD_CEILING=500`, `RAMP_START=40`, `RAMP_STEP=60`, `RAMP_START_DATE="2026-11-29"`, `DAILY_OVERRIDES={"2026-11-29":300}`, `PER_MAILBOX_OVERRIDES={"2026-11-29":100}` (these two expire automatically).
-- `tools/apify_leads.json` — THE SEND QUEUE. Leads: {name, site, email, category, city}. New leads are prepended (sender works front to back).
+- `tools/apify_leads.json` — THE SEND QUEUE. Leads: {name, site, email, category, city}. New leads are prepended (sender works front to back). **Purged 2026-11-29: 480 → 83** (fresh states only + Shopify/Woo only, per §1); the 397 removed leads live in `tools/archived_old_queue.json` and must not be reloaded.
 - `tools/cold_sent_log.csv` — dedupe basis + daily counter. Row: [utc_time, email, brand, status, gateway_ref, mailbox].
 - `tools/suppression_list.json` — {emails: [...], domains: [...]}.
 - `tools/lead_replies_bot.py` — replies/bounces watcher (GREEN, run 46279435933+). Classifies mailer-daemon bounces, tags human vs auto replies, sets temp-delay rechecks. Writes `tools/lead_replies_report.json`.
@@ -110,6 +110,7 @@ Processing pipeline (proven): fetch dataset → dedupe (queue + cold_sent_log + 
 ## 10. Next Task Queue (priority order)
 
 1. ~~Ad-research bot script~~ **DONE 2026-11-29**: `tools/ad_research_bot.py` + manual-trigger `.github/workflows/ad_research.yml`. yt-dlp flat search, youtube-transcript-api transcripts (fallback: yt-dlp auto-subs json3, needs curl_cffi for impersonation), first-15s hook types, scene beats, CTAs, pacing, output `tools/ad_research_report.json` + SB7 Level B six-beat concepts. Tune queries via AD_QUERIES env.
+1b. **Queue purged 2026-11-29** (user-approved): old pre-pivot leads incl. banned states removed; 83 unsent fresh-state Shopify/Woo leads remain, roughly one day at cap 100. Top-up or new harvest needed urgently.
 2. **Lead supply** — process `tools/us_business_pool_1500.csv` if the user wants; otherwise wait for Apify credit reset (~Dec 29) or user top-up ($5 → ~1,600 leads via apivault, exact input in §6).
 3. **Sue price reveal** (needs user's figure) → build reveal: anchor, inclusions (3 scored videos ready to post), free-rebuild guarantee, deadline.
 4. Temp-delay rechecks + day-3 follow-ups (Dec 1–2) via replies bot output.
