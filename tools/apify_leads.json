@@ -1,1 +1,744 @@
-[]
+[
+ {
+  "name": "Warrior Bridge",
+  "site": "http://www.warriorbridge.com/",
+  "email": "user@domain.com",
+  "category": "Yoga studio, Aikido school",
+  "city": "250 Front St, New York, NY 10038"
+ },
+ {
+  "name": "Indigo Tribe Yoga",
+  "site": "https://indigotribeyoga.com/",
+  "email": "info@indigotribeyoga.com",
+  "category": "Yoga studio, Meditation center",
+  "city": "East Building, 160 Broadway 7th floor, New York, NY 10038"
+ },
+ {
+  "name": "ID Hot Yoga Lower East Side",
+  "site": "https://idhotyoga.com/",
+  "email": "info@idhotyoga.com",
+  "category": "Yoga studio",
+  "city": "172 Allen St Fl 2, New York, NY 10002"
+ },
+ {
+  "name": "Puppy Sphere | Puppy Yoga (Lower Manhattan)",
+  "site": "https://thepuppysphere.com/",
+  "email": "info@doggos.ca",
+  "category": "Yoga studio",
+  "city": "133 Beekman St, New York, NY 10038"
+ },
+ {
+  "name": "VERAYOGA",
+  "site": "http://www.verayoga.com/",
+  "email": "frontdesk@verayoga.com",
+  "category": "Yoga studio",
+  "city": "406 Broadway 3rd level, New York, NY 10013"
+ },
+ {
+  "name": "Alma Yoga & Wellness Studio",
+  "site": "https://www.almayoganyc.com/",
+  "email": "almayoganyc@gmail.com",
+  "category": "Yoga studio, Fitness center",
+  "city": "68 W 39th St 5th FL, New York, NY 10018"
+ },
+ {
+  "name": "The Yoga Common NYC",
+  "site": "http://yogacommonstudio.com/",
+  "email": "hello@yogacommonstudio.com",
+  "category": "Yoga studio",
+  "city": "322 E 39th St, New York, NY 10016"
+ },
+ {
+  "name": "Yoga Space LIC",
+  "site": "https://www.yogaspace.nyc/",
+  "email": "hi@yogaspace.nyc",
+  "category": "Yoga studio, Pilates studio",
+  "city": "21-25 44th Ave, Queens, NY 11101"
+ },
+ {
+  "name": "The Studio",
+  "site": "http://thestudio.yoga/",
+  "email": "info@thestudio.yoga",
+  "category": "Yoga studio",
+  "city": "302 Bowery 2nd floor, New York, NY 10012"
+ },
+ {
+  "name": "St. Marks Yoga",
+  "site": "http://www.stmarksyoga.com/",
+  "email": "info@stmarksyoga.com",
+  "category": "Yoga studio",
+  "city": "12 St Marks Pl, New York, NY 10003"
+ },
+ {
+  "name": "Integral Yoga Institute",
+  "site": "https://iyiny.org/",
+  "email": "info@iyiny.org",
+  "category": "Yoga studio, Ashram",
+  "city": "227 W 13th St, New York, NY 10011"
+ },
+ {
+  "name": "Om Factory NYC",
+  "site": "http://www.omfactory.yoga/",
+  "email": "info@omfactory.yoga",
+  "category": "Yoga studio",
+  "city": "873 Broadway #202, New York, NY 10003"
+ },
+ {
+  "name": "Iyengar Yoga Institute of New York",
+  "site": "http://www.iyengarnyc.org/",
+  "email": "info@iyengarnyc.org",
+  "category": "Yoga studio",
+  "city": "150 W 22nd St 2nd Fl, New York, NY 10011"
+ },
+ {
+  "name": "Inner Diamond Studio",
+  "site": "https://innerdiamondstudio.com/",
+  "email": "innerdiamondyoga@gmail.com",
+  "category": "Yoga studio, Event venue",
+  "city": "300 W 38th St #2F, New York, NY 10018"
+ },
+ {
+  "name": "The Puppy Yoga Center",
+  "site": "http://www.thepuppyyogacenter.com/",
+  "email": "info@4pawspuppyyoga.ca",
+  "category": "Yoga studio, Entertainment agency",
+  "city": "1535 Broadway, New York, NY 10036"
+ },
+ {
+  "name": "ISHTA Yoga",
+  "site": "https://ishtayoga.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp_listing",
+  "email": "info@ishtayoga.com",
+  "category": "Yoga studio, Spa",
+  "city": "816 Broadway, New York, NY 10003"
+ },
+ {
+  "name": "Yoga Spa Lounge1881",
+  "site": "https://www.yogaspa.nyc/",
+  "email": "lounge1881@gmail.com",
+  "category": "Yoga studio, Facial spa",
+  "city": "226 E 54th St 7th floor, New York, NY 10022"
+ },
+ {
+  "name": "Puppy Yoga USA",
+  "site": "https://puppyyogaus.com/",
+  "email": "help@puppyyogaus.com",
+  "category": "Yoga studio",
+  "city": "435 5th Ave Fl 6, New York, NY 10016"
+ },
+ {
+  "name": "Hot 8 Yoga",
+  "site": "https://www.hot8yoga.com/",
+  "email": "info@hot8yoga.com",
+  "category": "Yoga studio",
+  "city": "57 Court St, Brooklyn, NY 11201"
+ },
+ {
+  "name": "Chinatown Yoga Inc",
+  "site": "https://www.chinatownyoga.biz/",
+  "email": "chinatownyoga2025@gmail.com",
+  "category": "Wellness center",
+  "city": "11 Mott St Apt 2F, New York, NY 10013"
+ },
+ {
+  "name": "Spirit Lab Studio",
+  "site": "https://spiritlabyoga.com/",
+  "email": "info@spiritlabyoga.com",
+  "category": "Yoga studio",
+  "city": "54 W 39th St 5th Floor, New York, NY 10018"
+ },
+ {
+  "name": "Samamkaya Yoga Back Care & Scoliosis Collective",
+  "site": "http://www.samamkayabackcare.com/",
+  "email": "info@samamkayabackcare.com",
+  "category": "Yoga studio",
+  "city": "119 W 23rd St #406, New York, NY 10011"
+ },
+ {
+  "name": "Aura Yoga + Pilates Studio | Upper West Side",
+  "site": "https://www.aurastudionyc.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp&utm_content=website_button",
+  "email": "hello@aurastudionyc.com",
+  "category": "Yoga studio, Meditation center",
+  "city": "239 W 72nd St 2 Floor, New York, NY 10023"
+ },
+ {
+  "name": "S\u014dl City Yoga",
+  "site": "https://www.solcityyoga.com/",
+  "email": "info@solcityyoga.com",
+  "category": "Yoga studio, Yoga instructor",
+  "city": "1601 Broadway, New York, NY 10018"
+ },
+ {
+  "name": "Tangerine Yoga",
+  "site": "https://tangerine.yoga/",
+  "email": "hello@tangerine.yoga",
+  "category": "Yoga studio",
+  "city": "225 Schermerhorn St, Brooklyn, NY 11201"
+ },
+ {
+  "name": "Heatwise",
+  "site": "https://www.heatwise-studio.com/",
+  "email": "info@heatwise-studio.com",
+  "category": "Yoga studio",
+  "city": "274 Bowery, New York, NY 10012"
+ },
+ {
+  "name": "Kal\u0101 Yoga",
+  "site": "https://kalayogabk.com/",
+  "email": "info@kalayogabk.com",
+  "category": "Yoga studio",
+  "city": "783 Driggs Ave, Brooklyn, NY 11211"
+ },
+ {
+  "name": "Broome Street Yoga",
+  "site": "https://eddiestern.com/",
+  "email": "yoga@eddiestern.com",
+  "category": "Yoga studio",
+  "city": "430 Broome St, New York, NY 10013"
+ },
+ {
+  "name": "The Class",
+  "site": "http://www.theclass.com/",
+  "email": "info@theclass.com",
+  "category": "Fitness center, Wellness center",
+  "city": "22 Park Pl 3rd Floor, New York, NY 10007"
+ },
+ {
+  "name": "Rise Room NYC",
+  "site": "http://riseroomnyc.com/",
+  "email": "info@riseroomnyc.com",
+  "category": "Yoga studio, Pilates studio",
+  "city": "358 7th Ave 4th Floor, New York, NY 10001"
+ },
+ {
+  "name": "Move How You Feel",
+  "site": "http://movehowyoufeel.com/",
+  "email": "hi@mystore.com",
+  "category": "Yoga studio",
+  "city": "222 E 34th St Studio #14, New York, NY 10016"
+ },
+ {
+  "name": "Ofrenda Yoga Studio",
+  "site": "https://www.ofrendayoga.com/",
+  "email": "info@ofrendayogastudio.com",
+  "category": "Yoga studio",
+  "city": "210 E 111th St, New York, NY 10029"
+ },
+ {
+  "name": "bod\u0113 nyc Upper East Side",
+  "site": "http://bodenyc.com/",
+  "email": "press@bodenyc.com",
+  "category": "Yoga studio",
+  "city": "173 E 83rd St, New York, NY 10028"
+ },
+ {
+  "name": "The Block: Neighborhood Yoga Studio & Cafe",
+  "site": "https://www.theblockyoga.com/",
+  "email": "hello@theblockyoga.com",
+  "category": "Yoga studio",
+  "city": "152 Manhattan Ave, Brooklyn, NY 11206"
+ },
+ {
+  "name": "Heidi's Yoga For All",
+  "site": "https://www.heidisyogaforall.com/",
+  "email": "heidi@heidisyogaforall.com",
+  "category": "Yoga studio, Meditation center",
+  "city": "2744 Broadway, New York, NY 10025"
+ },
+ {
+  "name": "Sahaja Yoga Meditation - NYC",
+  "site": "https://www.sahajayoganewyork.org/",
+  "email": "sahajayogatristate@gmail.com",
+  "category": "Meditation center",
+  "city": "34 W 15th St, New York, NY 10011"
+ },
+ {
+  "name": "World Yoga Center",
+  "site": "http://worldyogacenter.com/",
+  "email": "worldyogacenter@gmail.com",
+  "category": "Yoga studio",
+  "city": "265 W 72nd St, New York, NY 10023"
+ },
+ {
+  "name": "Fyra Yoga",
+  "site": "https://fyrayoga.com/",
+  "email": "support@blackbird.xyz",
+  "category": "Yoga studio, Pilates studio",
+  "city": "109 Metropolitan Ave, Brooklyn, NY 11249"
+ },
+ {
+  "name": "STILL STUDIO NYC",
+  "site": "https://www.stillnyc.us/",
+  "email": "hello@stillnyc.us",
+  "category": "Massage therapist, Martial arts club",
+  "city": "83 Canal St Ste 506, New York, NY 10002"
+ },
+ {
+  "name": "Yoga on Lex",
+  "site": "https://yogaonlex.com/",
+  "email": "info@yogaonlex.com",
+  "category": "Yoga studio",
+  "city": "965 Lexington Ave #2, New York, NY 10021"
+ },
+ {
+  "name": "YO BK - Williamsburg",
+  "site": "http://www.yo-bk.com/",
+  "email": "info@yo-bk.com",
+  "category": "Yoga studio, Bikram yoga studio",
+  "city": "20 Broadway #108, Brooklyn, NY 11249"
+ },
+ {
+  "name": "YOGASMOGA",
+  "site": "http://yogasmoga.com/",
+  "email": "micah@micahrich.com",
+  "category": "Corporate office, Clothing supplier",
+  "city": "15 Broad St, New York, NY 10005"
+ },
+ {
+  "name": "Lucent Yoga",
+  "site": "http://www.lucentyoga.com/",
+  "email": "hello@lucentyoga.com",
+  "category": "Yoga studio",
+  "city": "172 Norman Ave, Brooklyn, NY 11222"
+ },
+ {
+  "name": "Noir Yoga",
+  "site": "http://www.noiryogabk.com/",
+  "email": "info@noiryogabk.com",
+  "category": "Yoga studio",
+  "city": "109 Ralph Ave, Brooklyn, NY 11221"
+ },
+ {
+  "name": "Life Time",
+  "site": "https://www.lifetime.life/locations/ny/one-wall-street.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club",
+  "email": "onewallstreet@ltfinc.onmicrosoft.com",
+  "category": "Yoga studio, Athletic club",
+  "city": "29 New St, New York, NY 10005"
+ },
+ {
+  "name": "YogaSix West New York",
+  "site": "https://www.yogasix.com/",
+  "email": "contact@yogasix.com",
+  "category": "Yoga studio, Fitness center",
+  "city": "45 Riverwalk Pl Unit 3, West New York, NJ 07093"
+ },
+ {
+  "name": "Love Child Yoga",
+  "site": "http://www.lovechildyoga.com/",
+  "email": "info@lovechildyoga.com",
+  "category": "Yoga studio, Childbirth class",
+  "city": "Gate code 1162, 9 Patchin Pl #1, New York, NY 10011"
+ },
+ {
+  "name": "2B Studios",
+  "site": "http://2bstudios.org/",
+  "email": "stuart@mmxnyc.com",
+  "category": "Yoga studio",
+  "city": "51 W 14th St, New York, NY 10011"
+ },
+ {
+  "name": "Dou Yoga",
+  "site": "http://www.dou-yoga.com/",
+  "email": "info@dou-yoga.com",
+  "category": "Yoga studio, Pilates studio",
+  "city": "281 Greene Ave, Brooklyn, NY 11238"
+ },
+ {
+  "name": "ALO",
+  "site": "https://www.aloyoga.com/?utm_source=extnet&utm_medium=yext",
+  "email": "support@aloyoga.com",
+  "category": "Clothing store",
+  "city": "96 Spring St, New York, NY 10012"
+ },
+ {
+  "name": "Harlem Yoga Studio",
+  "site": "http://www.harlemyogastudio.com/",
+  "email": "info@harlemyogastudio.com",
+  "category": "Yoga studio, Meditation instructor",
+  "city": "44 W 125th St 3rd Floor, New York, NY 10027"
+ },
+ {
+  "name": "Om City Yoga",
+  "site": "http://omcityyoga.com/",
+  "email": "info@omcityyoga.com",
+  "category": "Yoga studio",
+  "city": "1551 2nd Ave #3, New York, NY 10028"
+ },
+ {
+  "name": "Upper West Side Yoga and Wellness",
+  "site": "https://www.uwsyoga.com/",
+  "email": "info@uwsyoga.com",
+  "category": "Yoga studio, Meditation instructor",
+  "city": "75B W 85th St, New York, NY 10024"
+ },
+ {
+  "name": "Body & Brain Yoga Tai Chi",
+  "site": "https://www.bodynbrain.com/locations/new-york/manhattan",
+  "email": "manhattan@bodynbrain.com",
+  "category": "Yoga studio, Meditation center",
+  "city": "830 6th Ave Fl 3, New York, NY 10001"
+ },
+ {
+  "name": "Ray of Bliss Yoga + Wellness",
+  "site": "http://www.rayofbliss.org/",
+  "email": "info@rayofbliss.org",
+  "category": "Yoga studio, Coaching center",
+  "city": "42-01 Crescent St, Long Island City, NY 11101"
+ },
+ {
+  "name": "Leela Flow Studio",
+  "site": "https://www.leelaflowstudio.com/",
+  "email": "info@leelaflowstudio.com",
+  "category": "Yoga studio",
+  "city": "400 38th St #405, Union City, NJ 07087"
+ },
+ {
+  "name": "NY Loves Yoga",
+  "site": "http://www.nylovesyoga.com/",
+  "email": "info@nylovesyoga.com",
+  "category": "Yoga studio",
+  "city": "Level, 140 W 83rd St, New York, NY 10024"
+ },
+ {
+  "name": "Sanctuary NYC Retreats",
+  "site": "http://sanctuarynycretreats.com/",
+  "email": "info@sanctuarynycretreats.com",
+  "category": "Retreat center",
+  "city": "196A Stanton St, New York, NY 10002"
+ },
+ {
+  "name": "CompleteBody Financial District",
+  "site": "https://www.completebody.com/completebody-financial-district/",
+  "email": "info@completebody.com",
+  "category": "Fitness center, Gym",
+  "city": "10 Hanover Square, New York, NY 10005"
+ },
+ {
+  "name": "Active Studios NYC",
+  "site": "https://www.activestudiosnyc.com/",
+  "email": "bill@activestudiosnyc.com",
+  "category": "Yoga studio, Chess instructor",
+  "city": "1521 York Ave, New York, NY 10028"
+ },
+ {
+  "name": "Everyone Yoga",
+  "site": "https://everyoneyoga.nyc/",
+  "email": "hello@everyoneyoga.nyc",
+  "category": "Yoga studio",
+  "city": "9-22 Onderdonk Ave, Ridgewood, NY 11385"
+ },
+ {
+  "name": "YUG Wellness",
+  "site": "http://yugwellness.com/",
+  "email": "angie@yugwellness.com",
+  "category": "Yoga studio, Meditation instructor",
+  "city": "38-01 23rd Ave #201, Astoria, NY 11105"
+ },
+ {
+  "name": "YogaNorma",
+  "site": "http://yoganorma.com/",
+  "email": "norma@yoganorma.com",
+  "category": "Yoga studio, Yoga instructor",
+  "city": "Manhattan Ballet and Movement Center, 66 E 85th St, New York"
+ },
+ {
+  "name": "AntiGravity\u00ae LAB",
+  "site": "http://www.antigravitylab.com/",
+  "email": "info@antigravitylab.com",
+  "category": "Yoga studio, Aerial sports center",
+  "city": "265 W 37th St 11th Floor, Suite 1100, New York, NY 10018"
+ },
+ {
+  "name": "FlyFaceYogaNYC",
+  "site": "https://flyfaceyoganyc.com/",
+  "email": "info@flyfaceyoganyc.com",
+  "category": "Yoga studio, Yoga instructor",
+  "city": "1764 E 12th St, Brooklyn, NY 11229"
+ },
+ {
+  "name": "Yoga House New York",
+  "site": "https://www.yogahouse.org/",
+  "email": "yogahousenewyork@gmail.com",
+  "category": "Yoga studio, Fitness center",
+  "city": "Yoga House, 1504 Sheepshead Bay Rd #3rd-floor, Brooklyn, NY "
+ },
+ {
+  "name": "Yoga with Suzi",
+  "site": "http://www.yogawithsuzi.com/",
+  "email": "suzi@yogawithsuzi.com",
+  "category": "Yoga instructor, Physical fitness program",
+  "city": "350 E 77th St, New York, NY 10075"
+ },
+ {
+  "name": "Water and Rock Studio",
+  "site": "http://waterandrockstudio.com/",
+  "email": "waterandrock@waterandrockstudio.com",
+  "category": "Personal trainer, Martial arts school",
+  "city": "119 W 57th St Ste 212, New York, NY 10019"
+ },
+ {
+  "name": "NYLO Fitness",
+  "site": "http://nylo.fitness/",
+  "email": "info@nylo.fitness",
+  "category": "Fitness center",
+  "city": "279 Church St, New York, NY 10013"
+ },
+ {
+  "name": "The Yoga Room",
+  "site": "http://www.the-yoga-room.com/",
+  "email": "info@the-yoga-room.com",
+  "category": "Yoga studio, Physical fitness program",
+  "city": "38-01 35th Ave, Astoria, NY 11101"
+ },
+ {
+  "name": "Studio Pilates Chicago",
+  "site": "https://www.studiopilateschicago.com/",
+  "email": "hello@studiopilateschicago.com",
+  "category": "Pilates studio",
+  "city": "445 W Erie St #205, Chicago, IL 60654"
+ },
+ {
+  "name": "Bronzeville Pilates",
+  "site": "https://bronzevillepilates.com/",
+  "email": "paulap@bronzevillepilates.com",
+  "category": "Pilates studio",
+  "city": "4657 S Drexel Blvd, Chicago, IL 60653"
+ },
+ {
+  "name": "ReForm Pilates",
+  "site": "https://www.reformpilateschicago.com/",
+  "email": "info@reformpilateschicago.com",
+  "category": "Pilates studio",
+  "city": "2819 N Lincoln Ave, Chicago, IL 60657"
+ },
+ {
+  "name": "Rephorm",
+  "site": "https://www.rephormpilates.com/",
+  "email": "memberships@rephormpilates.com",
+  "category": "Pilates studio",
+  "city": "9915 S Walden Pkwy, Chicago, IL 60643"
+ },
+ {
+  "name": "Pilatesville Lincoln Park",
+  "site": "https://www.pilatesville.com/",
+  "email": "info@pilatesville.com",
+  "category": "Pilates studio",
+  "city": "1617 N Clybourn Ave, Chicago, IL 60614"
+ },
+ {
+  "name": "Reform Studios",
+  "site": "https://reformstudiospilates.com/",
+  "email": "streeterville@reformstudios.co",
+  "category": "Pilates studio",
+  "city": "Next to Egg Harbor, 228 E Illinois St Upper Illinois, 228 E "
+ },
+ {
+  "name": "Lincoln Park Pilates & Events",
+  "site": "https://lincolnparkeastpilates.zoca.com/?utm_source=googlemaps&utm_medium=googlemaps&utm_campaign=googlemaps",
+  "email": "info@lincolnparkpilates.com",
+  "category": "Pilates studio, Spa",
+  "city": "2105 N Southport Ave #200, Chicago, IL 60614"
+ },
+ {
+  "name": "STRONG Pilates Lakeview Chicago",
+  "site": "https://strongpilates.co/location/lakeview/",
+  "email": "lakeview@strongpilates.co",
+  "category": "Pilates studio, Fitness center",
+  "city": "3730 N Southport Ave, Chicago, IL 60613"
+ },
+ {
+  "name": "Studio West Pilates",
+  "site": "https://www.studio-west-pilates.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=2307993175974911281",
+  "email": "hello@studio-west-pilates.com",
+  "category": "Pilates studio",
+  "city": "2107 W Caton St, Chicago, IL 60647"
+ },
+ {
+  "name": "Pilates Center of Chicago",
+  "site": "http://www.pilatescenterofchicago.com/",
+  "email": "info@indiantypefoundry.com",
+  "category": "Pilates studio",
+  "city": "4001 N Ravenswood Ave #404, Chicago, IL 60613"
+ },
+ {
+  "name": "Powell Pilates Chicago",
+  "site": "https://powellpilateschicago.com/",
+  "email": "example@mysite.com",
+  "category": "Pilates studio",
+  "city": "4357 N Lincoln Ave, Chicago, IL 60618"
+ },
+ {
+  "name": "Performers Club West Town",
+  "site": "https://performerspilates.com/",
+  "email": "ap@performerspilates.com",
+  "category": "Pilates studio",
+  "city": "2210 W Chicago Ave #1w, Chicago, IL 60622"
+ },
+ {
+  "name": "Le Movement",
+  "site": "https://www.lemovementstudio.com/",
+  "email": "hello@lemovementstudio.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "937 W Randolph St #3e, Chicago, IL 60607"
+ },
+ {
+  "name": "Vinyl Pilates",
+  "site": "https://vinylpilates.com/",
+  "email": "admin@vinylpilates.com",
+  "category": "Pilates studio",
+  "city": "2753 W Fullerton Ave, Chicago, IL 60647"
+ },
+ {
+  "name": "BODYBAR Pilates - Fulton Market",
+  "site": "https://bodybarpilates.com/studios/fulton-market/",
+  "email": "fultonmarket@bodybarpilates.com",
+  "category": "Pilates studio",
+  "city": "1035 W Lake St #100A, Chicago, IL 60607"
+ },
+ {
+  "name": "Reflections Yoga Online",
+  "site": "http://www.reflectionsyoga.com/",
+  "email": "info@paulatursi.com",
+  "category": "Yoga studio",
+  "city": "32 Union Sq E, New York, NY 10010"
+ },
+ {
+  "name": "Love Body Yoga",
+  "site": "https://lovebodyyoga.com/",
+  "email": "team@latofonts.com",
+  "category": "Yoga studio",
+  "city": "346 E 20th St, New York, NY 10003"
+ },
+ {
+  "name": "Leading Yoga - Virtual Yoga Studio",
+  "site": "http://www.leadingyoga.com/",
+  "email": "admin@leadingyoga.com",
+  "category": "Yoga studio",
+  "city": "24 5th Ave, New York, NY 10011"
+ },
+ {
+  "name": "Living Yoga",
+  "site": "https://mylivingyoga.com/",
+  "email": "info@mylivingyoga.com",
+  "category": "Yoga studio",
+  "city": "108-01 Queens Blvd Ste 201, Forest Hills, NY 11375"
+ },
+ {
+  "name": "JETSET Pilates - Gold Coast",
+  "site": "https://jetsetpilates.com/il/gold-coast/",
+  "email": "goldcoast@jetsetpilates.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "12 W Maple St 3rd Floor, Chicago, IL 60610"
+ },
+ {
+  "name": "Restore Pilates Chicago",
+  "site": "http://www.restorepilateschicago.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=1119664285894380512",
+  "email": "info@mysite.com",
+  "category": "Pilates studio",
+  "city": "4845 N Damen Ave, Chicago, IL 60625"
+ },
+ {
+  "name": "BODYBAR Pilates - Wicker Park",
+  "site": "https://bodybarpilates.com/studios/wickerpark/",
+  "email": "wickerpark@bodybarpilates.com",
+  "category": "Pilates studio",
+  "city": "1474 N Milwaukee Ave, Chicago, IL 60622"
+ },
+ {
+  "name": "BODYROK West Loop",
+  "site": "https://bodyrok.com/studio/west_loop/",
+  "email": "info@bodyrok.com",
+  "category": "Pilates studio",
+  "city": "185 N Halsted St, Chicago, IL 60661"
+ },
+ {
+  "name": "The Studio",
+  "site": "http://thestudioinbeverly.com/",
+  "email": "astigma@astigmatic.com",
+  "category": "Pilates studio",
+  "city": "9931 S Wood St, Chicago, IL 60643"
+ },
+ {
+  "name": "ONYX RIVER NORTH",
+  "site": "https://www.onyxpilates.com/rivernorth",
+  "email": "hello@onyxpilates.com",
+  "category": "Pilates studio",
+  "city": "102 W Chicago Ave, Chicago, IL 60654"
+ },
+ {
+  "name": "Amplified Pilates Center",
+  "site": "http://www.amplifiedpilates.com/",
+  "email": "info@amplifiedpilates.com",
+  "category": "Pilates studio",
+  "city": "314 W Institute Pl, Chicago, IL 60610"
+ },
+ {
+  "name": "SURFSET New York City",
+  "site": "http://www.surfsetnyc.com/",
+  "email": "aaron@surfsetnyc.com",
+  "category": "Yoga studio, Fitness center",
+  "city": "64 E 4th St 4th floor, New York, NY 10003"
+ },
+ {
+  "name": "Life Time",
+  "site": "https://www.lifetime.life/locations/ny/noho.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club",
+  "email": "noho@ltfinc.onmicrosoft.com",
+  "category": "Yoga studio, Athletic club",
+  "city": "62 Cooper Sq, New York, NY 10003"
+ },
+ {
+  "name": "Le Petit Studio NYC by Annie Venier",
+  "site": "http://lepetitstudionyc.com/",
+  "email": "lepetitstudioemail@gmail.com",
+  "category": "Pilates studio",
+  "city": "636 Broadway, New York, NY 10012"
+ },
+ {
+  "name": "SCULPT NEW YORK",
+  "site": "https://sculptnewyork.com/",
+  "email": "hello@sculptnewyork.com",
+  "category": "Pilates studio",
+  "city": "410 W 24th St, New York, NY 10011"
+ },
+ {
+  "name": "Siddha Yoga Meditation Center",
+  "site": "https://www.siddhayoganyc.org/",
+  "email": "symcnyc@siddhayoganyc.org",
+  "category": "Yoga studio",
+  "city": "230 W 29th St, New York, NY 10001"
+ },
+ {
+  "name": "Inner Space Yoga",
+  "site": "https://innerspaceyogastudio.com/?utm_source=google&utm_medium=gbp",
+  "email": "hello@innerspaceyogastudio.com",
+  "category": "Yoga studio, Hypnotherapy service",
+  "city": "3264 Johnson Ave, Bronx, NY 10463"
+ },
+ {
+  "name": "BellaVita: Fitness & Wellness",
+  "site": "http://bellavitaworld.com/",
+  "email": "info@bellavitaworld.com",
+  "category": "Yoga studio, After school program",
+  "city": "1216 Broadway, New York, NY 10001"
+ },
+ {
+  "name": "Kuva Yoga & Wellness | Private Yoga Instructor for Older Adults in NYC",
+  "site": "https://kuvayoganyc.com/",
+  "email": "rupali.kuva@gmail.com",
+  "category": "Yoga instructor, Service establishment",
+  "city": ""
+ },
+ {
+  "name": "Studio in the Heights",
+  "site": "http://studiointheheights.com/",
+  "email": "info@studiointheheights.com",
+  "category": "Yoga studio, Nutritionist",
+  "city": "617 W 181st St, New York, NY 10033"
+ },
+ {
+  "name": "Full Circle Pilates",
+  "site": "http://www.fullcirclechicago.com/",
+  "email": "info@fullcirclechicago.com",
+  "category": "Pilates studio",
+  "city": "1937 N Damen Ave, Chicago, IL 60647"
+ }
+]
