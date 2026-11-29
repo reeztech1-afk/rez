@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Goodnow Farms Chocolate | Single Origin Bean to Bar</title>
+<meta name="description" content="Award winning single origin chocolate, traced from one farm to one bar. Holiday gift sets, tasting flights, and wholesale worldwide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,600;9..144,900&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --choc-deep:#1a0f06;
+  --choc:#2a1a0a;
+  --choc-mid:#3b2609;
+  --gold:#d4a413;
+  --gold-soft:#eaaa00;
+  --cream:#f9f9f9;
+  --red:#9a2e37;
+  --teal:#108474;
+  --muted:#c9b8a3;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--choc-deep);color:var(--cream);font-family:'Inter',sans-serif;overflow-x:hidden}
+h1,h2,h3,.serif{font-family:'Fraunces',serif}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;
+  padding:18px 5vw;background:rgba(26,15,6,.82);backdrop-filter:blur(12px);border-bottom:1px solid rgba(212,164,19,.18)}
+.wordmark{font-family:'Fraunces',serif;font-weight:900;font-size:20px;letter-spacing:.06em;color:var(--cream)}
+.wordmark span{color:var(--gold)}
+nav .links{display:flex;gap:34px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+nav .links a{transition:color .25s}
+nav .links a:hover{color:var(--gold)}
+.nav-cta{background:var(--red);color:var(--cream);padding:10px 22px;border-radius:999px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;transition:transform .25s,background .25s}
+.nav-cta:hover{background:#b03a45;transform:translateY(-1px)}
+@media(max-width:760px){nav .links{display:none}}
+
+/* HERO */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+  position:relative;padding:120px 6vw 80px;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;pointer-events:none}
+.orb1{width:560px;height:560px;background:radial-gradient(circle,#5a3a12,transparent 70%);top:-160px;left:-120px;animation:drift 14s ease-in-out infinite alternate}
+.orb2{width:480px;height:480px;background:radial-gradient(circle,#9a2e3755,transparent 70%);bottom:-140px;right:-100px;animation:drift 18s ease-in-out infinite alternate-reverse}
+.orb3{width:380px;height:380px;background:radial-gradient(circle,#d4a41333,transparent 70%);top:30%;right:22%;animation:drift 11s ease-in-out infinite alternate}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(60px,40px) scale(1.12)}}
+.kicker{font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:26px;position:relative}
+.hero h1{font-size:clamp(44px,8.4vw,110px);font-weight:900;line-height:1.02;letter-spacing:-.01em;position:relative}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .attribution{margin-top:22px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);position:relative}
+.hero p.sub{max-width:640px;margin:34px auto 0;font-size:17px;line-height:1.75;color:var(--muted);font-weight:300;position:relative}
+.hero .cta-row{display:flex;gap:18px;margin-top:44px;position:relative;flex-wrap:wrap;justify-content:center}
+.btn{padding:16px 34px;border-radius:999px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;transition:transform .25s,box-shadow .25s}
+.btn-gold{background:var(--gold);color:var(--choc-deep)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 14px 40px rgba(212,164,19,.35)}
+.btn-ghost{border:1px solid rgba(249,249,249,.35);color:var(--cream)}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold)}
+.scroll-hint{position:absolute;bottom:28px;font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:rgba(249,249,249,.4);animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+
+/* MARQUEE */
+.marquee{border-top:1px solid rgba(212,164,19,.2);border-bottom:1px solid rgba(212,164,19,.2);overflow:hidden;padding:20px 0;background:var(--choc)}
+.marquee-track{display:flex;gap:64px;width:max-content;animation:scroll 34s linear infinite}
+.marquee-track span{font-family:'Fraunces',serif;font-size:20px;color:var(--muted);letter-spacing:.08em;white-space:nowrap}
+.marquee-track span b{color:var(--gold);font-weight:600}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* SECTIONS */
+section{padding:110px 6vw}
+.sec-label{font-size:12px;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.sec-title{font-size:clamp(32px,4.6vw,58px);font-weight:900;line-height:1.08;max-width:820px}
+.sec-title em{font-style:normal;color:var(--gold)}
+.sec-sub{max-width:640px;margin-top:22px;color:var(--muted);font-weight:300;font-size:16px;line-height:1.8}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2px;background:rgba(212,164,19,.16);margin-top:70px;border:1px solid rgba(212,164,19,.16)}
+.stat{background:var(--choc-deep);padding:44px 30px;text-align:center}
+.stat .n{font-family:'Fraunces',serif;font-size:52px;font-weight:900;color:var(--gold)}
+.stat .l{margin-top:10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+
+/* ORIGINS */
+.origin-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;margin-top:60px}
+.origin-card{border:1px solid rgba(212,164,19,.22);border-radius:18px;padding:34px 28px;background:linear-gradient(160deg,var(--choc),var(--choc-deep));transition:transform .35s,border-color .35s;position:relative;overflow:hidden}
+.origin-card:hover{transform:translateY(-6px);border-color:var(--gold)}
+.origin-card .country{font-family:'Fraunces',serif;font-size:26px;font-weight:900}
+.origin-card .farm{margin-top:6px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.origin-card .note{margin-top:16px;font-size:14px;line-height:1.7;color:var(--muted);font-weight:300}
+.origin-card .dot{position:absolute;top:24px;right:24px;width:10px;height:10px;border-radius:50%;background:var(--teal);box-shadow:0 0 14px var(--teal)}
+
+/* SHOP */
+.shop-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:26px;margin-top:60px}
+.product{border-radius:20px;overflow:hidden;background:var(--choc);border:1px solid rgba(249,249,249,.08);transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column}
+.product:hover{transform:translateY(-8px);box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.product .ph{background:#efe9df;aspect-ratio:1;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.product .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.product:hover .ph img{transform:scale(1.06)}
+.product .info{padding:24px 24px 28px;display:flex;flex-direction:column;gap:10px;flex:1}
+.badge{align-self:flex-start;font-size:10px;letter-spacing:.2em;text-transform:uppercase;background:rgba(212,164,19,.16);color:var(--gold);padding:6px 12px;border-radius:999px;font-weight:700}
+.badge.red{background:rgba(154,46,55,.24);color:#e08b93}
+.product h3{font-size:21px;font-weight:600;line-height:1.3}
+.product .desc{font-size:13.5px;color:var(--muted);line-height:1.65;font-weight:300;flex:1}
+.product .foot{display:flex;justify-content:space-between;align-items:center;margin-top:6px}
+.price{font-family:'Fraunces',serif;font-size:19px;color:var(--gold);font-weight:600}
+.shop-link{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);transition:color .25s}
+.shop-link:hover{color:var(--gold)}
+
+/* WORLD */
+.world{background:linear-gradient(180deg,var(--choc-deep),var(--choc) 50%,var(--choc-deep));text-align:center}
+.world .sec-title{margin:0 auto}
+.world .sec-sub{margin-left:auto;margin-right:auto}
+.world-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:64px;text-align:left}
+.world-card{border:1px solid rgba(212,164,19,.22);border-radius:18px;padding:34px 28px;background:rgba(249,249,249,.03);transition:border-color .3s,transform .3s}
+.world-card:hover{border-color:var(--gold);transform:translateY(-4px)}
+.world-card .ic{font-size:30px;margin-bottom:18px}
+.world-card h3{font-family:'Fraunces',serif;font-size:20px;font-weight:600;margin-bottom:10px}
+.world-card p{font-size:13.5px;color:var(--muted);line-height:1.7;font-weight:300}
+
+/* CTA BAND */
+.cta-band{text-align:center;padding:130px 6vw;position:relative;overflow:hidden}
+.cta-band h2{font-size:clamp(34px,5.6vw,72px);font-weight:900;line-height:1.05}
+.cta-band h2 em{font-style:normal;color:var(--gold)}
+.cta-band p{max-width:560px;margin:26px auto 0;color:var(--muted);font-weight:300;line-height:1.8}
+
+/* FOOTER */
+footer{border-top:1px solid rgba(212,164,19,.18);padding:44px 6vw;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .muted{font-size:12px;color:rgba(249,249,249,.4);letter-spacing:.06em}
+footer .links{display:flex;gap:26px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+footer .links a:hover{color:var(--gold)}
+
+/* CONCEPT BADGE */
+.concept-badge{position:fixed;bottom:18px;right:18px;z-index:60;background:rgba(26,15,6,.92);border:1px solid rgba(212,164,19,.5);
+  color:var(--gold);font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;padding:9px 16px;border-radius:999px;backdrop-filter:blur(8px)}
+
+/* REVEAL */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.6,.2,1),transform .8s cubic-bezier(.2,.6,.2,1)}
+.reveal.in{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="wordmark" href="#top">GOODNOW <span>FARMS</span></a>
+  <div class="links">
+    <a href="#origins">Origins</a>
+    <a href="#shop">Shop</a>
+    <a href="#world">Wholesale</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a class="nav-cta" href="#shop">Shop Chocolate</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="orb orb1"></div><div class="orb orb2"></div><div class="orb orb3"></div>
+  <div class="kicker">Single Origin · Bean to Bar · Essex, Massachusetts</div>
+  <h1>THE BEST<br>CHOCOLATE<br><em>IN AMERICA</em></h1>
+  <div class="attribution">Food &amp; Wine</div>
+  <p class="sub">Every Goodnow bar comes from one farm, one harvest, one roast. Single origin cacao you can trace all the way back to the field, pressed into chocolate by a two person team that still makes everything by hand.</p>
+  <div class="cta-row">
+    <a class="btn btn-gold" href="#shop">Shop the Bars</a>
+    <a class="btn btn-ghost" href="#world">Wholesale Worldwide</a>
+  </div>
+  <div class="scroll-hint">Scroll</div>
+</header>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span><b>Peru</b> Ucayali River</span>
+    <span><b>Ecuador</b> Esmeraldas</span>
+    <span><b>Nicaragua</b> El Carmen</span>
+    <span><b>Guatemala</b> Asochivite</span>
+    <span><b>Colombia</b> Boyacá</span>
+    <span><b>Mexico</b> Almendra</span>
+    <span><b>Tanzania</b> Mababu</span>
+    <span><b>Vanuatu</b> Malekula</span>
+    <span><b>India</b> Kerala</span>
+    <span><b>Zanzibar</b> Pepper Island</span>
+    <span><b>Peru</b> Ucayali River</span>
+    <span><b>Ecuador</b> Esmeraldas</span>
+    <span><b>Nicaragua</b> El Carmen</span>
+    <span><b>Guatemala</b> Asochivite</span>
+    <span><b>Colombia</b> Boyacá</span>
+    <span><b>Mexico</b> Almendra</span>
+    <span><b>Tanzania</b> Mababu</span>
+    <span><b>Vanuatu</b> Malekula</span>
+    <span><b>India</b> Kerala</span>
+    <span><b>Zanzibar</b> Pepper Island</span>
+  </div>
+</div>
+
+<section id="origins">
+  <div class="sec-label reveal">One Farm, One Bar</div>
+  <h2 class="sec-title reveal">Most chocolate is a blend of everything.<br>Ours is <em>a single place, pressed into a bar.</em></h2>
+  <p class="sec-sub reveal">Tom and Monica source every bean directly from farmers they know by name. Each origin is roasted, winnowed, and aged on its own, so the bar tastes exactly like the farm it came from and nowhere else.</p>
+  <div class="stats reveal">
+    <div class="stat"><div class="n">22+</div><div class="l">International Chocolate Awards</div></div>
+    <div class="stat"><div class="n">1</div><div class="l">Farm Behind Every Bar</div></div>
+    <div class="stat"><div class="n">100%</div><div class="l">Single Origin Cacao</div></div>
+    <div class="stat"><div class="n">2</div><div class="l">People Who Make It All</div></div>
+  </div>
+  <div class="origin-grid">
+    <div class="origin-card reveal"><div class="dot"></div><div class="country">Peru</div><div class="farm">Ucayali River Valley</div><div class="note">Deep and fudgy with a bright tropical edge, from beans gathered along the Ucayali.</div></div>
+    <div class="origin-card reveal"><div class="dot"></div><div class="country">Ecuador</div><div class="farm">Esmeraldas</div><div class="note">Floral and smooth, Nacional cacao grown where the cloud forest meets the coast.</div></div>
+    <div class="origin-card reveal"><div class="dot"></div><div class="country">Nicaragua</div><div class="farm">El Carmen</div><div class="note">Balanced and nutty with a gentle fruit finish, the everyday dark that converts everyone.</div></div>
+    <div class="origin-card reveal"><div class="dot"></div><div class="country">Guatemala</div><div class="farm">Asochivite</div><div class="note">Warm spice and soft red fruit, grown by a cooperative of family farms.</div></div>
+    <div class="origin-card reveal"><div class="dot"></div><div class="country">Colombia</div><div class="farm">Boyacá Highlands</div><div class="note">Clean and delicate, high altitude cacao with a long silky melt.</div></div>
+    <div class="origin-card reveal"><div class="dot"></div><div class="country">Tanzania</div><div class="farm">Mababu</div><div class="note">Bold and berry forward, classic Madagascar style character from East African soil.</div></div>
+  </div>
+</section>
+
+<section id="shop" style="padding-top:60px">
+  <div class="sec-label reveal">The Collection</div>
+  <h2 class="sec-title reveal">Award winners, holiday sets,<br>and the <em>limited release flight.</em></h2>
+  <div class="shop-grid">
+    <div class="product reveal">
+      <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0759/5602/7563/files/B54A0268.jpg?v=1795448566" alt="Holiday Classics Chocolate Gift Set" loading="lazy"></div>
+      <div class="info">
+        <span class="badge red">Holiday</span>
+        <h3>Holiday Classics Gift Set</h3>
+        <p class="desc">Our most loved bars of the year, boxed and ready for the hardest people on your list.</p>
+        <div class="foot"><span class="price">$104</span><a class="shop-link" href="https://goodnowfarms.com/products/holiday-classics-gift-set" target="_blank">Shop →</a></div>
+      </div>
+    </div>
+    <div class="product reveal">
+      <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0759/5602/7563/files/B54A0341.jpg?v=1795448874" alt="Limited Release Chocolate Tasting Flight" loading="lazy"></div>
+      <div class="info">
+        <span class="badge">Limited Release</span>
+        <h3>Chocolate Tasting Flight</h3>
+        <p class="desc">Five limited release bars in one box, a guided tour through this season's rarest origins.</p>
+        <div class="foot"><span class="price">$18</span><a class="shop-link" href="https://goodnowfarms.com/products/limited-release-tasting-flight" target="_blank">Shop →</a></div>
+      </div>
+    </div>
+    <div class="product reveal">
+      <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0759/5602/7563/files/B54A0297_01712685-dcc0-4a36-8035-29787d194cfb.jpg?v=1795448909" alt="Snow-Dusted Cacao Nib Toffee" loading="lazy"></div>
+      <div class="info">
+        <span class="badge red">Holiday</span>
+        <h3>Snow-Dusted Cacao Nib Toffee</h3>
+        <p class="desc">Butter crunch toffee under dark chocolate and a dusting of snow, made in tiny batches.</p>
+        <div class="foot"><span class="price">$12</span><a class="shop-link" href="https://goodnowfarms.com/products/limited-release-cacao-nib-toffee" target="_blank">Shop →</a></div>
+      </div>
+    </div>
+    <div class="product reveal">
+      <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0759/5602/7563/files/B54A8503-product-shot.jpg?v=1773160110" alt="Pumpkin Pie Single Origin Chocolate Bar" loading="lazy"></div>
+      <div class="info">
+        <span class="badge red">Seasonal</span>
+        <h3>Pumpkin Pie, Single Origin</h3>
+        <p class="desc">The dessert shelf turned into a bar, real spice and real cacao, nothing artificial.</p>
+        <div class="foot"><span class="price">$12</span><a class="shop-link" href="https://goodnowfarms.com/products/pumpkin-pie-case-of-12" target="_blank">Shop →</a></div>
+      </div>
+    </div>
+    <div class="product reveal">
+      <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0759/5602/7563/files/Winter-Maple-4x6-portrait.jpg?v=1773160079" alt="Winter Maple with Spiced Brown Butter" loading="lazy"></div>
+      <div class="info">
+        <span class="badge red">Seasonal</span>
+        <h3>Winter Maple + Spiced Brown Butter</h3>
+        <p class="desc">Maple from New England trees folded into brown butter and single origin dark.</p>
+        <div class="foot"><span class="price">$20</span><a class="shop-link" href="https://goodnowfarms.com/products/winter-maple-with-spiced-brown-butter" target="_blank">Shop →</a></div>
+      </div>
+    </div>
+    <div class="product reveal">
+      <div class="ph"><img src="https://cdn.shopify.com/s/files/1/0759/5602/7563/files/B54A5448_d2a1f812-48a2-4823-b98f-b46a8ba32f69.jpg?v=1773160122" alt="Peru Ucayali Single Origin Dark Chocolate" loading="lazy"></div>
+      <div class="info">
+        <span class="badge">Award Winner</span>
+        <h3>Peru, Ucayali, 70% Dark</h3>
+        <p class="desc">The bar that started the trophy shelf, pure Ucayali beans and organic sugar. Nothing else.</p>
+        <div class="foot"><span class="price">$10</span><a class="shop-link" href="https://goodnowfarms.com/products/peru-ucayali-case-of-12" target="_blank">Shop →</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="world" id="world">
+  <div class="sec-label reveal">From Essex to the World</div>
+  <h2 class="sec-title reveal" style="margin:0 auto">A two person chocolate factory,<br><em>ready for global shelves.</em></h2>
+  <p class="sec-sub reveal">The chocolate already beat the world. Now the distribution should match it. Wholesale programs, corporate gifting, and international shipping built for shops, cafes, and grocers who want award winning American craft chocolate on their counter.</p>
+  <div class="world-grid">
+    <div class="world-card reveal"><div class="ic">🌍</div><h3>Wholesale Program</h3><p>Case pricing on every origin and flavor, with display boxes built for retail counters and tasting notes included.</p></div>
+    <div class="world-card reveal"><div class="ic">✈️</div><h3>International Shipping</h3><p>Temperature safe lanes and seasonal shipping windows, so bars arrive snappy whether the shop is in Toronto or Tokyo.</p></div>
+    <div class="world-card reveal"><div class="ic">🎁</div><h3>Corporate Gifting</h3><p>Holiday sets and tasting flights in volume, with custom cards for client gifts that people actually finish.</p></div>
+    <div class="world-card reveal"><div class="ic">🏭</div><h3>Factory Tours</h3><p>Thursday noon tours in spring and fall, where buyers can taste the roast curve straight off the drum.</p></div>
+  </div>
+</section>
+
+<section class="cta-band" id="contact">
+  <div class="sec-label reveal">Taste the Difference</div>
+  <h2 class="reveal">One farm. One bar.<br><em>Taste it to believe it.</em></h2>
+  <p class="reveal">Join the mailing list for new origins, tour dates, and first access to limited releases. Or write to Tom and Monica directly, they answer every message between batches.</p>
+  <div class="cta-row reveal" style="display:flex;gap:18px;margin-top:44px;justify-content:center;flex-wrap:wrap">
+    <a class="btn btn-gold" href="https://goodnowfarms.com/pages/contact-us" target="_blank">Get in Touch</a>
+    <a class="btn btn-ghost" href="https://goodnowfarms.com" target="_blank">Visit the Real Shop</a>
+  </div>
+</section>
+
+<footer>
+  <a class="wordmark" href="#top">GOODNOW <span>FARMS</span></a>
+  <div class="links">
+    <a href="#origins">Origins</a>
+    <a href="#shop">Shop</a>
+    <a href="#world">Wholesale</a>
+  </div>
+  <div class="muted">Goodnow Farms Chocolate, Essex MA. Concept site by Nico AI Studio, not the official store.</div>
+</footer>
+
+<div class="concept-badge">Site Concept · Nico AI Studio</div>
+
+<script>
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{ el.style.transitionDelay=(i%6)*60+'ms'; io.observe(el); });
+</script>
+</body>
+</html>
