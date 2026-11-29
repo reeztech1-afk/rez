@@ -28,5 +28,4 @@ jobs:
           git add tools/cold_sent_log.csv
           git diff --cached --quiet || git commit -m "Cold sender log update $(date -u +%F-%H%M)"
           git pull --rebase origin vibe/higgsfield-driver-a4cc2b || true
-          git push
-          git push 2>/dev/null || (git pull --rebase origin vibe/higgsfield-driver-a4cc2b && git push)
+          git push origin HEAD || { sleep 5 && git pull --rebase origin vibe/higgsfield-driver-a4cc2b && git push origin HEAD; }
