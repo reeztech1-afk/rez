@@ -13,7 +13,7 @@ Env:
   MISTRAL_API_KEY   required
   GMAIL_CREDENTIAL  optional, default gmail_cred11788539 (nico default mailbox)
 """
-import json, os, re, sys, urllib.request
+import json, os, re, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone
 
 API = "https://api.mistral.ai/v1/connectors/gmail/tools/search_threads/call"
@@ -30,26 +30,49 @@ NOISE_DOMAINS = ("base44.com", "descript.com", "producthunt.com", "calendly.com"
                  "cloudflare.com", "pinterest.com", "tropicalfruitbox.com",
                  "mail.base44", "discover.pinterest")
 
-def gw(tool, arguments):
+def get_key():
+    key = (os.environ.get("MISTRAL_API_KEY") or "").strip().strip('"').strip("'")
+    if not key:
+        sys.exit("FATAL: MISTRAL_API_KEY is empty. Add it in repo Settings -> Secrets and "
+                 "variables -> Actions -> Repository secrets, name exactly MISTRAL_API_KEY, "
+                 "value = the mstrl_ key, no quotes, no extra spaces.")
+    if not key.startswith("mstrl") and len(key) < 20:
+        print(f"WARNING: MISTRAL_API_KEY looks malformed (len={len(key)}, prefix={key[:3]}...)")
+    return key
+
+def gw(tool, arguments, key):
     payload = {"credentialsName": CREDENTIAL, "arguments": arguments}
     req = urllib.request.Request(
         API.replace("/search_threads/call", f"/{tool}/call"),
         data=json.dumps(payload).encode(),
-        headers={"Authorization": "Bearer " + os.environ["MISTRAL_API_KEY"],
+        headers={"Authorization": "Bearer " + key,
                  "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        body = json.loads(r.read())
+    last = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                body = json.loads(r.read())
+            break
+        except urllib.error.HTTPError as e:
+            if e.code == 401:
+                sys.exit("FATAL: gateway returned 401 Unauthorized. The key Actions received is "
+                         "empty, revoked, or mangled. Re-paste the raw mstrl_ key into the "
+                         "MISTRAL_API_KEY repository secret and run again.")
+            last = e
+            time.sleep(20 * (attempt + 1))
+    else:
+        sys.exit(f"FATAL: gateway kept failing after 3 tries: {last}")
     # gateway wraps result in {"content":[{"type":"text","text":"<json str>"}]}
     txt = body["content"][0]["text"]
     return json.loads(txt)
 
-def threads(query):
+def threads(query, key):
     out, token = [], None
     while True:
         args = {"query": query, "pageSize": 50}
         if token:
             args["pageToken"] = token
-        res = gw("search_threads", args)
+        res = gw("search_threads", args, key)
         out.extend(res.get("threads", []))
         token = res.get("nextPageToken")
         if not token:
@@ -73,27 +96,28 @@ def classify_bounce(msg):
     return {"addr": addr, "kind": "OTHER", "detail": snip[:120]}
 
 def main():
+    key = get_key()
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     report = {"run": now, "bounces": {}, "replies": []}
 
     # 1. bounces
-    bthreads = threads("from:mailer-daemon newer_than:2d")
+    bthreads = threads("from:mailer-daemon newer_than:2d", key)
     seen = {}
     for t in bthreads:
-        for msg in t.get("messages", []):
+        for msg in (t.get("messages") or []):
             if "mailer-daemon" not in (msg.get("sender") or ""):
                 continue
             c = classify_bounce(msg)
-            key = (c["addr"], c["kind"])
-            if key not in seen:
-                seen[key] = c
+            dedupe = (c["addr"], c["kind"])
+            if dedupe not in seen:
+                seen[dedupe] = c
     for c in seen.values():
         report["bounces"].setdefault(c["kind"], []).append(c)
 
     # 2. human replies
-    rthreads = threads("in:inbox newer_than:2d -from:mailer-daemon")
+    rthreads = threads("in:inbox newer_than:2d -from:mailer-daemon", key)
     for t in rthreads:
-        for msg in t.get("messages", []):
+        for msg in (t.get("messages") or []):
             sender = msg.get("sender") or ""
             subj = msg.get("subject") or ""
             if any(d in sender for d in NOISE_DOMAINS):
@@ -131,6 +155,4 @@ def main():
     print("report saved:", OUT)
 
 if __name__ == "__main__":
-    if "MISTRAL_API_KEY" not in os.environ:
-        sys.exit("set MISTRAL_API_KEY")
     main()
