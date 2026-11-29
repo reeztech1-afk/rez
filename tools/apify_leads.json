@@ -1,5 +1,173 @@
 [
  {
+  "name": "Axebat",
+  "site": "https://axebat.com/",
+  "email": "info@axebat.com",
+  "category": "shopify store",
+  "city": "Washington"
+ },
+ {
+  "name": "Bendavis",
+  "site": "https://bendavis.com/",
+  "email": "customerservice@bendavis.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Hidratespark",
+  "site": "https://hidratespark.com/",
+  "email": "support@hidratespark.com",
+  "category": "shopify store",
+  "city": "Nevada"
+ },
+ {
+  "name": "Health Ade",
+  "site": "https://health-ade.com/",
+  "email": "help@health-ade.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Magicmind",
+  "site": "https://magicmind.com/",
+  "email": "hello@magicmind.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Backtotheroots",
+  "site": "https://backtotheroots.com/",
+  "email": "contact@backtotheroots.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Themeatstick",
+  "site": "https://themeatstick.com/",
+  "email": "info@themeatstick.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Raen",
+  "site": "https://raen.com/",
+  "email": "info@raen.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Neurogan",
+  "site": "https://neurogan.com/",
+  "email": "support@neurogan.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Numberartist",
+  "site": "https://numberartist.com/",
+  "email": "support@numberartist.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Thirtytwo",
+  "site": "https://thirtytwo.com/",
+  "email": "info@thirtytwo.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Nathansports",
+  "site": "https://nathansports.com/",
+  "email": "cs@nathansports.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Canvasprints",
+  "site": "https://canvasprints.com/",
+  "email": "info@canvasprints.com",
+  "category": "shopify store",
+  "city": "North Carolina"
+ },
+ {
+  "name": "Uncruise",
+  "site": "https://uncruise.com/",
+  "email": "sales@uncruise.com",
+  "category": "shopify store",
+  "city": "Washington"
+ },
+ {
+  "name": "Anua",
+  "site": "https://anua.com/",
+  "email": "help@anua.us",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Blazepod",
+  "site": "https://blazepod.com/",
+  "email": "info@blazepod.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Teeccino",
+  "site": "https://teeccino.com/",
+  "email": "info@teeccino.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Jackssurfboards",
+  "site": "https://jackssurfboards.com/",
+  "email": "customer-service@jackssurfboards.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Thebeast",
+  "site": "https://thebeast.com/",
+  "email": "hello@thebeast.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Fathersoffice",
+  "site": "https://fathersoffice.com/",
+  "email": "info@fathersoffice.com",
+  "category": "woocommerce store",
+  "city": "California"
+ },
+ {
+  "name": "Medterracbd",
+  "site": "https://medterracbd.com/",
+  "email": "support@medterracbd.com",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Juneshine",
+  "site": "https://juneshine.com/",
+  "email": "cheers@juneshine.co",
+  "category": "shopify store",
+  "city": "California"
+ },
+ {
+  "name": "Eamesoffice",
+  "site": "https://eamesoffice.com/",
+  "email": "wholesale@eamesoffice.com",
+  "category": "woocommerce store",
+  "city": "California"
+ },
+ {
+  "name": "Apogeedigital",
+  "site": "https://apogeedigital.com/",
+  "email": "hr@apogeedigital.com",
+  "category": "woocommerce store",
+  "city": "California"
+ },
+ {
   "name": "Indigo Tribe Yoga",
   "site": "https://indigotribeyoga.com/",
   "email": "info@indigotribeyoga.com",
