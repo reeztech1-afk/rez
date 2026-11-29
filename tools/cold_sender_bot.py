@@ -24,6 +24,10 @@ API = "https://api.mistral.ai/v1/connectors/gmail/tools/send_email/call"
 MAILBOXES = ["gmail_cred11788539", "irebamiwaree", "shopify"]
 PER_MAILBOX_CAP = 170
 HARD_CEILING = 500
+# User-approved one-day pushes past the ramp (date -> total cap).
+# 2026-11-29: 300 total, 100 per mailbox (queue holds 299, so it drains the queue).
+DAILY_OVERRIDES = {"2026-11-29": 300}
+PER_MAILBOX_OVERRIDES = {"2026-11-29": 100}
 RAMP_START = 40
 RAMP_STEP = 60
 RAMP_START_DATE = "2026-11-29"
@@ -40,9 +44,16 @@ def get_key():
     return key
 
 def daily_cap():
+    today = datetime.now(timezone.utc).date().isoformat()
+    if today in DAILY_OVERRIDES:
+        return DAILY_OVERRIDES[today]
     start = datetime.strptime(RAMP_START_DATE, "%Y-%m-%d").date()
     days = (datetime.now(timezone.utc).date() - start).days
     return min(HARD_CEILING, RAMP_START + RAMP_STEP * max(0, days))
+
+def per_mailbox_cap():
+    today = datetime.now(timezone.utc).date().isoformat()
+    return PER_MAILBOX_OVERRIDES.get(today, PER_MAILBOX_CAP)
 
 def gw_send(key, credential, to, subject, html):
     payload = {"credentialsName": credential,
@@ -127,7 +138,8 @@ def main():
         print(f"Daily cap {cap} reached ({n_today} sent today). Done.")
         return
     leads = json.load(open(LEADS_F))
-    print(f"COLD SENDER v2 {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} | ramp cap {cap} | today {n_today} | quota {quota} | queue {len(leads)}")
+    per_mb = per_mailbox_cap()
+    print(f"COLD SENDER v2 {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} | cap {cap} | today {n_today} | quota {quota} | per-mailbox {per_mb} | queue {len(leads)}")
     rows = []
     for lead in leads:
         if quota <= 0:
@@ -137,7 +149,7 @@ def main():
         email = (lead.get("email") or "").strip().lower()
         if not name or not site or email in sent or not site.startswith("http"):
             continue
-        mailbox = next((m for m in MAILBOXES if mb_today[m] < PER_MAILBOX_CAP), None)
+        mailbox = next((m for m in MAILBOXES if mb_today[m] < per_mb), None)
         if mailbox is None:
             print("All mailboxes at per-mailbox cap."); break
         story, found = site_story(site)
