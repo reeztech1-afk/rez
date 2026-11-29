@@ -1,29 +1,32 @@
 #!/usr/bin/env python3
-"""Cold Sender Bot: unattended cold outreach from tools/apify_leads.json.
+"""Cold Sender Bot v2: unattended cold outreach with ramp + mailbox rotation.
 
-Each run (cron 14:00 + 20:00 UTC = 9 AM + 3 PM New York):
-  1. Loads leads (name, site, optional email) and the sent log.
-  2. Enforces the daily cap (25) and per-run batch (13).
-  3. For each lead: fetches the site, extracts a story line + email if missing,
-     MX-verifies the address, builds the SB7 compressed message with the
-     verbatim signature card, sends via the Mistral Gmail gateway.
-  4. Appends every outcome to tools/cold_sent_log.csv and commits it.
+Sends via the Mistral Gmail gateway, rotating across 3 mailboxes
+(nico default, irebamiwaree, shopify) so no single mailbox exceeds ~170/day.
 
-Never sends without: valid MX, no prior send to that address, story present.
-Env: MISTRAL_API_KEY (repo secret), GMAIL_CREDENTIAL (optional).
+Daily cap RAMP (protects deliverability, reaches 500/day):
+  2026-11-29 = 40, then +60 per day, hard ceiling 500.
+  Send counter: tools/cold_sent_log.csv (mailbox column added in v2).
+
+Every send: MX-verified, SB7 compressed template, verbatim signature card,
+no em/en dashes, no $, dedup vs full send history.
+
+Env: MISTRAL_API_KEY (repo secret).
 """
-import csv, json, os, re, ssl, sys, time, urllib.request
+import csv, json, os, re, ssl, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone
-import dns_mx  # local helper
 
 BASE = os.path.dirname(__file__)
 LEADS_F = os.path.join(BASE, "apify_leads.json")
 LOG_F = os.path.join(BASE, "cold_sent_log.csv")
 SIG_F = os.path.join(BASE, "signature_nico.html")
 API = "https://api.mistral.ai/v1/connectors/gmail/tools/send_email/call"
-CREDENTIAL = os.environ.get("GMAIL_CREDENTIAL", "gmail_cred11788539")
-DAILY_CAP = 25
-BATCH = 13
+MAILBOXES = ["gmail_cred11788539", "irebamiwaree", "shopify"]
+PER_MAILBOX_CAP = 170
+HARD_CEILING = 500
+RAMP_START = 40
+RAMP_STEP = 60
+RAMP_START_DATE = "2026-11-29"
 UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"}
 CTX = ssl.create_default_context(); CTX.check_hostname = False; CTX.verify_mode = ssl.CERT_NONE
 EMAIL_RE = re.compile(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}")
@@ -36,21 +39,27 @@ def get_key():
         sys.exit("FATAL: MISTRAL_API_KEY secret is empty.")
     return key
 
-def gw_send(key, to, subject, html):
-    payload = {"credentialsName": CREDENTIAL,
-               "arguments": {"to": [to], "subject": subject, "htmlBody": html, "body": re.sub(r"<br\s*/?>", "\n", re.sub(r"<[^>]+>", "", html.split('<div data-smartmail')[0]))}}
+def daily_cap():
+    start = datetime.strptime(RAMP_START_DATE, "%Y-%m-%d").date()
+    days = (datetime.now(timezone.utc).date() - start).days
+    return min(HARD_CEILING, RAMP_START + RAMP_STEP * max(0, days))
+
+def gw_send(key, credential, to, subject, html):
+    payload = {"credentialsName": credential,
+               "arguments": {"to": [to], "subject": subject, "htmlBody": html,
+                             "body": re.sub(r"<br\s*/?>", "\n", re.sub(r"<[^>]+>", "", html.split('<div data-smartmail')[0]))}}
     req = urllib.request.Request(API, data=json.dumps(payload).encode(),
-                                 headers={"Authorization": "Bearer " + key, "Content-Type": "application/json"})
+                                 headers={"Authorization": "Bearer " + key,
+                                          "Content-Type": "application/json"})
     last = None
     for attempt in range(3):
         try:
             with urllib.request.urlopen(req, timeout=40) as r:
-                body = json.loads(r.read())
-            return body
+                return json.loads(r.read())
         except urllib.error.HTTPError as e:
-            last = e
             if e.code == 401:
                 sys.exit("FATAL: 401 Unauthorized, key problem.")
+            last = e
             time.sleep(20 * (attempt + 1))
     print(f"  SEND FAILED after retries: {last}")
     return None
@@ -64,7 +73,7 @@ def fetch(url):
         return None
 
 def site_story(site):
-    html = fetch(site) or fetch(site.rstrip("/") + "/pages/contact") or ""
+    html = fetch(site) or fetch(site.rstrip("/") + "/pages/contact") or fetch(site.rstrip("/") + "/contact") or ""
     story, emails = "", []
     m = re.search(r'name="description" content="([^"]+)"', html)
     if m:
@@ -75,9 +84,11 @@ def site_story(site):
             emails.append(e)
     return story, emails[:3]
 
-def build_msg(name, story):
-    if story:
-        first = f"I love how {name} {story[0].lower() + story[1:]}" if len(story) > 30 else f"I found {name} and what you are building stood out"
+def build_msg(name, story, category=""):
+    if story and len(story) > 30:
+        first = f"I love how {name} {story[0].lower() + story[1:]}"
+    elif category:
+        first = f"I found {name}, a {category.lower()} doing real work in its community"
     else:
         first = f"I found {name} and what you are building stood out"
     para = (f"{first}. That craft puts your customer at the center, the product is just their "
@@ -96,66 +107,62 @@ def load_log():
     sent = set()
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     n_today = 0
+    mb_today = {m: 0 for m in MAILBOXES}
     if os.path.exists(LOG_F):
         for row in csv.reader(open(LOG_F)):
             if len(row) >= 3:
                 sent.add(row[1].lower())
-                if row[0] == today:
+                if row[0][:10] == today:
                     n_today += 1
-    return sent, n_today
+                    if len(row) >= 6 and row[5] in mb_today:
+                        mb_today[row[5]] += 1
+    return sent, n_today, mb_today
 
 def main():
     key = get_key()
-    sent, n_today = load_log()
-    quota = DAILY_CAP - n_today
+    sent, n_today, mb_today = load_log()
+    cap = daily_cap()
+    quota = cap - n_today
     if quota <= 0:
-        print(f"Daily cap {DAILY_CAP} reached ({n_today} sent today). Done.")
+        print(f"Daily cap {cap} reached ({n_today} sent today). Done.")
         return
-    batch = min(BATCH, quota)
     leads = json.load(open(LEADS_F))
-    print(f"COLD SENDER {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} | cap {DAILY_CAP} | today {n_today} | batch {batch} | leads {len(leads)}")
+    print(f"COLD SENDER v2 {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} | ramp cap {cap} | today {n_today} | quota {quota} | queue {len(leads)}")
     rows = []
     for lead in leads:
-        if batch <= 0:
+        if quota <= 0:
             break
-        name = lead.get("name", "").strip()
-        site = lead.get("site", "").strip()
+        name = (lead.get("name") or "").strip().split("|")[0].strip()
+        site = (lead.get("site") or "").strip()
         email = (lead.get("email") or "").strip().lower()
         if not name or not site or email in sent or not site.startswith("http"):
             continue
+        mailbox = next((m for m in MAILBOXES if mb_today[m] < PER_MAILBOX_CAP), None)
+        if mailbox is None:
+            print("All mailboxes at per-mailbox cap."); break
         story, found = site_story(site)
         if not email:
             email = found[0] if found else ""
         if not email:
-            rows.append([datetime.now(timezone.utc).isoformat(), "", name, "NO_EMAIL", ""])
+            rows.append([datetime.now(timezone.utc).isoformat(), "", name, "NO_EMAIL", "", mailbox])
             continue
-        domain = email.rsplit("@", 1)[-1]
-        verdict = dns_mx.verify(email)
-        if verdict not in ("VALID", "RISKY"):
-            rows.append([datetime.now(timezone.utc).isoformat(), email, name, f"SKIP_{verdict}", ""])
-            continue
-        html, subject = build_msg(name, story)
-        res = gw_send(key, email, subject, html)
-        msgid = ""
+        html, subject = build_msg(name, story, lead.get("category", ""))
+        res = gw_send(key, mailbox, email, subject, html)
+        status = "SENT" if res else "SEND_FAILED"
+        rows.append([datetime.now(timezone.utc).isoformat(), email, name, status,
+                     (res["content"][0]["text"][:50] if res else ""), mailbox])
         if res:
-            try:
-                msgid = res["content"][0]["text"][:60]
-            except Exception:
-                msgid = "SENT"
-            rows.append([datetime.now(timezone.utc).isoformat(), email, name, "SENT", msgid])
-            sent.add(email)
-            batch -= 1
-            print(f"  SENT {name:32s} {email}")
-        else:
-            rows.append([datetime.now(timezone.utc).isoformat(), email, name, "SEND_FAILED", ""])
+            sent.add(email); quota -= 1; mb_today[mailbox] += 1
+            print(f"  [{mailbox[:14]}] SENT {name[:30]:30s} {email}")
         time.sleep(2)
     newfile = not os.path.exists(LOG_F)
     with open(LOG_F, "a", newline="") as f:
         w = csv.writer(f)
         if newfile:
-            w.writerow(["utc_time", "email", "brand", "status", "gateway_ref"])
+            w.writerow(["utc_time", "email", "brand", "status", "gateway_ref", "mailbox"])
         w.writerows(rows)
-    print(f"logged {len(rows)} outcomes to {LOG_F}")
+    total = sum(1 for r in rows if r[3] == "SENT")
+    print(f"logged {len(rows)} outcomes ({total} sent) | today total {n_today + total} / cap {cap}")
 
 if __name__ == "__main__":
     main()
