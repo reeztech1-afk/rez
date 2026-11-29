@@ -1,0 +1,30 @@
+name: Cold Sender Bot
+on:
+  schedule:
+    - cron: "0 14 * * *"
+    - cron: "0 20 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Send daily batch (cap 25, MX-verified, SB7 template)
+        env:
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          GMAIL_CREDENTIAL: gmail_cred11788539
+        run: python tools/cold_sender_bot.py
+      - name: Commit send log
+        run: |
+          git config user.name "cold-sender-bot"
+          git config user.email "actions@noreply.github.com"
+          git add tools/cold_sent_log.csv
+          git diff --cached --quiet || git commit -m "Cold sender log update $(date -u +%F-%H%M)"
+          git push
