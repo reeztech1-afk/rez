@@ -1,0 +1,127 @@
+# HANDOVER — Lead Generation Machine Operating Manual
+
+> This file is the single source of truth for any new session (new org, new chat, sandbox reset).
+> Read it fully, then follow "New Session Bootstrap" at the bottom.
+> Last updated: 2026-11-29 (wave: Shopify/WooCommerce pivot, queue 480)
+
+## 1. The Mission
+
+- **Goal: 500 sends/day, fully automated** (bots run even when the user is offline).
+- Ramp: started 40/day on 2026-11-29, +60/day per day, hard ceiling 500/day (reached ~Dec 7).
+- **Current lead supply: Shopify + WooCommerce stores only** (fitness/yoga leads went inactive and drew removal requests). Fresh US states only: CA, WA, OR, CO, NC, TN, NV. 24 old states never to be re-messaged (NY, IL, TX, FL, GA, NJ, OH, IN, MI, MO, VA, PA, MA, WI, MN, MD, CT, IA, KY, NE, KS, DC, NH, AZ).
+- The product: 15-second AI product videos (Higgsfield renders). Pitch: free concept video for a reply with the word "STORY".
+- Sales framework: **SB7 StoryBrand, COMPRESSED variant only (~55 words)** — see `state/sb7_template.md`. The long version was rejected by the user ("too long"). Standing cold template lives in `tools/cold_sender_bot.py` `build_msg()`.
+
+## 2. Standing Constraints (NEVER violate)
+
+1. **No em dashes (\u2014), no en dashes (\u2013), no "$" in any campaign copy.** The sender asserts this; sanitize() exists because scraped text broke it once.
+2. **Verbatim signature card** (`tools/signature_nico.html`, 2,778 bytes) appended to every send inside `<div data-smartmail="gmail_signature">`. Never edit it.
+3. **MX-verify every email before first send** (`state/verify_email.py`, raw DNS UDP to 8.8.8.8/1.1.1.1/9.9.9.9).
+4. **Check suppression list before every send** (`tools/suppression_list.json`) — removal requests and permanent bounces never get mail again.
+5. **WhatsApp only for warm leads** (people who replied). Never cold-blast WhatsApp.
+6. **Bounce-fix-before-new-lists rule:** all permanent bounces must be rescued/reclassified before loading a new list.
+7. No images generated in-session. Bots must self-trigger (cron/push), not wait for the user.
+8. Message body wrapper: `<div style="font-family:Tahoma,Verdana,sans-serif;font-size:14px;line-height:22px;color:#000000">[body]</div><br>` + signature div.
+
+## 3. Repository Layout (branch `vibe/higgsfield-driver-a4cc2b`)
+
+- `tools/cold_sender_bot.py` — Cold Sender v2. Rotates 3 mailboxes, daily cap ramp, dedupe vs `tools/cold_sent_log.csv`, suppression check, sanitize, per-lead try/except (SKIPPED_BAD_CHAR / SKIPPED_ERROR), logs SUPPRESSED. Key constants: `MAILBOXES=["gmail_cred11788539","irebamiwaree","shopify"]`, `PER_MAILBOX_CAP=170`, `HARD_CEILING=500`, `RAMP_START=40`, `RAMP_STEP=60`, `RAMP_START_DATE="2026-11-29"`, `DAILY_OVERRIDES={"2026-11-29":300}`, `PER_MAILBOX_OVERRIDES={"2026-11-29":100}` (these two expire automatically).
+- `tools/apify_leads.json` — THE SEND QUEUE. Leads: {name, site, email, category, city}. New leads are prepended (sender works front to back).
+- `tools/cold_sent_log.csv` — dedupe basis + daily counter. Row: [utc_time, email, brand, status, gateway_ref, mailbox].
+- `tools/suppression_list.json` — {emails: [...], domains: [...]}.
+- `tools/lead_replies_bot.py` — replies/bounces watcher (GREEN, run 46279435933+). Classifies mailer-daemon bounces, tags human vs auto replies, sets temp-delay rechecks. Writes `tools/lead_replies_report.json`.
+- `tools/contact_solver.py` + `tools/bounce_targets.json` — contact-form solver. Append an entry to bounce_targets.json and PUSH → workflow self-triggers (~60s). Results via `gh run view <id> --log`. External forms often Cloudflare-blocked (FAIL_HTTP).
+- `tools/new_leads_2026-11-29.csv` — shareable CSV of unsent queue (200 rows, 2026-11-29).
+- `tools/us_business_pool_1500.csv` — bonus pool: 1,500 US businesses with email+phone (not all Shopify; process before use).
+- `tools/signature_nico.html` — verbatim signature card.
+- `state/` — durable copies of sandbox state: master CSV, bounce log, replies log, SB7 template, verify_email.py, gateway helper (gw.py), harvest/processing scripts.
+- `.github/workflows/cold_sender.yml` — cron 14:00 + 20:00 UTC (9AM + 3PM NY). Commit step hardened: `git pull --rebase` + retry push (after a push conflict once lost a send log).
+- `.github/workflows/lead_replies.yml` — every 6h.
+- `.github/workflows/contact-solver.yml`, `email-verify.yml` — push-triggered.
+- Workflows CANNOT be triggered via `gh workflow run` (403) and secrets CANNOT be set via `gh secret set` — the user clicks "Run workflow" manually on GitHub.
+
+## 4. Credentials & Connectors (Mistral org settings)
+
+- **Mistral API key** — user generates at console.mistral.ai; stored in sandbox at `/workspace/leadgen/.hfkey` (chmod 600, NEVER commit). Sandbox resets wipe it; ask the user to paste a fresh one. Old keys should be revoked (security standing note).
+- **Gmail connector** — 3 oauth2 credentials, ALL aliases of ONE inbox:
+  - `gmail_cred11788539` (default, nico) — cold outreach
+  - `irebamiwaree` — warm/replies inbox role (Vera Moore's thread lives here; unreachable via session tools, but REACHABLE via REST gateway with credentialsName)
+  - `shopify` — spare/third rotation
+- **Apify connector** — name `apify_b55e`, TWO credentials ("default" and "wareez") — **both point to the SAME Apify account** (proven: identical lead history + shared charge limit). $5 monthly platform credit is EXHAUSTED as of 2026-11-29 (~$5.18 billed). Resets monthly (~Dec 29). Old connector `apify_07bc` = dead old account, can be deleted.
+- **GitHub** — repo `reeztech1-afk/rez`, gh CLI authenticated.
+
+## 5. Gateway Patterns (REST — the session tools only reach DEFAULT credentials)
+
+```python
+KEY = open("/workspace/leadgen/.hfkey").read().strip()
+# FULL WORKING HELPER: state/gw.py (Mistral gateway for Apify). Same pattern for Gmail:
+url = f"https://api.mistral.ai/v1/connectors/{CONN}/tools/{TOOL}/call"
+body = {"credentialsName": cred, "arguments": {...}}   # Bearer KEY
+```
+
+- Gmail CONN: use the Gmail connector's id (find via connector tools list); tools: `send_email` (to[], subject, body, htmlBody, replyToMessageId), `search_threads` (Gmail syntax, pageSize ≤ 50 + nextPageToken), `get_thread` (threadId).
+- Apify CONN: `apify_b55e`; tools: `call-actor` (args: actor, input, maxTotalChargeUsd, waitSecs=0 mandatory — else 504), `get-actor-run` (runId, waitSecs 40 poll), `get-dataset-items` (datasetId, limit, offset), `fetch-actor-details` (returns markdown), `get-key-value-store-record` (keyValueStoreId, **recordKey** — not "key"), `search-actors`.
+- **Quirks:** 429s are common → sleep 30s + retry. pageSize=100 returns garbage (use 50). Gateway wraps results as {"content":[{"type":"text","text":...}]} → parse with `json.JSONDecoder().raw_decode(text)` to tolerate trailing data. curl is blocked; use python urllib with ssl no-verify.
+
+## 6. Apify Actor Intel (pricing/free tiers, tested 2026-11-29)
+
+| Actor | Model | Free tier | Verdict |
+|---|---|---|---|
+| `pnda/shopify-woocommerce-stores` | $0.00315/store pay-per-event | 25 stores/run, 2 runs/day, 5 runs/mo — HARD self-gate, refuses paid stores | good daily trickle: 50/day free |
+| `insanedev/shopify-store-list` | $0.0055/lead | 50 stores per 30 DAYS per account (sample) | sample used up |
+| `apivault_labs/website-leads-database` | $0.003/record | none, but bills $5 credit happily | **BEST: $5 → ~1,600 records.** Input: workflow=export, platforms=["shopify_sites","woocommerce_sites"] (exact enum!), country=["US"], hasEmail=true, outputPreset="contacts", sortBy="Last Found", sortDesc=true, maxItems≤1600/run. Continuation: copy resumeInput from KV record EXPORT_CONTINUATION |
+| `sandy_yclept/shopify-store-leads` | $3.2/1K, bills only stores with email | unknown | untested |
+| `storeinspect/shopify-store-search` | per store | 25 free trial rows | untested |
+| `clearpath/shopify-store-leads` | ? | ? | untested |
+
+Supply math: free tier ≈ 250 stores/month vs 15,000/month burn at 500/day. **Fix = Apify credit top-up ($5 ≈ 1,600 leads) or Starter $39/mo.**
+
+Processing pipeline (proven): fetch dataset → dedupe (queue + cold_sent_log + suppression + master + known_domains.json) → MX verify → filter legal/HR inboxes (privacy@ dpo@ legal@ abuse@ careers@ hr@ jobs@ press@ media@ dmca@) → prepend to queue. Reference scripts: `state/process_pools.py`, `state/process_pnnda.py` (note: its inline MX builder had a double-join bug — fixed version is in process_pnnda.py's mx_ok, retested 24/24).
+
+## 7. Bounce Taxonomy & Recovery
+
+- 550 = permanent. 554 5.7.1 = domain block (treat permanent). "retry for N hours" = temp delay (recheck at window). "domain couldn't be found" = NXDOMAIN dead.
+- On permanent bounce: add email (+domain if junk) to suppression, log to `state/bounce_log_w47.csv`, optionally queue domain to contact solver.
+- **Send-log crisis playbook** (if a run's commit-push fails, the log is lost → next run would RE-SEND): recover recipients via Gmail REST gateway search `newer_than:1d from:me subject:"video idea for"` per mailbox, pageSize 50 + nextPageToken, dedupe, rebuild `cold_sent_log.csv` (reference: `state/rebuild2.py`).
+- Bounce status 2026-11-29: rate ~2% of 285 sends = healthy. 11 bounce-rescues delivered (message IDs in master CSV), FORGO parked (all 3 printed addresses dead), 6 temp-delays to recheck (Aminnah, Aqua Jet Razor, Central Nail Supply, Niagara Cyclo Massage, label.m USA→permanent, Trynatics→suppressed).
+- Removal requests: exactly one ever — norma@yoganorma.com (confirmed, suppressed).
+
+## 8. Active Deals (CRM)
+
+- **Sue Phillips (Sue Phillips Parfums) — HOTTEST.** WhatsApp +1 917 449 1134 (channel locked: NO more email). Loves the videos ("the video look great"). Corrected video (spray neck not face on plane) is rendered and ready; WhatsApp delivery message drafted (user pastes it with the link). NEXT: when she reacts, Stage 3 price reveal — "A set of three across the line is a flat one-time rate, want the numbers?" — **the user's set-of-three price figure was NEVER provided; ask for it.**
+- **Vera Moore Cosmetics** — replied warmly. Her thread is in the irebamiwareez mailbox. Reply drafted (asks WhatsApp permission). User's choice: Option A (they paste it themselves) or Option B (send from nico's mailbox; need her email address).
+- **Mohamad (Ali Beauty Supply)** — WhatsApp +1 954 701 3478, owes a pick of 5 AI influencer characters → then reel concepts + content plan.
+- **Dee (MAHI)** — 15s "Saucy Mahi" narration version delivered; video in process.
+- **Goodnow Farms** — site pitch sent, awaiting reply. Their auto-reply + one human (AV Labs) already tagged by replies bot.
+- **10 rescued brands** — day-3 follow-up date = 2026-12-02.
+- **Vera watch + temp-delay rechecks** — see replies_log.
+
+## 9. Bots Status
+
+| Bot | Status | Blocker |
+|---|---|---|
+| Lead-replies (Bot 2) | BUILT, GREEN, cron 6h | — |
+| Cold sender v2 (Bot 2b) | BUILT, GREEN, cron 9AM+3PM NY | — |
+| Contact solver | BUILT, push-triggered | — |
+| Ad-research (Bot 3) | libs installed (youtube-transcript-api, yt-dlp) | **script NOT written yet** — spec in §10 |
+| YouTube portfolio (Bot 1) | spec'd | blocked on user's Composio YouTube MCP setup |
+| Goodnow Pages workflow | fails until user enables GitHub Pages once in repo settings | — |
+
+## 10. Next Task Queue (priority order)
+
+1. **Ad-research bot script** — `yt-dlp "ytsearch10:<query>" --dump-json --flat-playlist` for search → youtube-transcript-api for transcripts → extract first-15s hooks, scene structures, CTAs → output JSON + SB7 Level B scene concepts (customer hero → disruption → product as guide → gesture → failure flash → after state). Commit to repo + manual-trigger workflow.
+2. **Lead supply** — process `tools/us_business_pool_1500.csv` if the user wants; otherwise wait for Apify credit reset (~Dec 29) or user top-up ($5 → ~1,600 leads via apivault, exact input in §6).
+3. **Sue price reveal** (needs user's figure) → build reveal: anchor, inclusions (3 scored videos ready to post), free-rebuild guarantee, deadline.
+4. Temp-delay rechecks + day-3 follow-ups (Dec 1–2) via replies bot output.
+5. Sales book program: digest #1 = Fanatical Prospecting (rebuild `sales_books_program.md` — lost in a sandbox reset; queue was: Fanatical Prospecting → $100M Offers → Challenger Sale → Never Split the Difference → Influence).
+6. Bots 1 & 3 per §9 blockers.
+
+## 11. Environment Survival Guide
+
+- Sandbox resets happen WITHOUT warning: clone repo back with `gh repo clone reeztech1-afk/rez /workspace/github__reeztech1-afk__rez -- --depth 1` then `git checkout vibe/higgsfield-driver-a4cc2b`. Recover state from `state/`. Recover send logs from Gmail sent mail (§7 playbook). Recreate `/workspace/leadgen/.hfkey`.
+- `TZ=America/New_York date` for NY time. curl is BLOCKED (python urllib only). No `gh workflow run` / `gh secret set`.
+- GitHub push conflicts mid-run: workflows now `git pull --rebase` before push.
+
+## 12. New Session Bootstrap (paste this to the new chat)
+
+> Read HANDOVER.md in the repo (branch vibe/higgsfield-driver-a4cc2b) fully — it is the complete operating manual. Then: 1) I will paste a fresh Mistral API key, save it to /workspace/leadgen/.hfkey chmod 600. 2) Check the 3PM/9AM cold sender runs and the lead-replies runs via gh run list. 3) Sweep mailer-daemon bounces and new replies. 4) Continue task queue §10 item 1 (ad-research bot).

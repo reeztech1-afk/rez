@@ -1,0 +1,17 @@
+2026-11-29 15:00 UTC,SYSTEM,wave49 sweep craft hot sauce,14 sites swept 6 email paths found all MX VALID,sent,6/6
+2026-11-29 15:0x UTC,COLD,Dawson's Hot Sauce (brodie@dawsonshotsauce.com),wave49 SB7 compressed msg 1a227d439d50ceee,watch,day-3=2026-12-02
+2026-11-29 15:0x UTC,COLD,Torchbearer Sauces (info@torchbearersauces.com),wave49 SB7 compressed msg 1a227d45b9b28bf7,watch,day-3=2026-12-02
+2026-11-29 15:0x UTC,COLD,Red Clay Hot Sauce (hotstuff@redclayhotsauce.com),wave49 SB7 compressed msg 1a227d47f47b4456,watch,day-3=2026-12-02
+2026-11-29 15:0x UTC,COLD,Queen Majesty (queenmajestynyc@gmail.com),wave49 SB7 compressed msg 1a227d4b7a5674bc,watch,day-3=2026-12-02
+2026-11-29 15:0x UTC,COLD,Butterfly Bakery of Vermont (hello@butterflybakeryvt.com),wave49 SB7 compressed msg 1a227d4d691892dd,watch,day-3=2026-12-02
+2026-11-29 15:0x UTC,COLD,Bravado Spice (hello@bravadospice.com),wave49 SB7 compressed msg 1a227d4fc805ae7c,watch,day-3=2026-12-02
+2026-11-29 15:00 UTC,SYSTEM,bounce sweep found Trynatics now PERMANENT (temp window expired),others still temp: Aminnah 18h Aqua Jet 18h label.m 19h Central Nail 21h Niagara 23h,queued,park Trynatics to contact solver pile
+2026-11-29 16:15 UTC,SYSTEM,fitness & wellness lead build,apify maps 600 places -> 161 swept -> 108 unique -> 106 MX VALID,queued,cold-sender bot 25/day from 3PM NY
+2026-11-29 16:45 UTC,SYSTEM,queue expansion batch 2,+164 MX VALID leads,queued,total queue 267
+2026-11-29T16:41:19.898390,SYSTEM,QUEUE-TOPUP,"swept final 74 unswept sites: 45 with emails, 32 new MX-VALID after filters, queue 267->299"
+2026-11-29T16:41:19.898390,SYSTEM,SENDER-OVERRIDE,"2026-11-29 override: 300 total, 100 per mailbox (user request), pushed 8b5b457; trigger = Run workflow button or 3PM NY cron"
+2026-11-29T17:22:49.193786+00:00,SYSTEM,BOUNCE-CHECK,"mid-run: 6 new bounces from 300-run (4 permanent, 2 blocked/junk), 4 temp still retrying, label.m expired to permanent"
+2026-11-29T18:51:07.192684+00:00,SYSTEM,SHOPIFY-WOO-HARVEST,"eachspy free directory: 9063 domains checked, 539 alive, 18 new-state US stores MX-VALID loaded"
+2026-11-29T18:51:20.788174+00:00,SYSTEM,QUEUE-CLEAN,dropped 6 junk from shopify/woo harvest (agency/app/blog/typo emails); final 12 new-state US stores added
+2026-11-29,SYSTEM,"Apify pnda harvest: 24 new Shopify/Woo leads loaded (CA/WA/NV/NC/CO), queue 335"
+2026-11-29,SYSTEM,Apify wave: 153 insanedev+apivault leads + 24 pnda loaded; queue 480; credit exhausted
