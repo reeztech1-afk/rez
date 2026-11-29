@@ -83,12 +83,19 @@ def fetch(url):
     except Exception:
         return None
 
+def sanitize(text):
+    """Strip chars forbidden in campaign copy (em/en dash, $) plus markup noise."""
+    for a, b in (("\u2014", ", "), ("\u2013", " "), ("\u2212", "-"), ("$", ""),
+                 ("\u201c", '"'), ("\u201d", '"'), ("\u2019", "'"), ("\xa0", " ")):
+        text = text.replace(a, b)
+    return re.sub(r"\s+", " ", text).strip()
+
 def site_story(site):
     html = fetch(site) or fetch(site.rstrip("/") + "/pages/contact") or fetch(site.rstrip("/") + "/contact") or ""
     story, emails = "", []
     m = re.search(r'name="description" content="([^"]+)"', html)
     if m:
-        story = m.group(1)[:160].strip()
+        story = sanitize(m.group(1))[:160].strip()
     for e in EMAIL_RE.findall(html):
         e = e.lower().strip(".")
         if e not in emails and not any(b in e for b in BAD) and len(e) < 45:
@@ -96,6 +103,7 @@ def site_story(site):
     return story, emails[:3]
 
 def build_msg(name, story, category=""):
+    name, story, category = sanitize(name), sanitize(story), sanitize(category)
     if story and len(story) > 30:
         first = f"I love how {name} {story[0].lower() + story[1:]}"
     elif category:
@@ -110,7 +118,7 @@ def build_msg(name, story, category=""):
             f"Happy to send the link if you're curious.<br><br>Best regards,<br>Irebami Wareez")
     sig = open(SIG_F, encoding="utf-8").read()
     for ch in ("\u2014", "\u2013", "$"):
-        assert ch not in para, ch
+        assert ch not in para and ch not in name, ch
     return ('<div style="font-family:Tahoma,Verdana,sans-serif;font-size:14px;line-height:22px;'
             'color:#000000">' + body + "</div><br>" + sig), f"A video idea for {name}"
 
@@ -144,7 +152,7 @@ def main():
     for lead in leads:
         if quota <= 0:
             break
-        name = (lead.get("name") or "").strip().split("|")[0].strip()
+        name = sanitize((lead.get("name") or "")).split("|")[0].strip()
         site = (lead.get("site") or "").strip()
         email = (lead.get("email") or "").strip().lower()
         if not name or not site or email in sent or not site.startswith("http"):
@@ -158,7 +166,14 @@ def main():
         if not email:
             rows.append([datetime.now(timezone.utc).isoformat(), "", name, "NO_EMAIL", "", mailbox])
             continue
-        html, subject = build_msg(name, story, lead.get("category", ""))
+        try:
+            html, subject = build_msg(name, story, lead.get("category", ""))
+        except AssertionError:
+            rows.append([datetime.now(timezone.utc).isoformat(), email, name, "SKIPPED_BAD_CHAR", "", mailbox])
+            continue
+        except Exception as e:
+            rows.append([datetime.now(timezone.utc).isoformat(), email, name, "SKIPPED_ERROR", str(e)[:50], mailbox])
+            continue
         res = gw_send(key, mailbox, email, subject, html)
         status = "SENT" if res else "SEND_FAILED"
         rows.append([datetime.now(timezone.utc).isoformat(), email, name, status,
