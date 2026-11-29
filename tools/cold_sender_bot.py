@@ -20,6 +20,7 @@ BASE = os.path.dirname(__file__)
 LEADS_F = os.path.join(BASE, "apify_leads.json")
 LOG_F = os.path.join(BASE, "cold_sent_log.csv")
 SIG_F = os.path.join(BASE, "signature_nico.html")
+SUPP_F = os.path.join(BASE, "suppression_list.json")
 API = "https://api.mistral.ai/v1/connectors/gmail/tools/send_email/call"
 MAILBOXES = ["gmail_cred11788539", "irebamiwaree", "shopify"]
 PER_MAILBOX_CAP = 170
@@ -42,6 +43,15 @@ def get_key():
     if not key:
         sys.exit("FATAL: MISTRAL_API_KEY secret is empty.")
     return key
+
+def load_suppression():
+    """Emails and domains we must never contact again (removals, perm bounces, junk)."""
+    emails, domains = set(), set()
+    if os.path.exists(SUPP_F):
+        data = json.load(open(SUPP_F))
+        emails = {e.lower().strip() for e in data.get("emails", [])}
+        domains = {d.lower().strip() for d in data.get("domains", [])}
+    return emails, domains
 
 def daily_cap():
     today = datetime.now(timezone.utc).date().isoformat()
@@ -146,8 +156,9 @@ def main():
         print(f"Daily cap {cap} reached ({n_today} sent today). Done.")
         return
     leads = json.load(open(LEADS_F))
+    supp_emails, supp_domains = load_suppression()
     per_mb = per_mailbox_cap()
-    print(f"COLD SENDER v2 {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} | cap {cap} | today {n_today} | quota {quota} | per-mailbox {per_mb} | queue {len(leads)}")
+    print(f"COLD SENDER v2 {datetime.now(timezone.utc):%Y-%m-%d %H:%M UTC} | cap {cap} | today {n_today} | quota {quota} | per-mailbox {per_mb} | queue {len(leads)} | suppressed {len(supp_emails)} emails / {len(supp_domains)} domains")
     rows = []
     for lead in leads:
         if quota <= 0:
@@ -156,6 +167,9 @@ def main():
         site = (lead.get("site") or "").strip()
         email = (lead.get("email") or "").strip().lower()
         if not name or not site or email in sent or not site.startswith("http"):
+            continue
+        if email in supp_emails or any(email.endswith("@" + d) or email.endswith("." + d) for d in supp_domains):
+            rows.append([datetime.now(timezone.utc).isoformat(), email, name, "SUPPRESSED", "", ""])
             continue
         mailbox = next((m for m in MAILBOXES if mb_today[m] < per_mb), None)
         if mailbox is None:
