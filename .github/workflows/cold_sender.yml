@@ -27,4 +27,6 @@ jobs:
           git config user.email "actions@noreply.github.com"
           git add tools/cold_sent_log.csv
           git diff --cached --quiet || git commit -m "Cold sender log update $(date -u +%F-%H%M)"
+          git pull --rebase origin vibe/higgsfield-driver-a4cc2b || true
           git push
+          git push 2>/dev/null || (git pull --rebase origin vibe/higgsfield-driver-a4cc2b && git push)
