@@ -719,5 +719,1153 @@
   "email": "info@fullcirclechicago.com",
   "category": "Pilates studio",
   "city": "1937 N Damen Ave, Chicago, IL 60647"
+ },
+ {
+  "name": "CorePower Yoga - Tribeca",
+  "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/tribeca",
+  "email": "tori.trexler@corepoweryoga.com",
+  "category": "Yoga studio, Body shaping class",
+  "city": "25 Hudson St, New York, NY 10013"
+ },
+ {
+  "name": "Equinox Wall Street",
+  "site": "https://www.equinox.com/clubs/new-york/downtown/wallstreet?cid=gmb",
+  "email": "cierra.cortez@equinox.com",
+  "category": "Yoga studio, Fitness center",
+  "city": "14 Wall St, New York, NY 10005"
+ },
+ {
+  "name": "CorePower Yoga - Flatiron",
+  "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/flatiron",
+  "email": "gabriella.lopez@corepoweryoga.com",
+  "category": "Yoga studio, Body shaping class",
+  "city": "32 W 18th St, New York, NY 10011"
+ },
+ {
+  "name": "Equinox Dumbo",
+  "site": "https://www.equinox.com/clubs/new-york/brooklyn/dumbo?cid=gmb",
+  "email": "kelvin.acevedo@equinox.com",
+  "category": "Yoga studio, Fitness center",
+  "city": "117 Front St, Brooklyn, NY 11201"
+ },
+ {
+  "name": "CorePower Yoga - UES 85th & Lex",
+  "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/ues-85th-and-lex",
+  "email": "conner.meenan@corepoweryoga.com",
+  "category": "Yoga studio, Fitness center",
+  "city": "1253 Lexington Ave, New York, NY 10028"
+ },
+ {
+  "name": "CorePower Yoga - The Village",
+  "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/the-village",
+  "email": "serina.karkhanis@corepoweryoga.com",
+  "category": "Yoga studio, Body shaping class",
+  "city": "56 W 8th St, New York, NY 10011"
+ },
+ {
+  "name": "CorePower Yoga - Bryant Park",
+  "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/bryant-park",
+  "email": "emma.buchanan@corepoweryoga.com",
+  "category": "Yoga studio, Body shaping class",
+  "city": "24 West 40th Street Mezzanine Level, New York, NY 10018"
+ },
+ {
+  "name": "CorePower Yoga - NoHo",
+  "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/noho",
+  "email": "adrianne.morrow-jones@corepoweryoga.com",
+  "category": "Yoga studio, Body shaping class",
+  "city": "59 Bleecker St, New York, NY 10012"
+ },
+ {
+  "name": "Equinox Tribeca",
+  "site": "https://www.equinox.com/clubs/new-york/downtown/tribeca?cid=gmb",
+  "email": "manyah.seisay@equinox.com",
+  "category": "Yoga studio, Fitness center",
+  "city": "54 Murray St, New York, NY 10007"
+ },
+ {
+  "name": "Equinox SoHo",
+  "site": "https://www.equinox.com/clubs/new-york/downtown/soho?cid=gmb",
+  "email": "julie.fanning@equinox.com",
+  "category": "Yoga studio, Fitness center",
+  "city": "69 Prince St, New York, NY 10012"
+ },
+ {
+  "name": "CorePower Yoga - NoMad",
+  "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/nomad",
+  "email": "kelly.chan@corepoweryoga.com",
+  "category": "Yoga studio, Body shaping class",
+  "city": "29 W 30th St Suite B, New York, NY 10001"
+ },
+ {
+  "name": "CorePower Yoga - Rockefeller Center",
+  "site": "https://www.corepoweryoga.com/yoga-studios/ny/new-york-city/rock-center",
+  "email": "lora.strum@corepoweryoga.com",
+  "category": "Yoga studio, Body shaping class",
+  "city": "12 W 48th St, New York, NY 10036"
+ },
+ {
+  "name": "Equinox Bond Street",
+  "site": "https://www.equinox.com/clubs/new-york/downtown/bondst?cid=gmb",
+  "email": "nikki.williams@equinox.com",
+  "category": "Yoga studio, Fitness center",
+  "city": "0 Bond St, New York, NY 10012"
+ },
+ {
+  "name": "Equinox Printing House",
+  "site": "https://www.equinox.com/clubs/new-york/downtown/printinghouse?cid=gmb",
+  "email": "sean.jones@equinox.com",
+  "category": "Yoga studio, Fitness center",
+  "city": "421 Hudson St, New York, NY 10014"
+ },
+ {
+  "name": "Resolve Pilates",
+  "site": "https://www.resolvepilates.com/",
+  "email": "hello@resolvepilates.com",
+  "category": "Pilates studio",
+  "city": "Lower Level, 826 W Armitage Ave, Chicago, IL 60614"
+ },
+ {
+  "name": "Platform Pilates",
+  "site": "http://www.platformpilates.com/",
+  "email": "info@platformpilates.com",
+  "category": "Pilates studio",
+  "city": "445 W Erie St #106, Chicago, IL 60654"
+ },
+ {
+  "name": "Ab&Flow Pilates Studio",
+  "site": "https://abandflow.com/chicago",
+  "email": "hello@abandflow.com",
+  "category": "Pilates studio",
+  "city": "1704 N Wells St, Chicago, IL 60614"
+ },
+ {
+  "name": "Temazcal Studio",
+  "site": "https://www.temazcalpilatesstudio.com/",
+  "email": "temazcalstudio@gmail.com",
+  "category": "Pilates studio, Wellness center",
+  "city": "1522 W 18th St, Chicago, IL 60608"
+ },
+ {
+  "name": "Logan Square Pilates + Core",
+  "site": "https://www.logansquarepilates.com/",
+  "email": "info@logansquarepilates.com",
+  "category": "Pilates studio, Yoga studio",
+  "city": "2774 N Milwaukee Ave, Chicago, IL 60647"
+ },
+ {
+  "name": "The Sol Room",
+  "site": "http://thesolroom.com/",
+  "email": "help@thesolroom.com",
+  "category": "Pilates studio",
+  "city": "647 W Randolph St, Chicago, IL 60661"
+ },
+ {
+  "name": "Pure Pilates Chicago",
+  "site": "http://purepilateschicago.com/",
+  "email": "purepilateschicago@gmail.com",
+  "category": "Pilates studio, Personal trainer",
+  "city": "833 W Chicago Ave #600, Chicago, IL 60642"
+ },
+ {
+  "name": "LRO Fitness -Pilates & Posture Alignment",
+  "site": "http://www.lrofitness.com/",
+  "email": "info@lrofitness.com",
+  "category": "Pilates studio",
+  "city": "133 N Jefferson St Ste 608 & 610, Chicago, IL 60611"
+ },
+ {
+  "name": "Motus Functional Fitness and Pilates",
+  "site": "http://motusffp.com/",
+  "email": "info@motusffp.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "409 W Huron St #300, Chicago, IL 60654"
+ },
+ {
+  "name": "FS8 Lakeview Chi",
+  "site": "https://fs8.com/studio/lakeviewchi/",
+  "email": "lakeviewchi@fs8studio.com",
+  "category": "Pilates studio",
+  "city": "3014 N Ashland Ave, Chicago, IL 60657"
+ },
+ {
+  "name": "Resistance Lagree",
+  "site": "https://resistancelagree.com/studios/wicker-park?utm_source=google&utm_medium=organic&utm_campaign=gbp_wicker_park&utm_id=gbp_wicker_park&utm_content=website&ad_platform=other&ad_account_id=owned",
+  "email": "info@resistancechicago.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "1271 N Milwaukee Ave, Chicago, IL 60622"
+ },
+ {
+  "name": "The Studio Beverly",
+  "site": "http://www.thestudiobeverly.com/",
+  "email": "info@thestudiobeverly.com",
+  "category": "Yoga studio",
+  "city": "2501 W 103rd St Ste 207, Chicago, IL 60655"
+ },
+ {
+  "name": "Metaphysical Pilates",
+  "site": "https://www.metaphysicalpilates.com/",
+  "email": "info@metaphysicalpilates.com",
+  "category": "Pilates studio",
+  "city": "1048 W Fulton Market, Chicago, IL 60607"
+ },
+ {
+  "name": "Studio Fala Moves",
+  "site": "https://falamoves.lovable.app/",
+  "email": "falamoves@gmail.com",
+  "category": "Pilates studio",
+  "city": "730 N Franklin St Ste 201, Chicago, IL 60654"
+ },
+ {
+  "name": "Frog Temple Pilates Studio",
+  "site": "http://www.frogtemple.com/",
+  "email": "frogtemplestudio@gmail.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "1635 W Cortland St #2, Chicago, IL 60622"
+ },
+ {
+  "name": "Pilates + Coffee",
+  "site": "http://www.pilatesandcoffee.com/",
+  "email": "hello@pilatesandcoffeechicago.com",
+  "category": "Pilates studio, Coffee shop",
+  "city": "2144 W Roscoe St Unit b, Chicago, IL 60618"
+ },
+ {
+  "name": "Fire Pilates",
+  "site": "https://thefirepilates.com/",
+  "email": "firepilates@gmail.com",
+  "category": "Pilates studio",
+  "city": "Pulse Dance Studio, 6800 Cermak Rd, Berwyn, IL 60402"
+ },
+ {
+  "name": "Tabpilates & Bodyworks Center Inc",
+  "site": "http://tabpilates.com/",
+  "email": "tab@tabpilates.com",
+  "category": "Pilates studio",
+  "city": "6200 S Drexel Ave, Chicago, IL 60637"
+ },
+ {
+  "name": "JETSET Pilates - Lincoln Park",
+  "site": "https://jetsetpilates.com/il/lincoln-park/",
+  "email": "lincolnpark@jetsetpilates.com",
+  "category": "Pilates studio, Fitness studio",
+  "city": "1953 N Clybourn Ave, Chicago, IL 60614"
+ },
+ {
+  "name": "Namastate of Mind",
+  "site": "https://www.namastateofmind.com/",
+  "email": "connect@namastateofmind.com",
+  "category": "Pilates studio, Meditation center",
+  "city": "1222 W Webster Ave, Chicago, IL 60614"
+ },
+ {
+  "name": "Morning Bird Studio",
+  "site": "http://morningbirdchicago.com/",
+  "email": "morningbirdchicago@gmail.com",
+  "category": "Fitness center",
+  "city": "3738 N Lincoln Ave, Chicago, IL 60613"
+ },
+ {
+  "name": "The Wrkt Chicago",
+  "site": "https://www.thewrkt.co/chicago",
+  "email": "help@thewrkt.com",
+  "category": "Pilates studio",
+  "city": "1019 W Lake St, Chicago, IL 60607"
+ },
+ {
+  "name": "Reach Pilates Inc",
+  "site": "http://www.allwithinreachpilates.com/",
+  "email": "reachpilateschicago@gmail.com",
+  "category": "Pilates studio",
+  "city": "2024 W Roscoe St, Chicago, IL 60618"
+ },
+ {
+  "name": "Be Studio Pilates",
+  "site": "http://www.bestudiopilates.com/",
+  "email": "tonray@bestudiopilates.com",
+  "category": "Pilates studio",
+  "city": "1802 W Berteau Ave #214, Chicago, IL 60613"
+ },
+ {
+  "name": "Pilates Artistry Training & Education",
+  "site": "http://www.pilatesartistry.com/",
+  "email": "info@pilatesartistry.com",
+  "category": "Pilates studio",
+  "city": "4507 N Ravenswood Ave #108, Chicago, IL 60640"
+ },
+ {
+  "name": "Centered on North",
+  "site": "http://centeredonnorth.com/",
+  "email": "centeredonnorth@gmail.com",
+  "category": "Pilates studio",
+  "city": "435 W North Ave, Chicago, IL 60610"
+ },
+ {
+  "name": "Artisan Pilates",
+  "site": "http://www.artisanpilates.com/",
+  "email": "info@artisanpilates.com",
+  "category": "Physical fitness program",
+  "city": "740 N Franklin St #10, Chicago, IL 60654"
+ },
+ {
+  "name": "Align Pilates & Movement",
+  "site": "http://www.alignpilatesmovement.com/",
+  "email": "alignpilatesmovement@gmail.com",
+  "category": "Pilates studio",
+  "city": "3201 W Addison St, Chicago, IL 60618"
+ },
+ {
+  "name": "BODYBAR Pilates - Oak Park",
+  "site": "https://bodybarpilates.com/studios/illinois/oak-park/?utm_source=gbp_location_id=48916",
+  "email": "oakpark@bodybarpilates.com",
+  "category": "Pilates studio",
+  "city": "106 N Maple Ave, Oak Park, IL 60301"
+ },
+ {
+  "name": "Pilates in Mind",
+  "site": "http://pilatesinmindchicago.com/",
+  "email": "pilatesinmindchicago@gmail.com",
+  "category": "Pilates studio",
+  "city": "4809 N Ravenswood Ave #119, Chicago, IL 60640"
+ },
+ {
+  "name": "Village Pilates Studio",
+  "site": "http://www.villagepilatesstudio.com/",
+  "email": "info@villagepilatesstudio.com",
+  "category": "Pilates studio",
+  "city": "411 Marengo Ave, Forest Park, IL 60130"
+ },
+ {
+  "name": "btone FITNESS Lakeview",
+  "site": "https://www.btonefitness.com/locations/lakeview",
+  "email": "lakeview@btonefitness.com",
+  "category": "Pilates studio",
+  "city": "556 W Diversey Pkwy, Chicago, IL 60614"
+ },
+ {
+  "name": "River West Fitness",
+  "site": "http://riverwestfitness.com/",
+  "email": "riverwestfit@gmail.com",
+  "category": "Fitness center",
+  "city": "664 W Hubbard St #200, Chicago, IL 60654"
+ },
+ {
+  "name": "Page One Pilates",
+  "site": "http://pageonepilates.com/",
+  "email": "hello@pageonepilates.com",
+  "category": "Pilates studio",
+  "city": "213 N Morgan St #1c, Chicago, IL 60607"
+ },
+ {
+  "name": "Flow Studio",
+  "site": "http://flowchicago.com/",
+  "email": "info@flowchicago.com",
+  "category": "Pilates studio, Massage therapist",
+  "city": "2248 N Clark St, Chicago, IL 60614"
+ },
+ {
+  "name": "105F Hot Yoga, Pilates & Wellness - South Loop",
+  "site": "http://www.105f.com/",
+  "email": "info@105f.com",
+  "category": "Yoga studio",
+  "city": "47 W Polk St, Chicago, IL 60605"
+ },
+ {
+  "name": "BossFit Studios",
+  "site": "https://www.bossfitstudios.com/",
+  "email": "info@bossfitstudios.com",
+  "category": "Pilates studio",
+  "city": "848 W Eastman St Rear Entrance, Chicago, IL 60642"
+ },
+ {
+  "name": "Half Moon Yoga & Pilates Studio",
+  "site": "https://www.halfmoonchicago.com/",
+  "email": "hello@halfmoonchicago.com",
+  "category": "Pilates studio, Yoga studio",
+  "city": "1133 S Wabash Ave Ste 101, Chicago, IL 60605"
+ },
+ {
+  "name": "True Pilates Chicago",
+  "site": "https://www.truepilateschicago.com/",
+  "email": "truepilateschi@gmail.com",
+  "category": "Pilates studio",
+  "city": "770 N Halsted St Ste 100n, Chicago, IL 60642"
+ },
+ {
+  "name": "M\u014dtiv Fitness",
+  "site": "https://motivfitness.com/austin-location/",
+  "email": "austin@motivfitness.com",
+  "category": "Physical fitness program, Event venue",
+  "city": "809 S Lamar Blvd Ste K, Austin, TX 78704"
+ },
+ {
+  "name": "Life Time",
+  "site": "https://www.lifetime.life/locations/ny/dumbo.html?utm_source=google&utm_medium=local&utm_campaign=google-local-club",
+  "email": "dumbo@ltfinc.onmicrosoft.com",
+  "category": "Gym, Basketball court",
+  "city": "168 Front St, Brooklyn, NY 11201"
+ },
+ {
+  "name": "barre3",
+  "site": "http://barre3.com/studio-locations/austin-downtown",
+  "email": "onlinesupport@barre3.com",
+  "category": "Gym",
+  "city": "115 Sandra Muraida Way, Austin, TX 78703"
+ },
+ {
+  "name": "[solidcore] Downtown Austin",
+  "site": "https://solidcore.co/studios/downtown?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+  "email": "downtownaustin@solidcore.co",
+  "category": "Pilates studio, Fitness center",
+  "city": "204 Colorado St, Austin, TX 78701"
+ },
+ {
+  "name": "HEAT Bootcamp",
+  "site": "http://www.heatbootcamp.com/",
+  "email": "info@heatbootcamp.com",
+  "category": "Fitness center, Boot camp",
+  "city": "2210 S 1st St #A, Austin, TX 78704"
+ },
+ {
+  "name": "Urban Lagree - East Austin",
+  "site": "http://www.urbanlagree.com/",
+  "email": "info@urbanlagree.com",
+  "category": "Fitness center",
+  "city": "1212 Chicon St #104, Austin, TX 78702"
+ },
+ {
+  "name": "TruFusion South Austin",
+  "site": "http://www.trufusionsouthaustin.com/",
+  "email": "studio109@trufusionstudio.com",
+  "category": "Yoga studio, Boxing gym",
+  "city": "4211 S Lamar Blvd Ste B-07, Austin, TX 78704"
+ },
+ {
+  "name": "YTX Yoga, Cycling, Pilates, & Strength Training",
+  "site": "https://www.ytxaustin.com/",
+  "email": "info@ytxaustin.com",
+  "category": "Yoga studio, Boot camp",
+  "city": "2609 Perseverance Dr, Austin, TX 78731"
+ },
+ {
+  "name": "Fitcidence",
+  "site": "https://fitcidence.com/",
+  "email": "studio@fitcidence.com",
+  "category": "Physical fitness program, Hip hop dance class",
+  "city": "2921 E 17th St Ste 100, Austin, TX 78702"
+ },
+ {
+  "name": "Athletic Outcomes",
+  "site": "https://athleticoutcomes.com/riverside",
+  "email": "staff@athleticoutcomes.com",
+  "category": "Gym, Fitness center",
+  "city": "2301-A E Riverside Dr #50, Austin, TX 78741"
+ },
+ {
+  "name": "Grit ATX",
+  "site": "https://www.grit-atx.com/",
+  "email": "hey@grit-atx.com",
+  "category": "Fitness center",
+  "city": "4704B E Cesar Chavez St, Austin, TX 78702"
+ },
+ {
+  "name": "BASE",
+  "site": "https://baseatx.com/",
+  "email": "team@baseatx.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "1401 Art Dilly Dr., Austin, TX 78702"
+ },
+ {
+  "name": "Core Fitness & Physical Therapy",
+  "site": "https://corefitnesspt.com/",
+  "email": "dianefidler@corefitnesspt.com",
+  "category": "Pilates studio, Physical therapy clinic",
+  "city": "2940 W 95th St, Evergreen Park, IL 60805"
+ },
+ {
+  "name": "Studio 1002 Pilates",
+  "site": "https://www.chicagoathleticclubs.com/pilates-studios#studio-1002",
+  "email": "info@vitalitystudios.com",
+  "category": "Pilates studio",
+  "city": "1002 W Diversey Pkwy, Chicago, IL 60614"
+ },
+ {
+  "name": "LightSpace Pilates & Wellness",
+  "site": "http://lightspacechicago.com/",
+  "email": "info@lightspacechicago.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "2732 N Clark St Fl 2, Chicago, IL 60614"
+ },
+ {
+  "name": "Old Irving Park Yoga & Pilates",
+  "site": "http://oldirvingparkyoga.com/",
+  "email": "kathryn@oldirvingparkyoga.com",
+  "category": "Pilates studio, Yoga studio",
+  "city": "4316 W Irving Park Rd, Chicago, IL 60641"
+ },
+ {
+  "name": "Pilates Practice Inc.",
+  "site": "http://pilatespracticechicago.com/",
+  "email": "julie@pilatespracticechicago.com",
+  "category": "Pilates studio, Physical fitness program",
+  "city": "1016 N Dearborn Pkwy, Chicago, IL 60610"
+ },
+ {
+  "name": "Movement Med",
+  "site": "https://movementmedchicago.com/?utm_source=GMBmain&utm_medium=organic",
+  "email": "shane@movementmedchicago.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "142 E Ontario St Ste 1750, Chicago, IL 60611"
+ },
+ {
+  "name": "Studio Forma",
+  "site": "http://studioforma.com/",
+  "email": "contact@studioforma.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "1446 W Barry Ave Floor 1, Chicago, IL 60657"
+ },
+ {
+  "name": "[solidcore] River North",
+  "site": "https://solidcore.co/studios/river-north?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+  "email": "rivernorth@solidcore.co",
+  "category": "Pilates studio, Fitness center",
+  "city": "463 W Chicago Ave, Chicago, IL 60654"
+ },
+ {
+  "name": "Core Evolution",
+  "site": "http://core-evolution.com/",
+  "email": "info@core-evolution.com",
+  "category": "Pilates studio, Personal trainer",
+  "city": "650 N Dearborn St #250, Chicago, IL 60654"
+ },
+ {
+  "name": "[solidcore] Wicker Park",
+  "site": "https://solidcore.co/studios/wicker-park?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+  "email": "wickerpark@solidcore.co",
+  "category": "Pilates studio, Fitness center",
+  "city": "1642 W Division St, Chicago, IL 60622"
+ },
+ {
+  "name": "[solidcore] Boystown",
+  "site": "https://solidcore.co/studios/boystown?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+  "email": "boystown@solidcore.co",
+  "category": "Pilates studio, Fitness center",
+  "city": "3312 N Broadway, Chicago, IL 60657"
+ },
+ {
+  "name": "BodySense - Holistic Wellness Center & Spa",
+  "site": "http://www.bodysenseusa.com/",
+  "email": "customerservice@bodysenseusa.com",
+  "category": "Massage therapist, Acupuncture clinic",
+  "city": "2212 SW 22nd Ave, Miami, FL 33145"
+ },
+ {
+  "name": "Mint Wellness Center FL",
+  "site": "http://mintwellness.center/",
+  "email": "info@mintwellness.center",
+  "category": "Spa, Beautician",
+  "city": "5631 Biscayne Blvd, Miami, FL 33137"
+ },
+ {
+  "name": "Spa 101",
+  "site": "https://www.spa101miami.com/?SEO_id=GMB-AMER--S-MIABMHF-1",
+  "email": "contact@spa101miami.com",
+  "category": "Massage spa, Spa",
+  "city": "101 Ocean Dr, Miami Beach, FL 33139"
+ },
+ {
+  "name": "Pause Brickell",
+  "site": "https://pausestudio.com/locations/brickell",
+  "email": "brickell@pausestudio.com",
+  "category": "Wellness center, Health spa",
+  "city": "25 SW 9th St, Miami, FL 33130"
+ },
+ {
+  "name": "K'Alma Spa",
+  "site": "https://kalmaspas.com/",
+  "email": "reservations@kalmaspas.com",
+  "category": "Massage spa, Day spa",
+  "city": "1144 Ocean Dr Lower Level, Miami Beach, FL 33139"
+ },
+ {
+  "name": "Privai Spa + Fitness at Kimpton EPIC Hotel Miami",
+  "site": "https://kimptonepic.privaispas.com/",
+  "email": "spaconcierge@privaispas.com",
+  "category": "Spa and health club, Day spa",
+  "city": "270 Biscayne Blvd Way, Miami, FL 33131"
+ },
+ {
+  "name": "Sunshine wellness spa",
+  "site": "http://sunshinespa.biz/",
+  "email": "huifying@gmail.com",
+  "category": "Massage spa",
+  "city": "1300 Collins Ave # A-1, Miami Beach, FL 33139"
+ },
+ {
+  "name": "Leaf Spa at Brickell Arch",
+  "site": "https://leafspas.com/",
+  "email": "reservations@leafspas.com",
+  "category": "Spa, Day spa",
+  "city": "1395 Brickell Ave, Miami, FL 33131"
+ },
+ {
+  "name": "Bamford Wellness Spa",
+  "site": "https://www.1hotels.com/south-beach/do/bamford-wellness-spa?utm_source=google-gbp&utm_medium=organic&utm_campaign=gbp",
+  "email": "bamfordhaybarnspa@1hotels.com",
+  "category": "Spa, Day spa",
+  "city": "2341 Collins Ave 2nd Floor, Miami Beach, FL 33139"
+ },
+ {
+  "name": "Inner Sol Studio",
+  "site": "https://innersolstudiochi.janeapp.com/",
+  "email": "alyssa@innersolstudiochi.com",
+  "category": "Pilates studio, Acupuncturist",
+  "city": "2158 W Grand Ave Unit 101, Chicago, IL 60612"
+ },
+ {
+  "name": "Forth Studio Chicago - Yoga, Strength Training, Pilates, Breathwork, Meditation, Deep Stretch + Soundbath",
+  "site": "http://forthstudiochicago.com/",
+  "email": "hello@forthstudiochicago.com",
+  "category": "Yoga studio",
+  "city": "2871 N Milwaukee Ave, Chicago, IL 60618"
+ },
+ {
+  "name": "[solidcore] West Loop",
+  "site": "https://solidcore.co/studios/west-loop?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+  "email": "westloop@solidcore.co",
+  "category": "Pilates studio, Fitness center",
+  "city": "7 S Halsted St, Chicago, IL 60661"
+ },
+ {
+  "name": "Pilatesinc",
+  "site": "http://pilatesinc.net/",
+  "email": "pilatesincchicago@gmail.com",
+  "category": "Pilates studio",
+  "city": "1113 W Armitage Ave, Chicago, IL 60614"
+ },
+ {
+  "name": "Pilates Advantage",
+  "site": "https://www.thepilatesadvantage.com/",
+  "email": "info@thepilatesadvantage.com",
+  "category": "Pilates studio",
+  "city": "4027 N Broadway, Chicago, IL 60613"
+ },
+ {
+  "name": "Flex Wellness - Activation & Pilates",
+  "site": "https://www.flexwellnesschicago.com/",
+  "email": "mauragatesatc@gmail.com",
+  "category": "Pilates studio",
+  "city": "Concourse Level, 195 Harbor Dr, Chicago, IL 60601"
+ },
+ {
+  "name": "Classic Pilates",
+  "site": "http://www.classicpilatesoakpark.com/",
+  "email": "classicpilatesinfo@gmail.com",
+  "category": "Pilates studio",
+  "city": "1116 Chicago Ave, Oak Park, IL 60302"
+ },
+ {
+  "name": "Haus of Drip, Spa & Wellness",
+  "site": "http://www.hausofdripspawellness.com/",
+  "email": "info@hausofdripspawellness.com",
+  "category": "Medical spa",
+  "city": "1891 Billingsgate Cir # D, Henrico, VA 23238"
+ },
+ {
+  "name": "Temple of Wellness",
+  "site": "http://www.templeofwellness.com/",
+  "email": "templeofwellness@gmail.com",
+  "category": "Wellness center, Alternative medicine practitioner",
+  "city": "1728 E 19th St #1a, Brooklyn, NY 11229"
+ },
+ {
+  "name": "Aqua Vida Aesthetics and Wellness",
+  "site": "https://www.aquavidamedspa.com/",
+  "email": "info@aquavidamedspa.com",
+  "category": "Medical spa",
+  "city": "467 Franklin St, Havre De Grace, MD 21078"
+ },
+ {
+  "name": "Spa West",
+  "site": "https://www.spawest.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp",
+  "email": "info@spawest.com",
+  "category": "Day spa, Beauty salon",
+  "city": "29109 Center Ridge Rd, Westlake, OH 44145"
+ },
+ {
+  "name": "ValaRiea WellSpa",
+  "site": "http://www.valariea.com/",
+  "email": "valarieawc@gmail.com",
+  "category": "Spa, Laser hair removal service",
+  "city": "2022 S Stewart Ave, Springfield, MO 65804"
+ },
+ {
+  "name": "Red Light Wellness",
+  "site": "https://www.redlight-wellness.com/",
+  "email": "info@redlight-wellness.com",
+  "category": "Manufacturer",
+  "city": "4515 Miami St, St. Louis, MO 63116"
+ },
+ {
+  "name": "Caras Clinic Aesthetics and Wellness",
+  "site": "https://www.injectablesbymina.com/",
+  "email": "info@injectablesbymina.com",
+  "category": "Medical spa, Beauty salon",
+  "city": "927 The Queensway #3, Etobicoke, ON M8Z 5Z7, Canada"
+ },
+ {
+  "name": "Drip Medi Spa",
+  "site": "http://dripmedispa.com/",
+  "email": "hi@dripmedispa.com",
+  "category": "Medical spa, Skin care clinic",
+  "city": "15 S Dean St, Englewood, NJ 07631"
+ },
+ {
+  "name": "Pilates Connection",
+  "site": "https://www.pilatesconnectionchicago.com/",
+  "email": "info@pilatesconnectionchicago.com",
+  "category": "Pilates studio",
+  "city": "1609 Oak Ave, Evanston, IL 60201"
+ },
+ {
+  "name": "Continuum Fitness Studio",
+  "site": "https://www.thepracticeclub.com/continuum",
+  "email": "hello@thepracticeclub.com",
+  "category": "Fitness center",
+  "city": "311 N Aberdeen St, Chicago, IL 60607"
+ },
+ {
+  "name": "Connect 3 Pilates",
+  "site": "http://www.connect3pilates.com/",
+  "email": "kelly.nyhan@gmail.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "415 W Huron St #2E, Chicago, IL 60654"
+ },
+ {
+  "name": "[solidcore] Streeterville",
+  "site": "https://solidcore.co/studios/streeterville?utm_source=google&utm_medium=search&utm_campaign=gmb-listing&utm_content=local-listing",
+  "email": "streeterville@solidcore.co",
+  "category": "Pilates studio, Fitness center",
+  "city": "325 E Illinois St Ste R001B, Chicago, IL 60611"
+ },
+ {
+  "name": "The Bar Method Chicago - South Loop",
+  "site": "https://barmethod.com/locations/chicago-southloop/?utm_source=google&utm_medium=organic-businesslisting&utm_campaign=gbp-listing&utm_content=tbm62",
+  "email": "chicago-southloop@barmethod.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "2112 S Michigan Ave, Chicago, IL 60616"
+ },
+ {
+  "name": "Engage Pilates",
+  "site": "http://www.engagepilatesstudio.com/",
+  "email": "hello@engagepilatesstudio.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "3950 Church St, Evanston, IL 60203"
+ },
+ {
+  "name": "Taylored Movements, Inc.",
+  "site": "https://www.tayloredmovements.com/",
+  "email": "tayloredmovements@gmail.com",
+  "category": "Pilates studio",
+  "city": "N Cleaver St, Chicago, IL 60642"
+ },
+ {
+  "name": "CHI50 Megaformer Chicago",
+  "site": "https://www.chi50.com/",
+  "email": "info@chi50.com",
+  "category": "Gym",
+  "city": "3220 N Lincoln Ave, Chicago, IL 60657"
+ },
+ {
+  "name": "Lympha Spa & Massage",
+  "site": "https://lymphaspaandmassage.com/",
+  "email": "fiona@lymphaspaandmassage.com",
+  "category": "Massage therapist, Day spa",
+  "city": "13137 University Ave #100, Clive, IA 50325"
+ },
+ {
+  "name": "Speakeasy Wellness",
+  "site": "https://speakeasywellness.ca/",
+  "email": "hello@speakeasywellness.ca",
+  "category": "Medical spa",
+  "city": "370 Wilson St E, Ancaster, ON L9G 4S4, Canada"
+ },
+ {
+  "name": "Class Skin Wellness Center & Spa Skin Body Care",
+  "site": "http://classskinwellnesscenter.com/",
+  "email": "the.classskincare@gmail.com",
+  "category": "Lymph drainage therapist, Facial spa",
+  "city": "3133 Central Ave #103, Union City, NJ 07087"
+ },
+ {
+  "name": "Respire Salt Spa",
+  "site": "https://www.respiresaltspa.com/",
+  "email": "breathefreely@respiresaltspa.com",
+  "category": "Spa",
+  "city": "14 S Short St, Troy, OH 45373"
+ },
+ {
+  "name": "The Wellness Center at Antioch College",
+  "site": "https://antiochcollege.edu/wellness-center/",
+  "email": "wellnessfrontdesk@antiochcollege.edu",
+  "category": "Wellness center",
+  "city": "240 E South College St, Yellow Springs, OH 45387"
+ },
+ {
+  "name": "Barre Fusion",
+  "site": "https://barrefusionatl.com/",
+  "email": "barrefusionatl@gmail.com",
+  "category": "Fitness center",
+  "city": "2951 N Druid Hills Rd, Atlanta, GA 30329"
+ },
+ {
+  "name": "Pink Barre",
+  "site": "http://www.pink-barre.com/",
+  "email": "kamila@pink-barre.com",
+  "category": "Physical fitness program, Ballet school",
+  "city": "inside Luma Dance, 4920 Roswell Rd, Sandy Springs, GA 30342"
+ },
+ {
+  "name": "Tri Barre",
+  "site": "https://www.tribarreatl.com/",
+  "email": "tribarreatl@gmail.com",
+  "category": "Fitness center",
+  "city": "365 Peachtree Hills Ave NE Unit 204, Atlanta, GA 30305"
+ },
+ {
+  "name": "Raising Your Barre",
+  "site": "http://www.raisingyourbarre.com/",
+  "email": "info@raisingyourbarre.com",
+  "category": "Pilates studio",
+  "city": "1390 Memorial Dr SE Ste B, Atlanta, GA 30317"
+ },
+ {
+  "name": "The Sky Barre Downtown Beltline",
+  "site": "http://www.theskybarre.com/",
+  "email": "info@theskybarre.com",
+  "category": "Fitness center, Amusement center",
+  "city": "210 Bill Kennedy Wy SE #902, Atlanta, GA 30316"
+ },
+ {
+  "name": "Avant Garde Total Wellness Centers",
+  "site": "http://avantgardetotalwellness.zoca.com/",
+  "email": "info@agtwc.com",
+  "category": "Spa, Lymph drainage therapist",
+  "city": "66 Newark Pompton Turnpike, Riverdale, NJ 07457"
+ },
+ {
+  "name": "A to Zen Bodyworks Healing Spa",
+  "site": "http://atozenbodyworks.com/",
+  "email": "massage@atozenbodyworks.com",
+  "category": "Massage spa, Day spa",
+  "city": "520 Stokes Rd # C2, Medford, NJ 08055"
+ },
+ {
+  "name": "EOS Medical Spa",
+  "site": "https://www.eosmedspa.com/",
+  "email": "careteam@eos-stl.com",
+  "category": "Medical spa",
+  "city": "3860 S Lindbergh Blvd Ste 108, St. Louis, MO 63127"
+ },
+ {
+  "name": "Newest Beginnings Wellness Center",
+  "site": "https://www.newestbeginnings.com/",
+  "email": "info@newestbeginnings.com",
+  "category": "Medical spa, Facial spa",
+  "city": "357 US-9 Unit A7, Manalapan Township, NJ 07726"
+ },
+ {
+  "name": "East Bank Club",
+  "site": "http://www.eastbankclub.com/",
+  "email": "memberservices@eastbankclub.com",
+  "category": "Spa, Coffee shop",
+  "city": "500 N Kingsbury St, Chicago, IL 60654"
+ },
+ {
+  "name": "Elivate Med Spa and Wellness",
+  "site": "http://www.elivatemedspa.com/",
+  "email": "info@elivatemedspa.com",
+  "category": "Medical spa, Facial spa",
+  "city": "1455 E Putnam Ave, Old Greenwich, CT 06870"
+ },
+ {
+  "name": "Dante Salon & Wellness Spa",
+  "site": "http://www.dantesalonandspa.com/?y_source=1_MjAzOTM2MDgtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D",
+  "email": "contact@dantesalonandspa.com",
+  "category": "Beauty salon, Eyelash salon",
+  "city": "3943 Blenheim Blvd, Fairfax, VA 22030"
+ },
+ {
+  "name": "New Earth Wellness Centre LTD",
+  "site": "https://newearthwellness.ca/",
+  "email": "info@newearthwellness.ca",
+  "category": "Wellness center",
+  "city": "152 Lesperance Rd Unit 2, Tecumseh, ON N8N 1W1, Canada"
+ },
+ {
+  "name": "Pvolve Chicago - West Loop",
+  "site": "https://studios.pvolve.com/chicago-west-loop?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile&utm_content=chicago-west-loop",
+  "email": "chistudio@pvolve.com",
+  "category": "Pilates studio, Body shaping class",
+  "city": "730 W Randolph St, Chicago, IL 60661"
+ },
+ {
+  "name": "Ritual Hot Yoga - River North",
+  "site": "https://ritualhotyoga.com/",
+  "email": "chicagoconcierge@ritualhotyoga.com",
+  "category": "Yoga studio",
+  "city": "750 N Franklin St, Chicago, IL 60654"
+ },
+ {
+  "name": "Chi-Town Bodywork and Movement",
+  "site": "https://chibodyworkmovement.com/",
+  "email": "dbpogoff@gmail.com",
+  "category": "Wellness center",
+  "city": "142 E Ontario St Ste 1750, Chicago, IL 60611"
+ },
+ {
+  "name": "Life Time",
+  "site": "https://www.lifetime.life/locations/il/river-north-one-chicago?utm_source=google&utm_medium=local&utm_campaign=google-local-club",
+  "email": "rivernorthchicago@ltfinc.onmicrosoft.com",
+  "category": "Pilates studio, Athletic club",
+  "city": "15 W Chicago Ave, Chicago, IL 60654"
+ },
+ {
+  "name": "Equinox The Loop",
+  "site": "https://www.equinox.com/clubs/chicago/loop?cid=gmb",
+  "email": "alexis.normandia@equinox.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "200 W Monroe St, Chicago, IL 60606"
+ },
+ {
+  "name": "Step It Up With Steph Weight Loss for Women",
+  "site": "http://www.stepitupwithsteph.com/",
+  "email": "info@stepitupwithsteph.com",
+  "category": "Pilates studio, Gym",
+  "city": "980 N Michigan Ave Suite 1400, Chicago, IL 60611"
+ },
+ {
+  "name": "Lateral Fitness",
+  "site": "http://trainlateral.com/",
+  "email": "info@trainlateral.com",
+  "category": "Pilates studio, Golf instructor",
+  "city": "314 W Superior St, Chicago, IL 60654"
+ },
+ {
+  "name": "Equinox Fulton Market",
+  "site": "https://www.equinox.com/clubs/chicago/fulton-market?cid=gmb",
+  "email": "austin.musgrove@equinox.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "201 N Sangamon St, Chicago, IL 60607"
+ },
+ {
+  "name": "TREVI Longevity & Aesthetics Institute",
+  "site": "https://trevihealth.co/request-consultation?utm_source=google&utm_medium=gmb&utm_campaign=gmb&utm_term=north_shore",
+  "email": "connect@trevihealth.co",
+  "category": "Medical spa, Wellness center",
+  "city": "595 Elm Pl Ste 208, Highland Park, IL 60035"
+ },
+ {
+  "name": "Laser Skin & Wellness Center",
+  "site": "https://laserskinwellnessdesplaines.zoca.com/?utm_source=googlemaps&utm_medium=googlemaps&utm_campaign=googlemaps",
+  "email": "laserskinwellness99@gmail.com",
+  "category": "Laser hair removal service, Facial spa",
+  "city": "2454 E Dempster St #305, Des Plaines, IL 60016"
+ },
+ {
+  "name": "SkyBalance MedSpa",
+  "site": "https://www.skybalancemedspa.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+  "email": "skybalancemedspa@gmail.com",
+  "category": "Medical spa, Doctor",
+  "city": "1140 S Roselle Rd, Schaumburg, IL 60193"
+ },
+ {
+  "name": "The DRIPBaR Crown Point",
+  "site": "https://thedripbarcrownpoint.zoca.com/",
+  "email": "crownpoint185@thedripbar.com",
+  "category": "Wellness center, Weight loss service",
+  "city": "10480 Broadway, Crown Point, IN 46307"
+ },
+ {
+  "name": "VIO Med Spa | Upper Arlington",
+  "site": "https://viomedspa.com/upper-arlington/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=upper-arlington",
+  "email": "upperarlington@viomedspa.com",
+  "category": "Medical spa, Facial spa",
+  "city": "1659 W Lane Ave, Upper Arlington, OH 43221"
+ },
+ {
+  "name": "Beauty Culture MedSpa",
+  "site": "https://culturecollectivebrands.com/",
+  "email": "info@culturecollectivebrands.com",
+  "category": "Medical spa",
+  "city": "2525 S Telegraph Rd Suite 202, Bloomfield Hills, MI 48302"
+ },
+ {
+  "name": "VIO Med Spa | Strongsville",
+  "site": "https://viomedspa.com/strongsville/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=strongsville",
+  "email": "strongsville@viomedspa.com",
+  "category": "Medical spa, Facial spa",
+  "city": "13461 Pearl Rd, Strongsville, OH 44136"
+ },
+ {
+  "name": "Soho House Chicago",
+  "site": "https://www.sohohouse.com/houses/soho-house-chicago?utm_source=google&utm_medium=organic&utm_campaign=googlemybusiness",
+  "email": "membersupport@sohohouse.com",
+  "category": "Spa, Bar",
+  "city": "113-125 N Green St, Chicago, IL 60607"
+ },
+ {
+  "name": "Slimming Solutions Med Spa",
+  "site": "https://slimmingsolutionsspa.com/",
+  "email": "joi@slimmingsolutionsspa.com",
+  "category": "Medical spa, Facial spa",
+  "city": "501 SE Douglas St, Lee's Summit, MO 64063"
+ },
+ {
+  "name": "ICT Wellness and Aesthetics",
+  "site": "https://www.ictwellness.com/",
+  "email": "some@gmail.com",
+  "category": "Medical spa, Nutritionist",
+  "city": "2121 N Tyler Rd Ste 117, Wichita, KS 67212"
+ },
+ {
+  "name": "Bella Luna Aesthetics and Wellness",
+  "site": "http://www.bellalunamedispa.com/",
+  "email": "info@bellalunamedispa.com",
+  "category": "Medical spa, Facial spa",
+  "city": "1500 Main St Ste 109, Springfield, MA 01115"
+ },
+ {
+  "name": "Naturally You Med Spa | Wellness",
+  "site": "https://www.naturallyyoumichigan.com/?utm_source=GMB&utm_medium=local&utm_campaign=st-joseph-mi",
+  "email": "contact@naturallyyoumichigan.com",
+  "category": "Medical spa, Facial spa",
+  "city": "2795 Kimmel St, Stevensville, MI 49127"
+ },
+ {
+  "name": "Audience 1 Medical",
+  "site": "https://audience1medical.com/",
+  "email": "care@audience1medical.com",
+  "category": "Medical spa, IV therapy service",
+  "city": "6725 Miami Ave Ste 201, Madeira, OH 45243"
+ },
+ {
+  "name": "Elements Massage and Wellness of Tiffin LLC",
+  "site": "https://www.vagaro.com/elementsmassageandwellness",
+  "email": "elementsmw4u@gmail.com",
+  "category": "Massage therapist",
+  "city": "674 Miami St A, Tiffin, OH 44883"
+ },
+ {
+  "name": "Equinox Williamsburg",
+  "site": "https://www.equinox.com/clubs/new-york/brooklyn/williamsburg?cid=gmb",
+  "email": "seam.khan@equinox.com",
+  "category": "Gym, Fitness center",
+  "city": "246 Bedford Ave, Brooklyn, NY 11211"
+ },
+ {
+  "name": "CrossFit Virtuosity",
+  "site": "http://www.crossfitvirtuosity.com/",
+  "email": "contact@crossfitvirtuosity.com",
+  "category": "Gym, Personal trainer",
+  "city": "98 Bayard St, Brooklyn, NY 11222"
+ },
+ {
+  "name": "CrossFit Bridge & Tunnel",
+  "site": "https://www.crossfitcfbt.com/",
+  "email": "anthony@crossfitbridgeandtunnel.com",
+  "category": "Gym, Personal trainer",
+  "city": "16-11 George St, Ridgewood, NY 11385"
+ },
+ {
+  "name": "UNLEASHED NYC",
+  "site": "http://www.crossfitunleashed.com/",
+  "email": "info@crossfitunleashed.com",
+  "category": "Gym, Personal trainer",
+  "city": "36-42 37th St, Astoria, NY 11101"
+ },
+ {
+  "name": "CrossFit Gantry",
+  "site": "http://www.crossfitgantry.com/",
+  "email": "jay@crossfitgantry.com",
+  "category": "Fitness center",
+  "city": "10-19 46th Rd, Long Island City, NY 11101"
+ },
+ {
+  "name": "CrossFit Middle Village",
+  "site": "http://www.crossfitmiddlevillageandthecirchiit.com/",
+  "email": "julia@chromeintent.com",
+  "category": "Gym, Fitness center",
+  "city": "69-12 Metropolitan Ave, Middle Village, NY 11379"
+ },
+ {
+  "name": "South Brooklyn Weightlifting Club",
+  "site": "http://www.southbrooklynwc.com/",
+  "email": "getstrong@southbrooklynwc.com",
+  "category": "Personal trainer, Fitness center",
+  "city": "267 Douglass St #1, Brooklyn, NY 11217"
+ },
+ {
+  "name": "Equinox Brookfield Place",
+  "site": "https://www.equinox.com/clubs/new-york/downtown/brookfieldplace?cid=gmb",
+  "email": "ben.schofield@equinox.com",
+  "category": "Gym, Fitness center",
+  "city": "225 Liberty St, New York, NY 10281"
+ },
+ {
+  "name": "CrossFit Queens",
+  "site": "http://www.crossfitqueensny.com/",
+  "email": "info@crossfitqueens.com",
+  "category": "Gym, Consultant",
+  "city": "25-50 31st St, Astoria, NY 11102"
+ },
+ {
+  "name": "Equinox Orchard Street",
+  "site": "https://www.equinox.com/clubs/new-york/downtown/orchardst?cid=gmb",
+  "email": "natalie.gargiulo@equinox.com",
+  "category": "Gym, Fitness center",
+  "city": "200 Orchard St, New York, NY 10002"
+ },
+ {
+  "name": "CrossFit Dynamix",
+  "site": "http://www.crossfitdynamix.com/",
+  "email": "crossfitdynamix@gmail.com",
+  "category": "Gym",
+  "city": "36-05 20th Ave, Astoria, NY 11105"
+ },
+ {
+  "name": "The Borough: CrossFit East Harlem",
+  "site": "http://www.theboroughnyc.com/",
+  "email": "info@theboroughnyc.com",
+  "category": "Gym",
+  "city": "156 E 100th St, New York, NY 10029"
+ },
+ {
+  "name": "Hudson River Athletics",
+  "site": "https://www.hudsonriverathletics.com/",
+  "email": "info@hudsonriverathletics.com",
+  "category": "Gym, Fitness center",
+  "city": "333 Newark St., Hoboken, NJ 07030"
+ },
+ {
+  "name": "CrossFit Nine7",
+  "site": "http://www.crossfitnine7.com/",
+  "email": "mail@crossfitnine7.com",
+  "category": "Physical fitness program",
+  "city": "97 E Shore Rd, Manhasset, NY 11030"
+ },
+ {
+  "name": "Equinox Gold Coast",
+  "site": "https://www.equinox.com/clubs/chicago/goldcoast?cid=gmb",
+  "email": "dan.hagen@equinox.com",
+  "category": "Pilates studio, Fitness center",
+  "city": "900 N Michigan Ave, Chicago, IL 60611"
+ },
+ {
+  "name": "VIO Med Spa | Chesterfield",
+  "site": "https://viomedspa.com/chesterfield/?utm_source=google&utm_medium=organic&utm_campaign=gbp-listing&utm_content=chesterfield",
+  "email": "chesterfield@viomedspa.com",
+  "category": "Medical spa, Facial spa",
+  "city": "15872 Fountain Plaza Dr, Chesterfield, MO 63017"
  }
 ]
