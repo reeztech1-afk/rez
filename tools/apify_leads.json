@@ -1,12 +1,5 @@
 [
  {
-  "name": "Warrior Bridge",
-  "site": "http://www.warriorbridge.com/",
-  "email": "user@domain.com",
-  "category": "Yoga studio, Aikido school",
-  "city": "250 Front St, New York, NY 10038"
- },
- {
   "name": "Indigo Tribe Yoga",
   "site": "https://indigotribeyoga.com/",
   "email": "info@indigotribeyoga.com",
@@ -560,13 +553,6 @@
   "city": "4001 N Ravenswood Ave #404, Chicago, IL 60613"
  },
  {
-  "name": "Powell Pilates Chicago",
-  "site": "https://powellpilateschicago.com/",
-  "email": "example@mysite.com",
-  "category": "Pilates studio",
-  "city": "4357 N Lincoln Ave, Chicago, IL 60618"
- },
- {
   "name": "Performers Club West Town",
   "site": "https://performerspilates.com/",
   "email": "ap@performerspilates.com",
@@ -628,13 +614,6 @@
   "email": "goldcoast@jetsetpilates.com",
   "category": "Pilates studio, Fitness center",
   "city": "12 W Maple St 3rd Floor, Chicago, IL 60610"
- },
- {
-  "name": "Restore Pilates Chicago",
-  "site": "http://www.restorepilateschicago.com/?utm_source=google&utm_medium=wix_google_business_profile&utm_campaign=1119664285894380512",
-  "email": "info@mysite.com",
-  "category": "Pilates studio",
-  "city": "4845 N Damen Ave, Chicago, IL 60625"
  },
  {
   "name": "BODYBAR Pilates - Wicker Park",
