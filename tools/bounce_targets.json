@@ -102,13 +102,13 @@
   "message": "Hi Fear the Beard team, I reached out by email but it may not have landed, so I am sharing this here instead. I love how Fear the Beard keeps beard care simple and bundled for men who actually keep a routine. I put together a small unofficial concept of how a short video for your feed: oil dropped into a palm, worked through a full beard, ends on the comb pass and the bottle. Quick question: when someone clicks an ad for a bundle, do you want them landing on that kit or the bestsellers? Happy to send the link if you're curious. Best regards, Irebami Wareez"
  },
  {
-  "brand": "Nuvéa",
+  "brand": "Nuv\u00e9a",
   "root": "https://www.shopnuvea.com",
   "urls": [
    "https://www.shopnuvea.com/pages/contact",
    "https://www.shopnuvea.com"
   ],
-  "message": "Hey Nuvéa team, I reached out by email but it may not have landed, so I am sharing this here instead. I love that Nuvéa keeps the line tight and curl-focused, the kind of short ingredient list people screenshot. I put together a small unofficial concept of how a short video for your feed: a curl cream worked through damp hair section by section, ending on defined curls in motion. Quick question: when someone clicks your ad, do you want them landing on the hero product or the full line? Happy to send the link if you're curious. Best regards, Irebami Wareez"
+  "message": "Hey Nuv\u00e9a team, I reached out by email but it may not have landed, so I am sharing this here instead. I love that Nuv\u00e9a keeps the line tight and curl-focused, the kind of short ingredient list people screenshot. I put together a small unofficial concept of how a short video for your feed: a curl cream worked through damp hair section by section, ending on defined curls in motion. Quick question: when someone clicks your ad, do you want them landing on the hero product or the full line? Happy to send the link if you're curious. Best regards, Irebami Wareez"
  },
  {
   "brand": "Rafino Skin",
@@ -164,5 +164,16 @@
   ],
   "message": "Hey FORGO team, I built a small unofficial concept of how the waterless sticks could look as a short video for your feed. Quick question: when someone clicks an ad for the sticks, where do you want them to land? Happy to send the link if you are curious.",
   "note": "queued 2026-11-29 after third address bounce (samuel@byforgo.com 550 5.1.1)"
+ },
+ {
+  "brand": "Trynatics",
+  "root": "trynatics.com",
+  "urls": [
+   "https://trynatics.com",
+   "https://trynatics.com/contact",
+   "https://trynatics.com/pages/contact"
+  ],
+  "message": "Hey Trynatics team, I love how Trynatics backs its skincare claims with clinical results. That craft puts your customer at the center, the product is just their guide. The plan: you pick one product, we build a 15 second video where your customer wins and the product is the reason. Reply with the word STORY and yours is free.",
+  "note": "email support@trynatics.com went PERMANENT after 3 temp-delay retries (responder refused). Site forms never surfaced an address. Attempt contact form or IG."
  }
 ]
