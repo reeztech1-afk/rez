@@ -136,6 +136,27 @@ def ad_research(queries: list[str] | None = None, results_per_query: int = 10) -
 
 
 @mcp.tool()
+def harvest_leads(max_sites: int = 60) -> dict:
+    """Run the lead harvest bot: scrape eachspy directories for US fresh-state Shopify/Woo leads, MX-verify, prepend to queue."""
+    old = os.environ.get("HARVEST_MAX_SITES")
+    os.environ["HARVEST_MAX_SITES"] = str(max_sites)
+    try:
+        res = _run([sys.executable, os.path.join(TOOLS, "lead_harvest_bot.py")], timeout=1800)
+    finally:
+        if old is None:
+            os.environ.pop("HARVEST_MAX_SITES", None)
+        else:
+            os.environ["HARVEST_MAX_SITES"] = old
+    f = os.path.join(TOOLS, "harvest_report.json")
+    if os.path.exists(f):
+        try:
+            res["report"] = json.load(open(f))
+        except Exception:
+            pass
+    return res
+
+
+@mcp.tool()
 def add_leads(leads: list[dict]) -> dict:
     """Prepend leads to the send queue. Each: {name, site, email, category, city}. MX-verifies every email (constraint 3), dedupes vs queue, send log and suppression."""
     if not leads:

@@ -103,6 +103,7 @@ Processing pipeline (proven): fetch dataset → dedupe (queue + cold_sent_log + 
 |---|---|---|
 | Lead-replies (Bot 2) | BUILT, GREEN, cron 6h | — |
 | Cold sender v2 (Bot 2b) | BUILT, GREEN, cron 9AM+3PM NY | — |
+| Lead-harvest (Bot 4) | BUILT, GREEN (first run 2026-11-30: 11 verified leads) | cron 11:30 UTC daily; $0 eachspy source, categories rotate by day |
 | Contact solver | BUILT, push-triggered | — |
 | Ad-research (Bot 3) | BUILT, GREEN (local smoke test: 7/10 transcripts, 2 concepts) | manual-trigger only, user clicks Run workflow (Ad Research Bot); runner IPs may hit YouTube 429s (bot degrades to NO_TRANSCRIPT rows) | — spec in §10 |
 | YouTube portfolio (Bot 1) | spec'd | blocked on user's Composio YouTube MCP setup |
@@ -113,7 +114,7 @@ Processing pipeline (proven): fetch dataset → dedupe (queue + cold_sent_log + 
 
 1. ~~Ad-research bot script~~ **DONE 2026-11-29**: `tools/ad_research_bot.py` + manual-trigger `.github/workflows/ad_research.yml`. yt-dlp flat search, youtube-transcript-api transcripts (fallback: yt-dlp auto-subs json3, needs curl_cffi for impersonation), first-15s hook types, scene beats, CTAs, pacing, output `tools/ad_research_report.json` + SB7 Level B six-beat concepts. Tune queries via AD_QUERIES env.
 1b. **Queue purged 2026-11-29** (user-approved): old pre-pivot leads incl. banned states removed; 83 unsent fresh-state Shopify/Woo leads remain, roughly one day at cap 100. Top-up or new harvest needed urgently.
-2. **Lead supply** — process `tools/us_business_pool_1500.csv` if the user wants; otherwise wait for Apify credit reset (~Dec 29) or user top-up ($5 → ~1,600 leads via apivault, exact input in §6).
+2. **Lead supply** — DAILY HARVEST LIVE (see §9 Bot 4): eachspy $0 trickle covers ~1 day at ramp caps; Apify top-up or pnda free tier (50/day) still the scale fix; process `tools/us_business_pool_1500.csv` if the user wants. Original note: process `tools/us_business_pool_1500.csv` if the user wants; otherwise wait for Apify credit reset (~Dec 29) or user top-up ($5 → ~1,600 leads via apivault, exact input in §6).
 3. **Sue price reveal** (needs user's figure) → build reveal: anchor, inclusions (3 scored videos ready to post), free-rebuild guarantee, deadline.
 4. Temp-delay rechecks + day-3 follow-ups (Dec 1–2) via replies bot output.
 5. Sales book program: digest #1 = Fanatical Prospecting (rebuild `sales_books_program.md` — lost in a sandbox reset; queue was: Fanatical Prospecting → $100M Offers → Challenger Sale → Never Split the Difference → Influence).

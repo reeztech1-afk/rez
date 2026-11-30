@@ -1,583 +1,72 @@
 [
  {
-  "name": "40s & Shorties",
-  "site": "https://40sandshorties.com/",
-  "email": "contact@40sandshorties.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "4xTradingJournal",
-  "site": "https://4xtradingjournal.com/",
-  "email": "info@4xtradingjournal.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "xTool",
-  "site": "https://xtool.com/",
-  "email": "support@xtool.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Resilia",
-  "site": "https://resilia.shop/",
-  "email": "support@resilia.shop",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "KITSCH",
-  "site": "https://mykitsch.com/",
-  "email": "sales@mykitsch.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "KUIU",
-  "site": "https://kuiu.com/",
-  "email": "service@kuiu.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Extreme Restraints",
-  "site": "https://extremerestraints.com/",
-  "email": "info@extremerestraints.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "MicroPerfumes.com",
-  "site": "https://microperfumes.com/",
-  "email": "help@microperfumes.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Yarnspirations",
-  "site": "https://yarnspirations.com/",
-  "email": "inquire@yarnspirations.com",
-  "category": "shopify store",
-  "city": "North Carolina"
- },
- {
-  "name": "Stanley 1913",
-  "site": "https://stanley1913.com/",
-  "email": "derequests@stanley1913.com",
-  "category": "shopify store",
-  "city": "Washington"
- },
- {
-  "name": "Everything 420",
-  "site": "https://everythingfor420.com/",
-  "email": "support@everything420.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Boston Scally",
-  "site": "https://bostonscally.com/",
-  "email": "info@bostonscally.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Smoke Kind",
-  "site": "https://smokekind.com/",
-  "email": "orders@smokekind.com",
-  "category": "shopify store",
-  "city": "Nevada"
- },
- {
-  "name": "PinkCherry.com",
-  "site": "https://pinkcherry.com/",
-  "email": "cs@pinkcherry.com",
-  "category": "shopify store",
-  "city": "Nevada"
- },
- {
-  "name": "Luveon ",
-  "site": "https://luveon.com/",
-  "email": "support@luveon-officiel.com",
-  "category": "shopify store",
-  "city": "Colorado"
- },
- {
-  "name": "10th Mountain Whiskey",
-  "site": "https://10thwhiskey.com/",
-  "email": "tom@10thwhiskey.com",
-  "category": "shopify store",
-  "city": "CO"
- },
- {
-  "name": "12345 Clothing",
-  "site": "https://12345-clothing.com/",
-  "email": "store@12345-clothing.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "14Air",
-  "site": "https://14air.net/",
-  "email": "troy@14air.net",
-  "category": "shopify store",
-  "city": "CO"
- },
- {
-  "name": "1517 Co",
-  "site": "https://1517.org/",
-  "email": "info@1517.org",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "Two More Kisses",
-  "site": "https://1morekiss.com/",
-  "email": "onemorekiss2021@gmail.com",
-  "category": "shopify store",
-  "city": "TN"
- },
- {
-  "name": "1 Oak",
-  "site": "https://1oaks.com/",
-  "email": "info@1oaks.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "OnePhone Singapore",
-  "site": "https://1p.sg/",
-  "email": "sales@onephone.com.sg",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "1 People",
-  "site": "https://1people.com/",
-  "email": "support@1people.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "2020AVE",
-  "site": "https://2020ave.com/",
-  "email": "info@2020ave.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "2 Of A Kind Boutique",
-  "site": "https://2ofakindboutique.com/",
-  "email": "2ofakindboutiquebyak@gmail.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "2Tactic",
-  "site": "https://2tactic.com/",
-  "email": "support@2tactic.com",
-  "category": "shopify store",
-  "city": "CO"
- },
- {
-  "name": "310nutrition",
-  "site": "https://310nutrition.com/",
-  "email": "support@310nutrition.com",
-  "category": "shopify store",
-  "city": "TN"
- },
- {
-  "name": "316 Publishing",
-  "site": "https://316publishing.com/",
-  "email": "info@316publishing.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "Three Sixteen Studio",
-  "site": "https://316studio.co/",
-  "email": "threesixteenstudioco@gmail.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "333's Health Food",
-  "site": "https://333.kitchen/",
-  "email": "support@333.kitchen",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "35th North",
-  "site": "https://35thnorth.com/",
-  "email": "35thnorthseattle@gmail.com",
+  "name": "Shop Fresh Spices and Seasonings | Recipe Ideas",
+  "site": "https://spiceology.com/",
+  "email": "info@spiceology.com",
   "category": "shopify store",
   "city": "WA"
  },
  {
-  "name": "3D Lettering",
-  "site": "https://3dlettering.com/",
-  "email": "info@3dlettering.com",
+  "name": "Just Sports - Jerseys, Hats & Sports Gear",
+  "site": "https://shopjustsports.com/",
+  "email": "justports@sportsventure.net",
   "category": "shopify store",
   "city": "CA"
  },
  {
-  "name": "3PercentMarket",
-  "site": "https://3percentmarket.com/",
-  "email": "hello@3percentmarket.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "3rdskyjewels.com",
-  "site": "https://3rdskyjewels.com/",
-  "email": "3rdskyjewels@gmail.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "3R Technology",
-  "site": "https://3rtechnology.com/",
-  "email": "contact@3rtechnology.com",
-  "category": "shopify store",
-  "city": "WA"
- },
- {
-  "name": "4-rth",
-  "site": "https://4-rth.com/",
-  "email": "support@4-rth.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "Forty Below Ltd",
-  "site": "https://40below.com/",
-  "email": "webmaster@40below.com",
-  "category": "shopify store",
-  "city": "WA"
- },
- {
-  "name": "4KEEPS ROSES",
-  "site": "https://4keepsroses.com/",
-  "email": "info@4keepsroses.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "4Ritter",
-  "site": "https://4ritter.com/",
-  "email": "info@4ritter.com",
-  "category": "shopify store",
-  "city": "WA"
- },
- {
-  "name": "4WinnersMerch",
-  "site": "https://4winnersmerch.com/",
-  "email": "sales@4winnersmerch.com",
-  "category": "shopify store",
-  "city": "NV"
- },
- {
-  "name": "QIKAZZ 4x4 & Camping",
-  "site": "https://4x4andcamping.com.au/",
-  "email": "sales@4x4andcamping.com.au",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "4X4Colorado",
-  "site": "https://4x4colorado.com/",
-  "email": "support@4x4colorado.com",
-  "category": "shopify store",
-  "city": "CO"
- },
- {
-  "name": "Somatic VR",
-  "site": "https://5938bf-3.myshopify.com/",
-  "email": "michael.moore@somaticvr.com",
-  "category": "shopify store",
-  "city": "WA"
- },
- {
-  "name": "67Supplements",
-  "site": "https://67supplements.com/",
-  "email": "support@67supplements.com",
-  "category": "shopify store",
-  "city": "CO"
- },
- {
-  "name": "CTDSF",
-  "site": "https://69084a-1f.myshopify.com/",
-  "email": "main@ctdsf.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "6FT CLUB",
-  "site": "https://6ftclub.com/",
-  "email": "info@6ftclub.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "6 Threads Apparel Inc",
-  "site": "https://6threads.ca/",
-  "email": "info@6threads.ca",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "704hemp",
-  "site": "https://704hemp.com/",
-  "email": "704hempsite@gmail.com",
+  "name": "Pro Jersey Sports | Officially Licensed Jerseys/Apparel for",
+  "site": "https://projerseysports.com/",
+  "email": "info@projerseysports.com",
   "category": "shopify store",
   "city": "NC"
  },
  {
-  "name": "Axebat",
-  "site": "https://axebat.com/",
-  "email": "info@axebat.com",
-  "category": "shopify store",
-  "city": "Washington"
- },
- {
-  "name": "Bendavis",
-  "site": "https://bendavis.com/",
-  "email": "customerservice@bendavis.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Hidratespark",
-  "site": "https://hidratespark.com/",
-  "email": "support@hidratespark.com",
-  "category": "shopify store",
-  "city": "Nevada"
- },
- {
-  "name": "Health Ade",
-  "site": "https://health-ade.com/",
-  "email": "help@health-ade.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Magicmind",
-  "site": "https://magicmind.com/",
-  "email": "hello@magicmind.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Backtotheroots",
-  "site": "https://backtotheroots.com/",
-  "email": "contact@backtotheroots.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Themeatstick",
-  "site": "https://themeatstick.com/",
-  "email": "info@themeatstick.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Raen",
-  "site": "https://raen.com/",
-  "email": "info@raen.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Neurogan",
-  "site": "https://neurogan.com/",
-  "email": "support@neurogan.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Numberartist",
-  "site": "https://numberartist.com/",
-  "email": "support@numberartist.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Thirtytwo",
-  "site": "https://thirtytwo.com/",
-  "email": "info@thirtytwo.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Nathansports",
-  "site": "https://nathansports.com/",
-  "email": "cs@nathansports.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Canvasprints",
-  "site": "https://canvasprints.com/",
-  "email": "info@canvasprints.com",
-  "category": "shopify store",
-  "city": "North Carolina"
- },
- {
-  "name": "Uncruise",
-  "site": "https://uncruise.com/",
-  "email": "sales@uncruise.com",
-  "category": "shopify store",
-  "city": "Washington"
- },
- {
-  "name": "Anua",
-  "site": "https://anua.com/",
-  "email": "help@anua.us",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Blazepod",
-  "site": "https://blazepod.com/",
-  "email": "info@blazepod.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Teeccino",
-  "site": "https://teeccino.com/",
-  "email": "info@teeccino.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Jackssurfboards",
-  "site": "https://jackssurfboards.com/",
-  "email": "customer-service@jackssurfboards.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Thebeast",
-  "site": "https://thebeast.com/",
-  "email": "hello@thebeast.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Fathersoffice",
-  "site": "https://fathersoffice.com/",
-  "email": "info@fathersoffice.com",
-  "category": "woocommerce store",
-  "city": "California"
- },
- {
-  "name": "Medterracbd",
-  "site": "https://medterracbd.com/",
-  "email": "support@medterracbd.com",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Juneshine",
-  "site": "https://juneshine.com/",
-  "email": "cheers@juneshine.co",
-  "category": "shopify store",
-  "city": "California"
- },
- {
-  "name": "Eamesoffice",
-  "site": "https://eamesoffice.com/",
-  "email": "wholesale@eamesoffice.com",
-  "category": "woocommerce store",
-  "city": "California"
- },
- {
-  "name": "4Lifetimelines",
-  "site": "https://4lifetimelines.com/",
-  "email": "hello@4lifetimelines.com",
-  "category": "shopify store",
-  "city": "CO"
- },
- {
-  "name": "Agrifeedpetsupply",
-  "site": "https://agrifeedpetsupply.com/",
-  "email": "info@agrifeedpetsupply.com",
-  "category": "shopify store",
-  "city": "TN"
- },
- {
-  "name": "Albertonardoni",
-  "site": "https://albertonardoni.com/",
-  "email": "sales@albertonardoni.com",
+  "name": "Capelli Sport | Sports Apparel, Teamwear & Gear",
+  "site": "https://capellisport.com/",
+  "email": "customerservice@capellisport.com",
   "category": "shopify store",
   "city": "CA"
  },
  {
-  "name": "Alpineoutlets",
-  "site": "https://alpineoutlets.com/",
-  "email": "support@alpineoutlets.com",
+  "name": "Sports Apparel, Football, Jerseys, Sports Fan Gear, Sports",
+  "site": "https://fantreasures.com/",
+  "email": "service@fantreasures.com",
+  "category": "shopify store",
+  "city": "WA"
+ },
+ {
+  "name": "Outdoor Research: Technical Outdoor Clothing & Gear Sinc",
+  "site": "https://outdoorresearch.com/",
+  "email": "info@outdoorresearch.com",
+  "category": "shopify store",
+  "city": "WA"
+ },
+ {
+  "name": "Portland Gear\u00ae - Weatherproof Travel Bags & Apparel",
+  "site": "https://portlandgear.com/",
+  "email": "team@portlandgear.com",
+  "category": "shopify store",
+  "city": "OR"
+ },
+ {
+  "name": "Redneck Blinds: Premium Deer Blinds for All Hunters",
+  "site": "https://redneckblinds.com/",
+  "email": "info@redneckblinds.com",
   "category": "shopify store",
   "city": "CA"
  },
  {
-  "name": "Articointeriors",
-  "site": "https://articointeriors.com/",
-  "email": "info@articointeriors.com",
+  "name": "Visit A Daiso Store Near You! \u2013 DAISO",
+  "site": "https://daisous.com/",
+  "email": "daisogardenaec@daiso-usa.com",
   "category": "shopify store",
   "city": "CA"
  },
  {
-  "name": "Polyandbark",
-  "site": "https://polyandbark.com/",
-  "email": "hello@polyandbark.com",
+  "name": "Watercolor Workbooks, Paintable Notecards & Stationery b",
+  "site": "https://shop.emilylex.com/",
+  "email": "support@emilylexstudio.com",
   "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "Opositiv",
-  "site": "https://opositiv.com/",
-  "email": "hello@opositiv.com",
-  "category": "shopify store",
-  "city": "CA"
- },
- {
-  "name": "Safelifedefense",
-  "site": "https://safelifedefense.com/",
-  "email": "info@safelifedefense.com",
-  "category": "woo store",
-  "city": "CA"
- },
- {
-  "name": "Tangolimaleisure",
-  "site": "https://tangolimaleisure.com/",
-  "email": "info@tangolimaleisure.com",
-  "category": "woo store",
-  "city": "CA"
- },
- {
-  "name": "Inkandexile",
-  "site": "https://inkandexile.com/",
-  "email": "hello@inkandexile.com",
-  "category": "woo store",
-  "city": "CA"
- },
- {
-  "name": "Seymourduncan",
-  "site": "https://seymourduncan.com/",
-  "email": "support@seymourduncan.com",
-  "category": "woo store",
-  "city": "CA"
- },
- {
-  "name": "Eloghomes",
-  "site": "https://eloghomes.com/",
-  "email": "info@eloghomes.com",
-  "category": "woo store",
-  "city": "CA"
+  "city": "WA"
  }
 ]
