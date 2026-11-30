@@ -18,7 +18,7 @@ tools/harvest_report.json + stdout summary.
 
 Env: HARVEST_MAX_SITES (default 60), HARVEST_CATEGORIES (optional comma list).
 """
-import html, json, os, re, socket, ssl, sys, time, urllib.request
+import csv, html, json, os, re, socket, ssl, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 
@@ -35,6 +35,53 @@ REPORT_F = os.path.join(TOOLS, "harvest_report.json")
 MAX_SITES = int(os.environ.get("HARVEST_MAX_SITES", "60"))
 
 FRESH_STATES = {"CA", "WA", "OR", "CO", "NC", "TN", "NV"}
+STATE_ROTATION = ["CA", "WA", "OR", "CO", "NC", "TN", "NV"]
+
+
+def state_email_map():
+    """email -> state code, assembled from every lead source that records one."""
+    m = {}
+    def eat(email, state):
+        if email and state:
+            m[email.strip().lower()] = state
+    try:
+        for l in json.load(open(QUEUE_F)):
+            eat(l.get("email"), l.get("city"))
+    except Exception:
+        pass
+    for path, key in ((os.path.join(TOOLS, "pool_processed.json"), "kept"),
+                      (os.path.join(TOOLS, "harvest_report.json"), "new_leads"),
+                      (os.path.join(TOOLS, "archived_old_queue.json"), "leads")):
+        try:
+            data = json.load(open(path))
+            for l in (data.get(key) or []):
+                eat(l.get("email"), l.get("city"))
+        except Exception:
+            continue
+    return m
+
+
+def state_focus():
+    """Fresh state with zero sends today; fewest if none are clean. STATE_FOCUS env overrides."""
+    env = os.environ.get("STATE_FOCUS", "").strip().upper()
+    if env in FRESH_STATES:
+        return env
+    emap = state_email_map()
+    counts = {s: 0 for s in STATE_ROTATION}
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    try:
+        for row in csv.reader(open(LOG_F)):
+            if len(row) >= 2 and row[0][:10] == today:
+                st = emap.get(row[1].lower())
+                if st in counts:
+                    counts[st] += 1
+    except FileNotFoundError:
+        pass
+    clean = [s for s in STATE_ROTATION if counts[s] == 0]
+    if clean:
+        return clean[0]
+    return min(STATE_ROTATION, key=lambda s: counts[s])
+
 STATE_NAMES = {"CA": ["california", "ca"], "WA": ["washington", "wa"], "OR": ["oregon", "or"],
                "CO": ["colorado", "co"], "NC": ["north carolina", "n.c.", "nc"],
                "TN": ["tennessee", "tn"], "NV": ["nevada", "nv"]}
@@ -142,6 +189,8 @@ def main():
     sources = [("https://www.eachspy.com/woocommerce/stores/", "woocommerce")]
     for c in pick_categories()[:24]:
         sources.append((f"https://www.eachspy.com{c}", "shopify"))
+    focus = state_focus()
+    print(f"weekly state focus: {focus}")
     candidates, seen_dom = [], set()
     for url, platform in sources:
         try:
@@ -180,6 +229,8 @@ def main():
             why = "state unknown"
         elif c["state"] not in FRESH_STATES:
             why = f"state {c['state']} not fresh"
+        elif c["state"] != focus:
+            why = f"state {c['state']} not this week's focus ({focus})"
         elif not email:
             why = "no email found"
         elif email.lower() in seen or any(b in email for b in BAD):

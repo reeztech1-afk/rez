@@ -104,7 +104,7 @@ Processing pipeline (proven): fetch dataset → dedupe (queue + cold_sent_log + 
 | Lead-replies (Bot 2) | BUILT, GREEN, cron 6h | — |
 | Auto-reply agent (Bot 5) | BUILT 2026-11-30 (`tools/auto_reply_agent.py` + `tools/reply_playbook.md`, cron 01:15/07:15/13:15/19:15 UTC offset from Bot 2) | thinks on its own: classifies inbound per mailbox (REMOVE/DECLINE/PRICE/STORY/INTERESTED/QUESTION), drafts via Mistral chat API with the playbook as knowledge base (templates as fallback), sends threaded replies (replyToMessageId) with wrapper + signature card; permanent bounces and removal requests auto-suppressed; one reply per thread, cap 12/run; REPLY_DRY_RUN=1 for draft-only; MCP tool `auto_reply` |
 | Cold sender v2 (Bot 2b) | BUILT, GREEN, cron 9AM+3PM NY | — |
-| Lead-harvest (Bot 4) | BUILT, GREEN (first run 2026-11-30: 11 verified leads) | cron 11:30 UTC daily; $0 eachspy source, categories rotate by day |
+| Lead-harvest (Bot 4) | BUILT, GREEN (first run 2026-11-30: 11 verified leads) | cron 11:30 UTC daily; $0 eachspy source, categories rotate by day; **dynamic state focus** (added 2026-11-30 per user): each run targets ONE fresh state that has zero sends today (fewest-sends state as fallback; STATE_FOCUS env overrides) |
 | Contact solver | BUILT, push-triggered | — |
 | Ad-research (Bot 3) | BUILT, GREEN (local smoke test: 7/10 transcripts, 2 concepts) | manual-trigger only, user clicks Run workflow (Ad Research Bot); runner IPs may hit YouTube 429s (bot degrades to NO_TRANSCRIPT rows) | — spec in §10 |
 | YouTube portfolio (Bot 1) | spec'd | blocked on user's Composio YouTube MCP setup |
