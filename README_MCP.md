@@ -39,6 +39,7 @@ python mcp_server.py          # stdio transport
 | `send_leads` | runs `tools/cold_sender_bot.py` (ramp cap, suppression, dedupe, signature card); refuses if a run seems active | yes |
 | `sweep_replies` | runs `tools/lead_replies_bot.py`, returns bounces + replies report | yes |
 | `ad_research` | runs `tools/ad_research_bot.py` (queries, results_per_query), returns SB7 concepts | no |
+| `harvest_leads` | runs `tools/lead_harvest_bot.py`: $0 eachspy harvest, fresh states + MX gate, prepends to queue | no |
 | `add_leads` | MX-verify (only VALID passes) + dedupe vs queue/log/suppression + prepend to queue | no |
 | `suppression_add` | add emails/domains; never mailed again | no |
 | `higgsfield_call` | passthrough to the Higgsfield connector (`use_higgsfield`, `genjutsu_upload`, `show_result`) | yes |
