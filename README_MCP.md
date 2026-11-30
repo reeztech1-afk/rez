@@ -19,6 +19,9 @@ python mcp_server.py          # stdio transport
 ```json
 {
   "mcpServers": {
+    "vercel": {
+      "url": "https://mcp.vercel.com"
+    },
     "leadgen-flow": {
       "command": "python3",
       "args": ["/absolute/path/to/rez/mcp_server.py"],
