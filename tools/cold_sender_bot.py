@@ -13,7 +13,7 @@ no em/en dashes, no $, dedup vs full send history.
 
 Env: MISTRAL_API_KEY (repo secret).
 """
-import csv, json, os, re, ssl, sys, time, urllib.request, urllib.error
+import csv, json, os, random, re, ssl, sys, time, urllib.request, urllib.error
 from datetime import datetime, timezone
 
 BASE = os.path.dirname(__file__)
@@ -171,7 +171,8 @@ def main():
         if email in supp_emails or any(email.endswith("@" + d) or email.endswith("." + d) for d in supp_domains):
             rows.append([datetime.now(timezone.utc).isoformat(), email, name, "SUPPRESSED", "", ""])
             continue
-        mailbox = next((m for m in MAILBOXES if mb_today[m] < per_mb), None)
+        eligible = [m for m in MAILBOXES if mb_today[m] < per_mb]
+        mailbox = min(eligible, key=lambda m: mb_today[m]) if eligible else None
         if mailbox is None:
             print("All mailboxes at per-mailbox cap."); break
         story, found = site_story(site)
@@ -195,7 +196,7 @@ def main():
         if res:
             sent.add(email); quota -= 1; mb_today[mailbox] += 1
             print(f"  [{mailbox[:14]}] SENT {name[:30]:30s} {email}")
-        time.sleep(2)
+        time.sleep(random.uniform(4, 9))
     newfile = not os.path.exists(LOG_F)
     with open(LOG_F, "a", newline="") as f:
         w = csv.writer(f)
