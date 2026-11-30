@@ -1,44 +1,40 @@
 {
- "generated_utc": "2026-11-29T20:28:46.364304+00:00",
+ "generated_utc": "2026-11-30T13:43:37.287097+00:00",
  "queries": [],
  "videos": [
-  {
-   "video_id": "qNHQ6mmVV-0",
-   "title": "Clear Acne and Prevent New Breakouts \u2502 CeraVe Skincare",
-   "channel": "CeraVe",
-   "duration": 16,
-   "views": 13698822,
-   "query": "skincare product ad",
-   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
-  },
   {
    "video_id": "xGhIVEyxayg",
    "title": "INTRODUCING NEW Neutrogena 10% NIACINAMIDE Serum! Bye dull skin, dark marks and enlarged pores!",
    "channel": "NEUTROGENA\u00ae SOUTH AFRICA",
    "duration": 20,
-   "views": 9779688,
+   "views": 9779711,
    "query": "skincare product ad",
-   "transcript_status": "OK",
-   "analysis": {
-    "hook_text_15s": "uneven skin, enlarged pores. it's a hydration situation. new hydroboost serum with hyaluronic acid and 10% nyinomide visibly brightens and minimizes pores for more even and radiant skin. by",
-    "hook_types": [],
-    "ctas": [],
-    "structure_seconds": [
-     [
-      "after",
-      18
-     ]
-    ],
-    "words_per_second": 1.59,
-    "transcript_segments": 7
-   }
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
   },
   {
-   "video_id": "otej7WLdPh0",
-   "title": "Skin Care Product example commercial",
-   "channel": "Aga Cichocka",
-   "duration": 21,
-   "views": 908675,
+   "video_id": "5CEb60Rfp14",
+   "title": "NIVEA Radiant & Beauty Advanced Care - For your shade of beautiful",
+   "channel": "NIVEA East Africa",
+   "duration": 15,
+   "views": 5380779,
+   "query": "skincare product ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "_mnvntJaOGw",
+   "title": "How to Get Glass Skin with L'Or\u00e9al Paris Revitalift | Hyaluronic Acid + Vitamin C Cream for Glow",
+   "channel": "L'Or\u00e9al Paris Middle East",
+   "duration": 20,
+   "views": 1324922,
+   "query": "skincare product ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "QzOrf8Y-qAw",
+   "title": "That Feeling When Skincare Finally Makes Sense",
+   "channel": "Curology",
+   "duration": 61,
+   "views": 355346,
    "query": "skincare product ad",
    "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
   },
@@ -47,216 +43,190 @@
    "title": "Dior Skin Essentials",
    "channel": "Christian Dior",
    "duration": 30,
-   "views": 303695,
+   "views": 303992,
    "query": "skincare product ad",
    "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
   },
   {
-   "video_id": "0t4QZCkFUso",
-   "title": "Laneige Water Bank Starring Sydney Sweeney",
-   "channel": "LANEIGE US",
-   "duration": 22,
-   "views": 126490,
-   "query": "skincare product ad",
-   "transcript_status": "OK",
-   "analysis": {
-    "hook_text_15s": "i've got to tell you about the new water bank cream moisturizer from laneige. you've heard of hyaluronic acid. yawn. have you heard of blue hyaluronic acid? it's the micro-sized breakthrough ingredient that allows the cream to absorb deeper and lock in hydration longer. and more ",
-    "hook_types": [
-     "question"
-    ],
-    "ctas": [],
-    "structure_seconds": [],
-    "words_per_second": 2.37,
-    "transcript_segments": 10
-   }
+   "video_id": "yudYdnCWuZg",
+   "title": "Nature Made takes care of you, so you can focus on what matters most",
+   "channel": "Nature Made",
+   "duration": 31,
+   "views": 45506710,
+   "query": "supplement brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "qP3Oq53_78I",
+   "title": "Wellbeing Nutrition | The Lighter, Quieter Whey",
+   "channel": "Wellbeing Nutrition",
+   "duration": 75,
+   "views": 24723752,
+   "query": "supplement brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
   },
   {
    "video_id": "dxj-zBrxGhE",
    "title": "SmartyPants Vitamins: ScienceFair (30)",
    "channel": "SmartyPants Vitamins",
    "duration": 31,
-   "views": 5576727,
+   "views": 5576739,
    "query": "supplement brand ad",
-   "transcript_status": "OK",
-   "analysis": {
-    "hook_text_15s": "remember, it's not a competition. it's a learning opportunity. that it's totally a competition. since protein loading, vision boarding, and smarty pants multivitamins support my child's brain health. oh, is this hayden's potato? they're all winners,",
-    "hook_types": [
-     "question"
-    ],
-    "ctas": [],
-    "structure_seconds": [
-     [
-      "after",
-      8
-     ]
-    ],
-    "words_per_second": 1.97,
-    "transcript_segments": 14
-   }
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "99LquYW0LAg",
+   "title": "Make Your Workout Worth the Effort with Optimum Nutrition",
+   "channel": "Optimum Nutrition",
+   "duration": 31,
+   "views": 3974302,
+   "query": "supplement brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
   },
   {
    "video_id": "gZRFpxccTNc",
    "title": "Ritual - Trace Like A Mother",
    "channel": "Ritual",
    "duration": 31,
-   "views": 3901930,
+   "views": 3901944,
    "query": "supplement brand ad",
-   "transcript_status": "OK",
-   "analysis": {
-    "hook_text_15s": "i'm a mom. know what i keep in my bag? a whole lot of >> who wants juice? >> i take my sweet time researching. because if it's not the best, it doesn't go in this box.",
-    "hook_types": [
-     "bold_claim",
-     "question"
-    ],
-    "ctas": [],
-    "structure_seconds": [
-     [
-      "after",
-      17
-     ]
-    ],
-    "words_per_second": 2.29,
-    "transcript_segments": 13
-   }
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
   },
   {
-   "video_id": "U3VXlLc38jM",
-   "title": "David Beckham Presents IM8 | Beyond Ordinary Wellness",
-   "channel": "IM8",
-   "duration": 43,
-   "views": 2201210,
-   "query": "supplement brand ad",
-   "transcript_status": "OK",
-   "analysis": {
-    "hook_text_15s": "the future begins with clarity. from nature's most powerful ingredients, im8 replaces 16 supplements in one refreshing drink. 92 nutrients,",
-    "hook_types": [
-     "bold_claim"
-    ],
-    "ctas": [],
-    "structure_seconds": [
-     [
-      "after",
-      39
-     ]
-    ],
-    "words_per_second": 1.47,
-    "transcript_segments": 14
-   }
+   "video_id": "bqrEZuRrabY",
+   "title": "Technosport - India's Largest Activewear Brand",
+   "channel": "Technosport",
+   "duration": 35,
+   "views": 468277,
+   "query": "activewear brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
   },
   {
-   "video_id": "AsPFHhdX4f0",
-   "title": "Taste Your Goals with Goli\u00ae Nutrition",
-   "channel": "Goli Nutrition",
+   "video_id": "gYKThyv0mW0",
+   "title": "Columbia. Engineered For Whatever.",
+   "channel": "Columbia Sportswear",
+   "duration": 60,
+   "views": 229838,
+   "query": "activewear brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "CTkrrpF84Rw",
+   "title": "Activewear commercial for MoralAthletica",
+   "channel": "Kostadin Pelivanov",
+   "duration": 57,
+   "views": 150543,
+   "query": "activewear brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "f6oB72IL2Yw",
+   "title": "lululemon | FEEL Embrace",
+   "channel": "lululemon",
+   "duration": 16,
+   "views": 135585,
+   "query": "activewear brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "r1t5LozB0Yg",
+   "title": "Activewear",
+   "channel": "NICCA TEXTILES",
+   "duration": 54,
+   "views": 52830,
+   "query": "activewear brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "vlFvgRD40kw",
+   "title": "Storied Diamond Desert Sands of Eternity\u2122 | Fully-Traceable Natural Diamonds",
+   "channel": "Jared Jewelers",
+   "duration": 16,
+   "views": 133616573,
+   "query": "jewelry brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "Od4FIfYALHM",
+   "title": "Swarovski I Reveal Your Facets",
+   "channel": "Swarovski",
+   "duration": 20,
+   "views": 121012438,
+   "query": "jewelry brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "cA2IlRoljPo",
+   "title": "Shraddha ka reaction valid hai, but Amrita ki casting solid hai\ud83d\udc9b| 9KT Gold Mangalsutras",
+   "channel": "PALMONAS",
+   "duration": 40,
+   "views": 87438635,
+   "query": "jewelry brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "ROrLaCwedoY",
+   "title": "Will Shraddha Kapoor ever finish this Palmonas 9Kt Gold jewellery ad? \ud83e\udd14\u2753",
+   "channel": "PALMONAS",
+   "duration": 30,
+   "views": 36240500,
+   "query": "jewelry brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "W5PRZuaQ3VM",
+   "title": "Bulgari Unexpected Wonders - a movie by Paolo Sorrentino",
+   "channel": "Bvlgari",
    "duration": 31,
-   "views": 790325,
-   "query": "supplement brand ad",
-   "transcript_status": "OK",
-   "analysis": {
-    "hook_text_15s": "foreign [music] [music]",
-    "hook_types": [],
-    "ctas": [],
-    "structure_seconds": [],
-    "words_per_second": 0.21,
-    "transcript_segments": 5
-   }
+   "views": 12346440,
+   "query": "jewelry brand ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
   },
   {
-   "video_id": "lkH9owzJ3Pk",
-   "title": "AG1 by Athletic Greens",
-   "channel": "AG1",
-   "duration": 31,
-   "views": 218166,
-   "query": "supplement brand ad",
-   "transcript_status": "OK",
-   "analysis": {
-    "hook_text_15s": "giving your body what it needs can sometimes feel really complicated, but it doesn't have to be. we're athletic greens, here to make healthy habits beautifully easy for you. we designed ag1 to give your body the support it needs every day,",
-    "hook_types": [],
-    "ctas": [],
-    "structure_seconds": [
-     [
-      "after",
-      2
-     ]
-    ],
-    "words_per_second": 2.13,
-    "transcript_segments": 14
-   }
+   "video_id": "W_MfNQ9cv9M",
+   "title": "B-Roll 15 Sec Product Video Commercial",
+   "channel": "",
+   "duration": 15,
+   "views": 0,
+   "query": "15 second product ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "Hak4K5es4aM",
+   "title": "Skincare (15-Second Ad)",
+   "channel": "",
+   "duration": 16,
+   "views": 0,
+   "query": "15 second product ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "6RFqhJ7AURI",
+   "title": "\"Blue It\" 15 Second Commercial",
+   "channel": "",
+   "duration": 16,
+   "views": 0,
+   "query": "15 second product ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "JDjhs9hF9f0",
+   "title": "Donut (15-Second Ad)",
+   "channel": "",
+   "duration": 16,
+   "views": 0,
+   "query": "15 second product ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
+  },
+  {
+   "video_id": "boDKFEpgzwI",
+   "title": "Oreo Commercial Product Video",
+   "channel": "",
+   "duration": 14,
+   "views": 0,
+   "query": "15 second product ad",
+   "transcript_status": "no transcript via youtube-transcript-api or yt-dlp"
   }
  ],
- "concepts": [
-  {
-   "query": "skincare product ad",
-   "modeled_on": [
-    "Clear Acne and Prevent New Breakouts \u2502 CeraVe Skincare",
-    "INTRODUCING NEW Neutrogena 10% NIACINAMIDE Serum! Bye dull skin, dark marks and enlarged pores!",
-    "Skin Care Product example commercial"
-   ],
-   "dominant_hook": "question",
-   "dominant_cta": "shop_now",
-   "beats": [
-    {
-     "beat": "customer_hero",
-     "action": "Open on the customer mid-action in their real world, one glance read, no logo yet"
-    },
-    {
-     "beat": "disruption",
-     "action": "Whip Pan: the problem intrudes and breaks the rhythm (chaos beat)"
-    },
-    {
-     "beat": "product_guide",
-     "action": "Crash Zoom In: the product arrives as the guide that hands the customer the win"
-    },
-    {
-     "beat": "gesture",
-     "action": "One physical gesture of use, close and tactile, product does the work"
-    },
-    {
-     "beat": "failure_flash",
-     "action": "Half-second flash of the old failing way, cut before it settles"
-    },
-    {
-     "beat": "after_state",
-     "action": "Slow push in on the customer in the after, product visible in frame, hold one beat"
-    }
-   ],
-   "concept_line": "A customer with visibly stressed skin catching themselves in a mirror; the question every buyer asks lands as on screen text; the skincare product enters as the guide with one gesture of use; failure flash on the old way; slow push in on the after; close on shop now."
-  },
-  {
-   "query": "supplement brand ad",
-   "modeled_on": [
-    "SmartyPants Vitamins: ScienceFair (30)",
-    "Ritual - Trace Like A Mother",
-    "David Beckham Presents IM8 | Beyond Ordinary Wellness"
-   ],
-   "dominant_hook": "question",
-   "dominant_cta": "shop_now",
-   "beats": [
-    {
-     "beat": "customer_hero",
-     "action": "Open on the customer mid-action in their real world, one glance read, no logo yet"
-    },
-    {
-     "beat": "disruption",
-     "action": "Whip Pan: the problem intrudes and breaks the rhythm (chaos beat)"
-    },
-    {
-     "beat": "product_guide",
-     "action": "Crash Zoom In: the product arrives as the guide that hands the customer the win"
-    },
-    {
-     "beat": "gesture",
-     "action": "One physical gesture of use, close and tactile, product does the work"
-    },
-    {
-     "beat": "failure_flash",
-     "action": "Half-second flash of the old failing way, cut before it settles"
-    },
-    {
-     "beat": "after_state",
-     "action": "Slow push in on the customer in the after, product visible in frame, hold one beat"
-    }
-   ],
-   "concept_line": "A customer dragging through their afternoon slump; the question every buyer asks lands as on screen text; the supplement brand product enters as the guide with one gesture of use; failure flash on the old way; slow push in on the after; close on shop now."
-  }
- ]
+ "concepts": []
 }
