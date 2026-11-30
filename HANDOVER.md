@@ -32,7 +32,7 @@
 - `tools/lead_replies_bot.py` — replies/bounces watcher (GREEN, run 46279435933+). Classifies mailer-daemon bounces, tags human vs auto replies, sets temp-delay rechecks. Writes `tools/lead_replies_report.json`.
 - `tools/contact_solver.py` + `tools/bounce_targets.json` — contact-form solver. Append an entry to bounce_targets.json and PUSH → workflow self-triggers (~60s). Results via `gh run view <id> --log`. External forms often Cloudflare-blocked (FAIL_HTTP).
 - `tools/new_leads_2026-11-29.csv` — shareable CSV of unsent queue (200 rows, 2026-11-29).
-- `tools/us_business_pool_1500.csv` — bonus pool: 1,500 US businesses with email+phone (not all Shopify; process before use).
+- `tools/us_business_pool_1500.csv` — bonus pool: 1,500 US businesses with email+phone (PROCESSED 2026-11-30: 49 WooCommerce survivors queued; do NOT reload raw rows, run `tools/process_pool.py` instead).
 - `tools/signature_nico.html` — verbatim signature card.
 - `mcp_server.py` + `README_MCP.md` — MCP server exposing the flow as tools (queue, send, sweep, ad research, add leads, suppression, Higgsfield passthrough, commit/push).
 - `state/` — durable copies of sandbox state: master CSV, bounce log, replies log, SB7 template, verify_email.py, gateway helper (gw.py), harvest/processing scripts.
@@ -114,7 +114,7 @@ Processing pipeline (proven): fetch dataset → dedupe (queue + cold_sent_log + 
 
 1. ~~Ad-research bot script~~ **DONE 2026-11-29**: `tools/ad_research_bot.py` + manual-trigger `.github/workflows/ad_research.yml`. yt-dlp flat search, youtube-transcript-api transcripts (fallback: yt-dlp auto-subs json3, needs curl_cffi for impersonation), first-15s hook types, scene beats, CTAs, pacing, output `tools/ad_research_report.json` + SB7 Level B six-beat concepts. Tune queries via AD_QUERIES env.
 1b. **Queue purged 2026-11-29** (user-approved): old pre-pivot leads incl. banned states removed; 83 unsent fresh-state Shopify/Woo leads remain, roughly one day at cap 100. Top-up or new harvest needed urgently.
-2. **Lead supply** — DAILY HARVEST LIVE (see §9 Bot 4): eachspy $0 trickle covers ~1 day at ramp caps; Apify top-up or pnda free tier (50/day) still the scale fix; process `tools/us_business_pool_1500.csv` if the user wants. Original note: process `tools/us_business_pool_1500.csv` if the user wants; otherwise wait for Apify credit reset (~Dec 29) or user top-up ($5 → ~1,600 leads via apivault, exact input in §6).
+2. **Lead supply** — DAILY HARVEST LIVE (see §9 Bot 4) + **pool processed 2026-11-30** (`tools/process_pool.py` ran the 1,500-row bonus pool through the full pipeline: dedupe vs queue/sent/suppression/master/archived, platform detect, commerce gate, fresh-state verify, email hygiene, MX gate; 49 kept, all WooCommerce, prepended to queue; full breakdown in `tools/pool_processed.json`; script is reusable for any future pool CSV). Apify top-up or pnda free tier (50/day) still the scale fix. Original note: process `tools/us_business_pool_1500.csv` if the user wants; otherwise wait for Apify credit reset (~Dec 29) or user top-up ($5 → ~1,600 leads via apivault, exact input in §6).
 3. **Sue price reveal** (needs user's figure) → build reveal: anchor, inclusions (3 scored videos ready to post), free-rebuild guarantee, deadline.
 4. Temp-delay rechecks + day-3 follow-ups (Dec 1–2) via replies bot output.
 5. Sales book program: digest #1 = Fanatical Prospecting (rebuild `sales_books_program.md` — lost in a sandbox reset; queue was: Fanatical Prospecting → $100M Offers → Challenger Sale → Never Split the Difference → Influence).
