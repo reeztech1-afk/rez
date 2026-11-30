@@ -133,6 +133,7 @@ Processing pipeline (proven): fetch dataset → dedupe (queue + cold_sent_log + 
 - **Knowledge base**: 5 books distilled in own words, each idea tagged with the bot that applies it: Fanatical Prospecting, $100M Offers, Challenger Sale, Never Split the Difference, Influence (Knowledge tab reader).
 - **Tabs**: Dashboard (stats + toggles + live log), Leads, Inbox (Gmail monitor per mailbox), Bots, Knowledge, Settings (Mistral key, mailboxes, GitHub repo/token for state sync, caps, signature, export/reset).
 - **Rebuild**: `python3 app/build_apk.py` (needs JDK at /tmp/jdk, build-tools r34 at /tmp/androidsdk/android-14, platform-34 at /tmp/androidsdk/android-34 — re-download per §11 if sandbox reset; bootstrap commands in git history of the file header comment).
+- **Live web deploy (2026-11-30)**: https://nico-lead-machine.vercel.app (Vercel project `nico-lead-machine`, team nicoaistudio) — same app as a PWA; APK also downloadable at https://nico-lead-machine.vercel.app/nico-lead-machine-v1.0.apk. All routes verified 200.
 - **Honest limits**: no emulator in sandbox — first-run testing happens on the phone; live send/monitor needs the user's mstrl_ key pasted in Settings.
 
 ## 11. Environment Survival Guide
