@@ -1,25 +1,17 @@
 {
- "harvested_utc": "2026-11-30T10:40:10.589140+00:00",
- "new_leads": [
-  {
-   "name": "Rechargeable Flashlights & Work Lights | Infinity X1",
-   "site": "https://infinityx1.com/",
-   "email": "support@infinityx1.zendesk.com",
-   "category": "shopify store",
-   "city": "CA"
-  }
- ],
+ "harvested_utc": "2026-11-30T13:43:36.717406+00:00",
+ "new_leads": [],
  "dropped": [
   [
    "countrypleasin.com",
    "state unknown"
   ],
   [
-   "gneissspice.com",
+   "twobrothersfood.com",
    "state unknown"
   ],
   [
-   "twobrothersfood.com",
+   "gneissspice.com",
    "state unknown"
   ],
   [
@@ -31,11 +23,11 @@
    "state unknown"
   ],
   [
-   "myspicesage.com",
+   "burlapandbarrel.com",
    "state unknown"
   ],
   [
-   "burlapandbarrel.com",
+   "myspicesage.com",
    "state unknown"
   ],
   [
@@ -43,43 +35,19 @@
    "state unknown"
   ],
   [
-   "47brand.com",
-   "state unknown"
-  ],
-  [
-   "decathlon.com",
-   "state unknown"
-  ],
-  [
    "spyder.com",
    "state unknown"
   ],
   [
-   "battlegend.com",
+   "47brand.com",
    "state unknown"
+  ],
+  [
+   "spiceology.com",
+   "dupe/bad email"
   ],
   [
    "craftsports.us",
-   "state unknown"
-  ],
-  [
-   "breakingt.com",
-   "state unknown"
-  ],
-  [
-   "clarkstreetsports.com",
-   "state unknown"
-  ],
-  [
-   "battlesports.com",
-   "state unknown"
-  ],
-  [
-   "rdxsports.com",
-   "state unknown"
-  ],
-  [
-   "merch.espn.com",
    "state unknown"
   ],
   [
@@ -87,7 +55,39 @@
    "state unknown"
   ],
   [
-   "diyoj.com",
+   "battlesports.com",
+   "state unknown"
+  ],
+  [
+   "battlegend.com",
+   "state unknown"
+  ],
+  [
+   "decathlon.com",
+   "state unknown"
+  ],
+  [
+   "rdxsports.com",
+   "state unknown"
+  ],
+  [
+   "shopjustsports.com",
+   "state unknown"
+  ],
+  [
+   "projerseysports.com",
+   "state unknown"
+  ],
+  [
+   "clarkstreetsports.com",
+   "state unknown"
+  ],
+  [
+   "merch.espn.com",
+   "state unknown"
+  ],
+  [
+   "capellisport.com",
    "state unknown"
   ],
   [
@@ -95,11 +95,19 @@
    "state unknown"
   ],
   [
-   "boxraw.com",
+   "diyoj.com",
    "state unknown"
   ],
   [
-   "daydrianharding.com",
+   "tampabaysports.com",
+   "state unknown"
+  ],
+  [
+   "fantreasures.com",
+   "state unknown"
+  ],
+  [
+   "cotopaxi.com",
    "state unknown"
   ],
   [
@@ -107,11 +115,15 @@
    "state unknown"
   ],
   [
-   "carrythefire.shop",
+   "boxraw.com",
    "state unknown"
   ],
   [
-   "ssshoefetish.net",
+   "outdoorresearch.com",
+   "state unknown"
+  ],
+  [
+   "daydrianharding.com",
    "state unknown"
   ],
   [
@@ -119,11 +131,7 @@
    "state unknown"
   ],
   [
-   "eliquid.com",
-   "state unknown"
-  ],
-  [
-   "cotopaxi.com",
+   "carrythefire.shop",
    "state unknown"
   ],
   [
@@ -135,15 +143,19 @@
    "state unknown"
   ],
   [
-   "mindgardenlearning.com",
-   "no email found"
-  ],
-  [
    "constantlyvariedgear.com",
    "state unknown"
   ],
   [
-   "lonewolfcustomgear.com",
+   "portlandgear.com",
+   "state unknown"
+  ],
+  [
+   "eliquid.com",
+   "state unknown"
+  ],
+  [
+   "bellalunatoys.com",
    "state unknown"
   ],
   [
@@ -151,7 +163,11 @@
    "state unknown"
   ],
   [
-   "thehappyplanner.com",
+   "lonewolfcustomgear.com",
+   "state unknown"
+  ],
+  [
+   "redneckblinds.com",
    "state unknown"
   ],
   [
@@ -159,11 +175,11 @@
    "state unknown"
   ],
   [
-   "shop.finchcare.com",
+   "thehappyplanner.com",
    "state unknown"
   ],
   [
-   "bellalunatoys.com",
+   "shop.finchcare.com",
    "state unknown"
   ],
   [
@@ -175,15 +191,7 @@
    "state unknown"
   ],
   [
-   "muji.us",
-   "state unknown"
-  ],
-  [
-   "sterling-ink.com",
-   "state unknown"
-  ],
-  [
-   "ishuponmagic.com",
+   "daisous.com",
    "state unknown"
   ],
   [
@@ -191,7 +199,31 @@
    "state unknown"
   ],
   [
+   "sterling-ink.com",
+   "state unknown"
+  ],
+  [
+   "shop.emilylex.com",
+   "state unknown"
+  ],
+  [
+   "muji.us",
+   "state unknown"
+  ],
+  [
+   "meowcafeshop.com",
+   "state unknown"
+  ],
+  [
+   "pipsticks.com",
+   "state unknown"
+  ],
+  [
    "goldspot.com",
+   "state unknown"
+  ],
+  [
+   "kaidohouse.com",
    "state unknown"
   ],
   [
@@ -203,169 +235,13 @@
    "state unknown"
   ],
   [
-   "meowcafeshop.com",
+   "breakingt.com",
    "state unknown"
   ],
   [
-   "emilycromwelldesigns.com",
-   "state unknown"
-  ],
-  [
-   "mandudeco.com",
-   "state unknown"
-  ],
-  [
-   "pipsticks.com",
-   "state unknown"
-  ],
-  [
-   "cultivatewhatmatters.com",
-   "state unknown"
-  ],
-  [
-   "kaidohouse.com",
-   "state unknown"
-  ],
-  [
-   "unicorneclipse.com",
-   "state unknown"
-  ],
-  [
-   "717supply.com",
-   "state unknown"
-  ],
-  [
-   "simplygilded.com",
-   "state unknown"
-  ],
-  [
-   "lblyxir.com",
-   "state unknown"
-  ],
-  [
-   "stickerbox.com",
-   "state unknown"
-  ],
-  [
-   "stickiiclub.com",
-   "state unknown"
-  ],
-  [
-   "trippydraws.com",
-   "state unknown"
-  ],
-  [
-   "spookylakes.com",
-   "state unknown"
-  ],
-  [
-   "poorlydrawnstore.com",
-   "state unknown"
-  ],
-  [
-   "littlecraftplace.com",
-   "state unknown"
-  ],
-  [
-   "durunaru.com",
-   "state unknown"
-  ],
-  [
-   "bentgo.com",
-   "state unknown"
-  ],
-  [
-   "autool.us",
-   "state unknown"
-  ],
-  [
-   "flownbeauty.com",
-   "state unknown"
-  ],
-  [
-   "levenger.com",
-   "state unknown"
-  ],
-  [
-   "bludot.com",
-   "state unknown"
-  ],
-  [
-   "4lifetimelines.com",
-   "state unknown"
-  ],
-  [
-   "homemedix.com",
-   "state unknown"
-  ],
-  [
-   "arehouse-lighting.com",
-   "state unknown"
-  ],
-  [
-   "lifestylebyfocus.com",
-   "state unknown"
-  ],
-  [
-   "myfonts.com",
-   "state unknown"
-  ],
-  [
-   "hurley.com",
-   "state unknown"
-  ],
-  [
-   "lakeside.com",
-   "state unknown"
-  ],
-  [
-   "enbrightenme.com",
-   "state unknown"
-  ],
-  [
-   "outdoorsolaroutlet.com",
-   "state unknown"
-  ],
-  [
-   "luminaid.com",
-   "state unknown"
-  ],
-  [
-   "stadiumgoods.com",
-   "state unknown"
-  ],
-  [
-   "taverns-to-go.com",
-   "state unknown"
-  ],
-  [
-   "thechristmaslightemporium.com",
-   "state unknown"
-  ],
-  [
-   "brightech.com",
-   "state unknown"
-  ],
-  [
-   "vesperobscura.com",
-   "state unknown"
-  ],
-  [
-   "fromrebel.com",
-   "state unknown"
-  ],
-  [
-   "evenflo.com",
-   "state unknown"
-  ],
-  [
-   "ergobaby.com",
-   "state unknown"
-  ],
-  [
-   "bambibaby.com",
+   "biancoandfigli.com",
    "state unknown"
   ]
  ],
- "queue_total": 12
+ "queue_total": 0
 }
