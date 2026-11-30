@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#0b0e1a">
+<title>Nico Lead Machine</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+:root{
+  --bg:#0b0e1a; --panel:#141830; --panel2:#1c2140; --line:#2a2f55;
+  --text:#e8eaf6; --dim:#9aa0c3; --acc:#6c7bff; --ok:#3ecf8e; --warn:#f5b83d; --bad:#ff5d73;
+}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,'Segoe UI',Roboto,sans-serif;padding-bottom:76px}
+header{position:sticky;top:0;z-index:9;background:linear-gradient(180deg,#0b0e1a 75%,transparent);padding:14px 16px 8px}
+.hrow{display:flex;align-items:center;justify-content:space-between}
+h1{font-size:19px;font-weight:800;letter-spacing:-.3px}
+.pill{font-size:11px;font-weight:700;padding:3px 9px;border-radius:20px;background:var(--panel2);color:var(--dim)}
+.pill.on{background:#123528;color:var(--ok)}
+.pill.off{background:#3a1c26;color:var(--bad)}
+main{padding:6px 14px}
+.tab{display:none}
+.tab.active{display:block}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--panel);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+nav button{flex:1;background:none;border:0;color:var(--dim);font-size:10.5px;font-weight:600;padding:6px 2px;display:flex;flex-direction:column;gap:3px;align-items:center}
+nav button .ico{font-size:19px}
+nav button.active{color:var(--acc)}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+.card h3{font-size:13px;color:var(--dim);font-weight:700;text-transform:uppercase;letter-spacing:.5px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center}
+.stat{flex:1;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px}
+.stat .n{font-size:22px;font-weight:800}
+.stat .l{font-size:11px;color:var(--dim)}
+.stats{display:flex;gap:8px;margin-bottom:12px}
+button.btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:10px 16px;font-weight:700;font-size:14px;width:100%}
+button.btn.ghost{background:var(--panel2);color:var(--text)}
+button.btn.sm{width:auto;padding:7px 12px;font-size:12.5px}
+button.btn:active{opacity:.8}
+.lead{padding:10px 0;border-bottom:1px solid var(--line)}
+.lead:last-child{border-bottom:0}
+.lead .nm{font-weight:700;font-size:14px}
+.lead .em{color:var(--acc);font-size:12.5px;word-break:break-all}
+.lead .mt{color:var(--dim);font-size:11.5px}
+.log{font:11.5px/1.7 ui-monospace,Menlo,monospace;color:var(--dim);max-height:260px;overflow:auto;background:#0d1022;border-radius:10px;padding:10px}
+.log b{color:var(--text)}
+.log .s{color:var(--ok)} .log .e{color:var(--bad)} .log .w{color:var(--warn)}
+.row{display:flex;gap:8px;margin-top:10px}
+label.f{display:block;font-size:12px;color:var(--dim);font-weight:700;margin:10px 0 4px}
+input,textarea{width:100%;background:#0d1022;border:1px solid var(--line);border-radius:10px;color:var(--text);padding:10px;font-size:14px}
+textarea{min-height:70px;resize:vertical}
+.botcard{border-left:3px solid var(--acc)}
+.botcard.on{border-left-color:var(--ok)}
+.toggle{position:relative;width:46px;height:26px;background:var(--panel2);border-radius:20px;border:1px solid var(--line);flex-shrink:0}
+.toggle.on{background:#123528}
+.toggle i{position:absolute;top:2.5px;left:3px;width:19px;height:19px;border-radius:50%;background:var(--dim);transition:.2s}
+.toggle.on i{left:22px;background:var(--ok)}
+.brow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.badge{font-size:10px;font-weight:800;padding:2px 7px;border-radius:8px;background:var(--panel2);color:var(--dim)}
+.kb .bt{font-weight:800;font-size:14px;margin-bottom:2px}
+.kb .ba{color:var(--dim);font-size:11.5px;margin-bottom:8px}
+.kb li{margin:0 0 8px 16px;font-size:13px}
+.kb .use{color:var(--dim);font-size:11.5px}
+.empty{color:var(--dim);text-align:center;padding:26px 10px;font-size:13px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:90px;background:var(--panel2);border:1px solid var(--line);padding:9px 16px;border-radius:10px;font-size:13px;z-index:99;opacity:0;transition:.25s;pointer-events:none}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+<header>
+  <div class="hrow">
+    <h1>Nico Lead Machine</h1>
+    <span class="pill off" id="netpill">OFFLINE</span>
+  </div>
+</header>
+<main>
+  <section class="tab active" id="tab-dash">
+    <div class="stats">
+      <div class="stat"><div class="n" id="s-queue">0</div><div class="l">in queue</div></div>
+      <div class="stat"><div class="n" id="s-today">0</div><div class="l">sent today</div></div>
+      <div class="stat"><div class="n" id="s-cap">100</div><div class="l">daily cap</div></div>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="n" id="s-bounce">0</div><div class="l">bounces found</div></div>
+      <div class="stat"><div class="n" id="s-replies">0</div><div class="l">replies sent</div></div>
+    </div>
+    <div class="card">
+      <h3>Bots <span class="badge" id="botcount">3 installed</span></h3>
+      <div id="botlist"></div>
+    </div>
+    <div class="card">
+      <h3>Live log</h3>
+      <div class="log" id="dashlog">No activity yet. Open Bots and run one.</div>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-leads">
+    <div class="card">
+      <h3>Send queue <button class="btn ghost sm" onclick="App.sync()">Sync</button></h3>
+      <div id="queue"></div>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-inbox">
+    <div class="card">
+      <h3>Gmail monitor <button class="btn ghost sm" onclick="App.refreshInbox()">Refresh</button></h3>
+      <div id="mailboxes"></div>
+    </div>
+    <div class="card">
+      <h3>Deliverability doctor</h3>
+      <div id="diagnosis" class="empty">Run the Doctor bot to diagnose why mail is not delivering.</div>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-bots">
+    <div id="botcards"></div>
+  </section>
+
+  <section class="tab" id="tab-kb">
+    <div class="card">
+      <h3>What the bots know</h3>
+      <div class="empty" style="padding:10px 0 14px">Distilled from the sales canon. Every bot decision traces back to a rule here.</div>
+      <div id="kblist"></div>
+    </div>
+  </section>
+
+  <section class="tab" id="tab-set">
+    <div class="card">
+      <h3>Connection</h3>
+      <label class="f">Mistral API key (mstrl_...)</label>
+      <input id="in-key" type="password" placeholder="paste your key">
+      <label class="f">Mailbox credentials (comma separated, in send order)</label>
+      <input id="in-mb" placeholder="gmail_cred11788539,irebamiwaree,shopify">
+      <label class="f">GitHub repo (owner/name) for queue + log sync</label>
+      <input id="in-repo" placeholder="reeztech1-afk/rez">
+      <label class="f">GitHub token (needed if repo is private)</label>
+      <input id="in-gh" type="password" placeholder="ghp_... (optional)">
+      <div class="row"><button class="btn" onclick="App.saveSettings()">Save settings</button></div>
+    </div>
+    <div class="card">
+      <h3>Rules</h3>
+      <label class="f">Daily send cap</label><input id="in-cap" type="number">
+      <label class="f">Replies per run</label><input id="in-rcap" type="number">
+      <label class="f">Signature card HTML (verbatim, applied to every send)</label>
+      <textarea id="in-sig"></textarea>
+      <div class="row"><button class="btn" onclick="App.saveSettings()">Save rules</button></div>
+    </div>
+    <div class="card">
+      <h3>Data</h3>
+      <div class="row"><button class="btn ghost" onclick="App.exportData()">Export data</button>
+      <button class="btn ghost" onclick="App.wipe()">Factory reset</button></div>
+    </div>
+  </section>
+</main>
+<nav>
+  <button data-t="dash" class="active" onclick="App.go('dash')"><span class="ico">▚</span>Dashboard</button>
+  <button data-t="leads" onclick="App.go('leads')"><span class="ico">☰</span>Leads</button>
+  <button data-t="inbox" onclick="App.go('inbox')"><span class="ico">✉</span>Inbox</button>
+  <button data-t="bots" onclick="App.go('bots')"><span class="ico">⚡</span>Bots</button>
+  <button data-t="kb" onclick="App.go('kb')"><span class="ico">✦</span>Knowledge</button>
+  <button data-t="set" onclick="App.go('set')"><span class="ico">⚙</span>Settings</button>
+</nav>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
