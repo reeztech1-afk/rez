@@ -110,6 +110,25 @@ def sweep_replies() -> dict:
 
 
 @mcp.tool()
+def auto_reply(dry_run: bool = False) -> dict:
+    """Think-and-reply agent: classify inbound mail, draft answers from the playbook, send warm-lead replies. Set dry_run to true to draft without sending."""
+    env_run = os.environ.copy()
+    if dry_run:
+        env_run["REPLY_DRY_RUN"] = "1"
+    import subprocess as sp
+    p = sp.run([sys.executable, os.path.join(TOOLS, "auto_reply_agent.py")],
+               cwd=REPO, env=env_run, capture_output=True, text=True, timeout=1800)
+    res = {"returncode": p.returncode, "stdout": p.stdout[-3000:], "stderr": p.stderr[-1500:]}
+    f = os.path.join(TOOLS, "auto_reply_report.json")
+    if os.path.exists(f):
+        try:
+            res["report"] = json.load(open(f))
+        except Exception:
+            pass
+    return res
+
+
+@mcp.tool()
 def ad_research(queries: list[str] | None = None, results_per_query: int = 10) -> dict:
     """Run the ad-research bot: YouTube ad hooks, scene structure, CTAs, SB7 concepts."""
     env_q = ",".join(queries) if queries else ""
