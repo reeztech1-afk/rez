@@ -119,18 +119,22 @@ def mx_ok(email):
             continue
     return False
 
+CURATED = ["candles", "soap", "jewelry", "earrings", "bracelets", "rings", "coffee",
+           "tea", "dog-products", "pet-treats", "pet-supplies", "hats", "socks",
+           "hoodies", "sweatshirts", "sunglasses", "posters", "wall-art", "blankets",
+           "pillows", "stickers", "greeting-cards", "yoga-mats", "yoga-wear",
+           "hiking-boots", "backpacks", "tote-bags", "wallets", "bottles", "snacks",
+           "holiday-decor", "string-lights", "plants", "puzzles"]
+
+
 def pick_categories():
-    """Rotate the category list by day-of-year so daily runs see new slices."""
-    try:
-        home = get("https://www.eachspy.com/shopify/stores")
-        cats = sorted(set(re.findall(r'href="(/shopify/[a-z0-9-]+-stores/)"', home)))
-    except Exception as e:
-        print("category discovery failed:", e); cats = []
+    """Curated small-brand niches, rotated by day-of-year; HARVEST_CATEGORIES overrides."""
     custom = [c for c in os.environ.get("HARVEST_CATEGORIES", "").split(",") if c.strip()]
     if custom:
         return custom
     doy = datetime.now(timezone.utc).timetuple().tm_yday
-    return cats[doy % len(cats):] + cats[:doy % len(cats)]
+    rot = CURATED[doy % len(CURATED):] + CURATED[:doy % len(CURATED)]
+    return [f"/shopify/{s}-stores/" for s in rot]
 
 def rows_from(page):
     """Extract (domain, description, country) triples from a directory page."""
