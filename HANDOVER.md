@@ -119,8 +119,21 @@ Processing pipeline (proven): fetch dataset → dedupe (queue + cold_sent_log + 
 2. **Lead supply** — DAILY HARVEST LIVE (see §9 Bot 4) + **pool processed 2026-11-30** (`tools/process_pool.py` ran the 1,500-row bonus pool through the full pipeline: dedupe vs queue/sent/suppression/master/archived, platform detect, commerce gate, fresh-state verify, email hygiene, MX gate; 49 kept, all WooCommerce, prepended to queue; full breakdown in `tools/pool_processed.json`; script is reusable for any future pool CSV). Apify top-up or pnda free tier (50/day) still the scale fix. Original note: process `tools/us_business_pool_1500.csv` if the user wants; otherwise wait for Apify credit reset (~Dec 29) or user top-up ($5 → ~1,600 leads via apivault, exact input in §6).
 3. **Sue price reveal** (needs user's figure) → build reveal: anchor, inclusions (3 scored videos ready to post), free-rebuild guarantee, deadline.
 4. Temp-delay rechecks + day-3 follow-ups (Dec 1–2) via replies bot output.
-5. Sales book program: digest #1 = Fanatical Prospecting (rebuild `sales_books_program.md` — lost in a sandbox reset; queue was: Fanatical Prospecting → $100M Offers → Challenger Sale → Never Split the Difference → Influence).
+5. ~~Sales book program~~ **SATISFIED 2026-11-30**: all 5 books distilled into the app KB (see §13 App) and `tools/reply_playbook.md` for the server-side auto-reply agent.
 6. Bots 1 & 3 per §9 blockers.
+
+## 12b. App: Nico Lead Machine (Android APK, built 2026-11-30)
+
+- **APK**: `app/nico-lead-machine-v1.0.apk` (committed on this branch; GitHub Releases blocked from the session — user downloads from the branch file view on their phone). Signed with a debug keystore (CN=Android Debug); sideload requires "unknown sources". Verified: apksigner verify OK, aapt2 badging OK, assets + classes.dex present, `node --check` clean.
+- **Architecture**: WebView shell (`app/src/index.html` + `app/src/app.js`, package com.nico.leadmachine, minSdk 24 / target 34). Offline-first: localStorage `nlm` key; actions taken offline queue in an outbox that auto-flushes on reconnect (online event + 30s interval). External URLs blocked in WebView.
+- **3 bots in-app** (each with visible RULES in the Bots tab, runnable in dry-run/5 or full):
+  - SenderBot: sends queue via Mistral Gmail gateway; enforces suppression, dedupe, daily cap, MX, least-used mailbox rotation, wrapper + verbatim signature card (injected at build from `tools/signature_nico.html`), forbidden-char sanitize.
+  - Mail Doctor: sweeps mailer-daemon per mailbox; classifies PERMANENT / DOMAIN BLOCK / TEMP / SPAM FLAG / OTHER; auto-suppresses permanent bounces; shows diagnosis + fix per mailbox.
+  - ReplierBot: classifies intent (REMOVE/DECLINE/PRICE/STORY/INTERESTED/QUESTION), answers from the KB with one reply per thread, auto-suppresses removals, reply cap.
+- **Knowledge base**: 5 books distilled in own words, each idea tagged with the bot that applies it: Fanatical Prospecting, $100M Offers, Challenger Sale, Never Split the Difference, Influence (Knowledge tab reader).
+- **Tabs**: Dashboard (stats + toggles + live log), Leads, Inbox (Gmail monitor per mailbox), Bots, Knowledge, Settings (Mistral key, mailboxes, GitHub repo/token for state sync, caps, signature, export/reset).
+- **Rebuild**: `python3 app/build_apk.py` (needs JDK at /tmp/jdk, build-tools r34 at /tmp/androidsdk/android-14, platform-34 at /tmp/androidsdk/android-34 — re-download per §11 if sandbox reset; bootstrap commands in git history of the file header comment).
+- **Honest limits**: no emulator in sandbox — first-run testing happens on the phone; live send/monitor needs the user's mstrl_ key pasted in Settings.
 
 ## 11. Environment Survival Guide
 
