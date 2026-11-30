@@ -18,7 +18,7 @@ APK = "/tmp/apk"
 JDK = "/tmp/jdk"
 BT = "/tmp/androidsdk/android-14"
 PLAT = "/tmp/androidsdk/android-34/android.jar"
-OUT = os.path.join(ROOT, "app", "nico-lead-machine-v1.0.apk")
+OUT = os.path.join(ROOT, "app", "nico-lead-machine-v1.1.apk")
 
 ENV = dict(os.environ)
 ENV["JAVA_HOME"] = JDK
@@ -55,6 +55,7 @@ def main():
     run(["aapt2", "link", "-o", f"{APK}/unsigned.apk", "-I", PLAT,
          "--manifest", f"{APK}/AndroidManifest.xml",
          "--java", f"{APK}/gen", "--auto-add-overlay",
+         "--version-code", "2", "--version-name", "1.1",
          "--min-sdk-version", "24", "--target-sdk-version", "34", f"{APK}/res.zip"])
     run(["javac", "-source", "17", "-target", "17", "-classpath", PLAT,
          "-d", f"{APK}/classes", f"{APK}/gen/com/nico/leadmachine/R.java",
@@ -66,20 +67,27 @@ def main():
 
     import zipfile
     with zipfile.ZipFile(f"{APK}/unsigned.apk") as src, \
-         zipfile.ZipFile(f"{APK}/packed.apk", "w", zipfile.ZIP_DEFLATED) as out:
+         zipfile.ZipFile(f"{APK}/packed.apk", "w") as out:
         for info in src.infolist():
-            out.writestr(info.filename, src.read(info.filename))
-        out.writestr("classes.dex", open(f"{APK}/dex/classes.dex", "rb").read())
+            zi = zipfile.ZipInfo(info.filename, date_time=(2026, 11, 30, 0, 0, 0))
+            zi.compress_type = info.compress_type
+            out.writestr(zi, src.read(info.filename))
+        zi = zipfile.ZipInfo("classes.dex", date_time=(2026, 11, 30, 0, 0, 0))
+        zi.compress_type = zipfile.ZIP_DEFLATED
+        out.writestr(zi, open(f"{APK}/dex/classes.dex", "rb").read())
         for root, _, files in os.walk(f"{APK}/assets"):
             for f in files:
                 p = os.path.join(root, f)
-                out.write(p, os.path.relpath(p, APK))
+                zi = zipfile.ZipInfo(os.path.relpath(p, APK), date_time=(2026, 11, 30, 0, 0, 0))
+                zi.compress_type = zipfile.ZIP_DEFLATED
+                out.writestr(zi, open(p, "rb").read())
 
     run(["zipalign", "-f", "4", f"{APK}/packed.apk", f"{APK}/aligned.apk"])
-    run(["keytool", "-genkeypair", "-v", "-keystore", f"{APK}/debug.keystore",
-         "-alias", "androiddebugkey", "-keyalg", "RSA", "-keysize", "2048",
-         "-validity", "10000", "-storepass", "android", "-keypass", "android",
-         "-dname", "CN=Android Debug,O=Android,C=US"])
+    if not os.path.exists(f"{APK}/debug.keystore"):
+        run(["keytool", "-genkeypair", "-v", "-keystore", f"{APK}/debug.keystore",
+             "-alias", "androiddebugkey", "-keyalg", "RSA", "-keysize", "2048",
+             "-validity", "10000", "-storepass", "android", "-keypass", "android",
+             "-dname", "CN=Android Debug,O=Android,C=US"])
     run(["apksigner", "sign", "--ks", f"{APK}/debug.keystore",
          "--ks-pass", "pass:android", "--out", OUT, f"{APK}/aligned.apk"])
     run(["apksigner", "verify", "--print-certs", OUT])
