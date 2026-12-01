@@ -1,0 +1,628 @@
+{
+ "run": "2026-12-01 08:57 UTC",
+ "dry_run": false,
+ "bounces": {
+  "TEMP": [
+   {
+    "addr": "info@agtwc.com",
+    "kind": "TEMP",
+    "detail": "retrying, 47h left"
+   },
+   {
+    "addr": "info@centralnailbeauty.com",
+    "kind": "TEMP",
+    "detail": "retrying, 46h left"
+   },
+   {
+    "addr": "service@aminnah.com",
+    "kind": "TEMP",
+    "detail": "retrying, 46h left"
+   },
+   {
+    "addr": "contact@aquajetrazor.com",
+    "kind": "TEMP",
+    "detail": "retrying, 45h left"
+   },
+   {
+    "addr": "orders@labelm-usa.com",
+    "kind": "TEMP",
+    "detail": "retrying, 47h left"
+   },
+   {
+    "addr": "support@trynatics.com",
+    "kind": "TEMP",
+    "detail": "retrying, 47h left"
+   },
+   {
+    "addr": "info@niagarassage.com",
+    "kind": "TEMP",
+    "detail": "retrying, 47h left"
+   }
+  ],
+  "PERMANENT": [
+   {
+    "addr": "info@bugoutservice.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to info@bugoutservice.com because the address couldn&#39;t be found,"
+   },
+   {
+    "addr": "?",
+    "kind": "PERMANENT",
+    "detail": "Message blocked Your message to crivera@bristleconereno.com has been blocked. See technical details below for more infor"
+   },
+   {
+    "addr": "daisogardenaec@daiso-usa.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to daisogardenaec@daiso-usa.com because the address couldn&#39;t be "
+   },
+   {
+    "addr": "info@projerseysports.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to info@projerseysports.com because the address couldn&#39;t be foun"
+   },
+   {
+    "addr": "info@centralnailbeauty.com",
+    "kind": "PERMANENT",
+    "detail": "Message not delivered There was a problem delivering your message to info@centralnailbeauty.com. See the technical detai"
+   },
+   {
+    "addr": "service@aminnah.com",
+    "kind": "PERMANENT",
+    "detail": "Message not delivered There was a problem delivering your message to Service@aminnah.com. See the technical details belo"
+   },
+   {
+    "addr": "contact@aquajetrazor.com",
+    "kind": "PERMANENT",
+    "detail": "Message not delivered There was a problem delivering your message to contact@aquajetrazor.com. See the technical details"
+   },
+   {
+    "addr": "orders@labelm-usa.com",
+    "kind": "PERMANENT",
+    "detail": "Message not delivered There was a problem delivering your message to orders@labelm-usa.com. See the technical details be"
+   },
+   {
+    "addr": "customer-service@jackssurfboards.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to customer-service@jackssurfboards.com because the address couldn&#"
+   },
+   {
+    "addr": "support@67supplements.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to support@67supplements.com because the address couldn&#39;t be fou"
+   },
+   {
+    "addr": "support@4x4colorado.com",
+    "kind": "PERMANENT",
+    "detail": "Recipient inbox full Your message couldn&#39;t be delivered to support@4x4colorado.com. Their inbox is full, or it&#39;s"
+   },
+   {
+    "addr": "support@4-rth.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to support@4-rth.com because the address couldn&#39;t be found, or i"
+   },
+   {
+    "addr": "info@3dlettering.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to info@3dlettering.com because the address couldn&#39;t be found, o"
+   },
+   {
+    "addr": "dazzlenails@favesalon.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to dazzlenails@favesalon.com because the address couldn&#39;t be fou"
+   },
+   {
+    "addr": "some@gmail.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to some@gmail.com because the address couldn&#39;t be found, or is u"
+   },
+   {
+    "addr": "info@artisanpilates.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to info@artisanpilates.com because the address couldn&#39;t be found"
+   },
+   {
+    "addr": "hello@onyxpilates.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to hello@onyxpilates.com because the address couldn&#39;t be found, "
+   },
+   {
+    "addr": "memberships@rephormpilates.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to memberships@rephormpilates.com because the address couldn&#39;t b"
+   },
+   {
+    "addr": "support@trynatics.com",
+    "kind": "PERMANENT",
+    "detail": "Message not delivered There was a problem delivering your message to support@trynatics.com. See the technical details be"
+   },
+   {
+    "addr": "info@niagarassage.com",
+    "kind": "PERMANENT",
+    "detail": "Message not delivered There was a problem delivering your message to info@niagarassage.com. See the technical details be"
+   },
+   {
+    "addr": "info@vitalitystudios.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to info@vitalitystudios.com because the address couldn&#39;t be foun"
+   },
+   {
+    "addr": "contact@yogasix.com",
+    "kind": "PERMANENT",
+    "detail": "Address not found Your message wasn&#39;t delivered to contact@yogasix.com because the address couldn&#39;t be found, or"
+   }
+  ]
+ },
+ "replied": [
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a22eeca4449c015",
+   "from": "welcome@openrouter.ai",
+   "intent": "GENERAL",
+   "status": "SENT",
+   "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a22e4520e32401d",
+   "from": "support@xtool.com",
+   "intent": "GENERAL",
+   "status": "SENT",
+   "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a22e0d38c71d288",
+   "from": "hello@community.apify.com",
+   "intent": "PRICE",
+   "status": "SENT",
+   "draft": "The first video is free, so you can judge the quality with zero risk. After that it depends on the package, single video, 3-pack or monthly, and I quote it on a quick WhatsApp or call so it fits what "
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a22dea7a03a0556",
+   "from": "system@vercel.com",
+   "intent": "GENERAL",
+   "status": "SENT",
+   "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a22daa54a51bbc3",
+   "from": "care@biosil.beauty",
+   "intent": "GENERAL",
+   "status": "SENT",
+   "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a22d69057d3f792",
+   "from": "hello@tropicalfruitbox.com",
+   "intent": "GENERAL",
+   "status": "SENT",
+   "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a22d1d027bc400a",
+   "from": "glasp@substack.com",
+   "intent": "GENERAL",
+   "status": "SENT",
+   "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a2291921557403a",
+   "from": "info@raen.com",
+   "intent": "PRICE",
+   "status": "SENT",
+   "draft": "The first video is free, so you can judge the quality with zero risk. After that it depends on the package, single video, 3-pack or monthly, and I quote it on a quick WhatsApp or call so it fits what "
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a22cf8d7a625f90",
+   "from": "hello@leablack.com",
+   "intent": "GENERAL",
+   "status": "SENT",
+   "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a2291cd37b1a0c6",
+   "from": "hello@opositiv.com",
+   "intent": "PRICE",
+   "status": "SENT",
+   "draft": "The first video is free, so you can judge the quality with zero risk. After that it depends on the package, single video, 3-pack or monthly, and I quote it on a quick WhatsApp or call so it fits what "
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a22cae1ad5234af",
+   "from": "grant@tella.tv",
+   "intent": "GENERAL",
+   "status": "SENT",
+   "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a22c0f28cc41e59",
+   "from": "info@outdoorresearch.com",
+   "intent": "GENERAL",
+   "status": "SENT",
+   "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
+  }
+ ],
+ "suppressed": [
+  "info@bugoutservice.com",
+  "daisogardenaec@daiso-usa.com",
+  "info@projerseysports.com",
+  "info@centralnailbeauty.com",
+  "service@aminnah.com",
+  "contact@aquajetrazor.com",
+  "orders@labelm-usa.com",
+  "customer-service@jackssurfboards.com",
+  "support@67supplements.com",
+  "support@4x4colorado.com",
+  "support@4-rth.com",
+  "info@3dlettering.com",
+  "dazzlenails@favesalon.com",
+  "some@gmail.com",
+  "info@artisanpilates.com",
+  "hello@onyxpilates.com",
+  "memberships@rephormpilates.com",
+  "support@trynatics.com",
+  "info@niagarassage.com",
+  "info@vitalitystudios.com",
+  "contact@yogasix.com"
+ ],
+ "skipped": [
+  {
+   "thread": "1a22c0f1970ca2f3",
+   "from": "customerservice@capellisport.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22bbff2321dec3",
+   "from": "hello@e.instantly.ai",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22bb8013f4729c",
+   "from": "mail@mail.adobe.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22a99c4c36c324",
+   "from": "news@m.elements.envato.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291df43c5f611",
+   "from": "support@seymourduncan.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a229180cdfa9b78",
+   "from": "hello@magicmind.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291aa999c7979",
+   "from": "info@teeccino.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291851104a0c3",
+   "from": "support@hidratespark.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291823554323c",
+   "from": "help@health-ade.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291784aad3c70",
+   "from": "info@6threads.ca",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291475a49b17b",
+   "from": "316-customer-service@316publishing.helpscoutapp.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22910c7a743b05",
+   "from": "support@everything420.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22910a9009d5b6",
+   "from": "inquire@yarnspirations.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2290f185c89855",
+   "from": "support@xtool.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a228b2277124f12",
+   "from": "no-reply@accounts.google.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a228817b97586f0",
+   "from": "concierge@equinox.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22878ebd8dfaf0",
+   "from": "ship@info.vercel.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a21c91b260d6c6c",
+   "from": "team@saucymahi.co",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22840441b1bfce",
+   "from": "norma@yoganorma.com",
+   "why": "suppressed"
+  },
+  {
+   "thread": "1a22848a3ba47e20",
+   "from": "tori.trexler@corepoweryoga.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2283d4c7757ef4",
+   "from": "support@aloyoga.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2283b6e095cd4f",
+   "from": "support@blackbird.xyz",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22786fa9bb67bc",
+   "from": "care@biosil.beauty",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a230da508ce75a0",
+   "from": "care@biosil.beauty",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22c0f1970ca2f3",
+   "from": "customerservice@capellisport.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22bbff2321dec3",
+   "from": "hello@e.instantly.ai",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22bb8013f4729c",
+   "from": "mail@mail.adobe.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22a99c4c36c324",
+   "from": "news@m.elements.envato.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291df43c5f611",
+   "from": "support@seymourduncan.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a229180cdfa9b78",
+   "from": "hello@magicmind.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291851104a0c3",
+   "from": "support@hidratespark.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291823554323c",
+   "from": "help@health-ade.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291784aad3c70",
+   "from": "info@6threads.ca",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291475a49b17b",
+   "from": "316-customer-service@316publishing.helpscoutapp.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22910c7a743b05",
+   "from": "support@everything420.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22910a9009d5b6",
+   "from": "inquire@yarnspirations.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2290f185c89855",
+   "from": "support@xtool.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a228b2277124f12",
+   "from": "no-reply@accounts.google.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a228817b97586f0",
+   "from": "concierge@equinox.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22878ebd8dfaf0",
+   "from": "ship@info.vercel.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22840441b1bfce",
+   "from": "norma@yoganorma.com",
+   "why": "suppressed"
+  },
+  {
+   "thread": "1a22848a3ba47e20",
+   "from": "tori.trexler@corepoweryoga.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2283d4c7757ef4",
+   "from": "support@aloyoga.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2283b6e095cd4f",
+   "from": "support@blackbird.xyz",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22786fa9bb67bc",
+   "from": "care@biosil.beauty",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22c0f0ae5641bd",
+   "from": "info@outdoorresearch.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a230da508ce75a0",
+   "from": "care@biosil.beauty",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22c0f1970ca2f3",
+   "from": "customerservice@capellisport.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22bbff2321dec3",
+   "from": "hello@e.instantly.ai",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22bb8013f4729c",
+   "from": "mail@mail.adobe.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22a99c4c36c324",
+   "from": "news@m.elements.envato.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291df43c5f611",
+   "from": "support@seymourduncan.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a229180cdfa9b78",
+   "from": "hello@magicmind.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291aa999c7979",
+   "from": "info@teeccino.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291851104a0c3",
+   "from": "support@hidratespark.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291823554323c",
+   "from": "help@health-ade.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291784aad3c70",
+   "from": "info@6threads.ca",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2291475a49b17b",
+   "from": "316-customer-service@316publishing.helpscoutapp.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22910c7a743b05",
+   "from": "support@everything420.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22910a9009d5b6",
+   "from": "inquire@yarnspirations.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2290f185c89855",
+   "from": "support@xtool.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a228b2277124f12",
+   "from": "no-reply@accounts.google.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a228817b97586f0",
+   "from": "concierge@equinox.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22878ebd8dfaf0",
+   "from": "ship@info.vercel.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a21c91b260d6c6c",
+   "from": "team@saucymahi.co",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22840441b1bfce",
+   "from": "norma@yoganorma.com",
+   "why": "suppressed"
+  },
+  {
+   "thread": "1a22848a3ba47e20",
+   "from": "tori.trexler@corepoweryoga.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2283d4c7757ef4",
+   "from": "support@aloyoga.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2283b6e095cd4f",
+   "from": "support@blackbird.xyz",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a22786fa9bb67bc",
+   "from": "care@biosil.beauty",
+   "why": "reply cap"
+  }
+ ]
+}
