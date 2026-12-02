@@ -29,7 +29,6 @@ TOOLS = os.path.dirname(os.path.abspath(__file__))
 GATEWAY = "https://api.mistral.ai/v1/connectors/gmail/tools"
 CHAT_API = "https://api.mistral.ai/v1/chat/completions"
 PLAYBOOK_F = os.path.join(TOOLS, "reply_playbook.md")
-SIG_F = os.path.join(TOOLS, "signature_nico.html")
 SUPP_F = os.path.join(TOOLS, "suppression_list.json")
 LOG_F = os.path.join(TOOLS, "auto_reply_log.csv")
 REPORT_F = os.path.join(TOOLS, "auto_reply_report.json")
@@ -235,7 +234,6 @@ def main():
     key = get_key()
     now = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     playbook = open(PLAYBOOK_F, encoding="utf-8").read()
-    sig = open(SIG_F, encoding="utf-8").read()
     answered = load_log()
     supp, s_emails, s_doms = load_supp()
     report = {"run": now, "dry_run": DRY_RUN, "bounces": {}, "replied": [],
@@ -298,7 +296,7 @@ def main():
                     draft = None
             body_text = draft or TEMPLATES.get(intent, TEMPLATES["GENERAL"])
             action = "REMOVE_CONFIRM" if intent == "REMOVE" else "REPLY"
-            html = WRAP_OPEN + body_text.replace("\n", "<br>") + "</div><br>" + sig
+            html = WRAP_OPEN + body_text.replace("\n", "<br>") + "<br><br>Best regards,<br>Irebami Wareez</div>"
 
             status = "DRY_RUN"
             if not DRY_RUN:

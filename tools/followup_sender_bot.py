@@ -9,7 +9,7 @@ Rules carried over from the cold sender:
   - MX-verify every domain (raw UDP DNS) before sending
   - suppression list checked per lead
   - no em/en dashes, no $ (asserted)
-  - verbatim signature card appended
+  - plain text sign-off, no signature card
   - per-lead try/except, one bad row never kills the run
   - daily cap 100 across 3 mailboxes (rotation), logged to followup_log.csv
 
@@ -21,7 +21,6 @@ from datetime import datetime, timezone
 BASE = os.path.dirname(__file__)
 TARGETS_F = os.path.join(BASE, "followup_targets.json")
 LOG_F = os.path.join(BASE, "followup_log.csv")
-SIG_F = os.path.join(BASE, "signature_nico.html")
 SUPP_F = os.path.join(BASE, "suppression_list.json")
 API = "https://api.mistral.ai/v1/connectors/gmail/tools/send_email/call"
 MAILBOXES = ["gmail_cred11788539", "irebamiwaree", "shopify"]
@@ -129,10 +128,9 @@ def build_msg(name, brand):
             "completely fine and I will not follow up again.")
     for ch in ("\u2014", "\u2013", "$"):
         assert ch not in para and ch not in name and ch not in brand, ch
-    sig = open(SIG_F, encoding="utf-8").read()
     body = para + "<br><br>Best regards,<br>Irebami Wareez"
     return ('<div style="font-family:Tahoma,Verdana,sans-serif;font-size:14px;line-height:22px;'
-            'color:#000000">' + body + "</div><br>" + sig)
+            'color:#000000">' + body + "</div>")
 
 
 def load_log():

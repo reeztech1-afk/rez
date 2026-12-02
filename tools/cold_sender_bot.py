@@ -8,7 +8,7 @@ Daily cap RAMP (protects deliverability, reaches 500/day):
   2026-11-29 = 40, then +60 per day, hard ceiling 500.
   Send counter: tools/cold_sent_log.csv (mailbox column added in v2).
 
-Every send: MX-verified, SB7 compressed template, verbatim signature card,
+Every send: MX-verified, SB7 compressed template, plain text sign-off,
 no em/en dashes, no $, dedup vs full send history.
 
 Env: MISTRAL_API_KEY (repo secret).
@@ -19,7 +19,6 @@ from datetime import datetime, timezone
 BASE = os.path.dirname(__file__)
 LEADS_F = os.path.join(BASE, "apify_leads.json")
 LOG_F = os.path.join(BASE, "cold_sent_log.csv")
-SIG_F = os.path.join(BASE, "signature_nico.html")
 SUPP_F = os.path.join(BASE, "suppression_list.json")
 API = "https://api.mistral.ai/v1/connectors/gmail/tools/send_email/call"
 MAILBOXES = ["gmail_cred11788539", "irebamiwaree", "shopify"]
@@ -126,11 +125,10 @@ def build_msg(name, story, category=""):
             "wins and the product is the reason. Reply with the word STORY and yours is free.")
     body = (f"Hey {name} team,<br><br>{para}<br><br>"
             f"Happy to send the link if you're curious.<br><br>Best regards,<br>Irebami Wareez")
-    sig = open(SIG_F, encoding="utf-8").read()
     for ch in ("\u2014", "\u2013", "$"):
         assert ch not in para and ch not in name, ch
     return ('<div style="font-family:Tahoma,Verdana,sans-serif;font-size:14px;line-height:22px;'
-            'color:#000000">' + body + "</div><br>" + sig), f"A video idea for {name}"
+            'color:#000000">' + body + "</div>"), f"A video idea for {name}"
 
 def load_log():
     sent = set()
