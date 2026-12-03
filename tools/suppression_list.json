@@ -1,6 +1,6 @@
 {
  "comment": "Suppression list: emails the machine must never contact again. Removal requests + permanent bounces + junk domains. Sender checks this before every send.",
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "emails": [
   "norma@yoganorma.com",
   "info@artisanpilates.com",
@@ -26,7 +26,9 @@
   "dazzlenails@favesalon.com",
   "some@gmail.com",
   "info@niagarassage.com",
-  "info@vitalitystudios.com"
+  "info@vitalitystudios.com",
+  "info@agtwc.com",
+  "hello@e.instantly.ai"
  ],
  "domains": [
   "mystore.com"

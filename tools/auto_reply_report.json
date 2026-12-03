@@ -1,8 +1,13 @@
 {
- "run": "2026-12-02 11:46 UTC",
+ "run": "2026-12-03 15:51 UTC",
  "dry_run": false,
  "bounces": {
   "TEMP": [
+   {
+    "addr": "info@bcapiaries.com",
+    "kind": "TEMP",
+    "detail": "retrying, 45h left"
+   },
    {
     "addr": "info@agtwc.com",
     "kind": "TEMP",
@@ -11,107 +16,204 @@
   ],
   "PERMANENT": [
    {
-    "addr": "info@bugoutservice.com",
+    "addr": "info@agtwc.com",
     "kind": "PERMANENT",
-    "detail": "Address not found Your message wasn&#39;t delivered to info@bugoutservice.com because the address couldn&#39;t be found,"
+    "detail": "Message not delivered Your message couldn&#39;t be delivered to info@agtwc.com because the remote server is misconfigure"
    },
    {
-    "addr": "?",
+    "addr": "hello@e.instantly.ai",
     "kind": "PERMANENT",
-    "detail": "Message blocked Your message to crivera@bristleconereno.com has been blocked. See technical details below for more infor"
+    "detail": "Address not found Your message wasn&#39;t delivered to hello@e.instantly.ai because the domain e.instantly.ai couldn&#39"
    }
   ]
  },
  "replied": [
   {
    "mailbox": "gmail_cred11788539",
-   "thread": "1a23523a8701ca03",
-   "from": "help@health-ade.com",
+   "thread": "1a23c6cbf3bfdc5b",
+   "from": "info@notifications.unspam.email",
    "intent": "GENERAL",
    "status": "SENT",
    "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
   },
   {
    "mailbox": "gmail_cred11788539",
-   "thread": "1a232807994b6176",
-   "from": "no-reply@substack.com",
+   "thread": "1a23be3ebab759b2",
+   "from": "info@notifications.unspam.email",
    "intent": "GENERAL",
    "status": "SENT",
    "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
   },
   {
    "mailbox": "gmail_cred11788539",
-   "thread": "1a231b0e0871e416",
-   "from": "no-reply@accounts.google.com",
+   "thread": "1a23bd7c0fb6cf44",
+   "from": "grant@tella.tv",
    "intent": "GENERAL",
    "status": "SENT",
    "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
   },
   {
    "mailbox": "gmail_cred11788539",
-   "thread": "1a2319862e66ba1b",
-   "from": "support@xtool.com",
+   "thread": "1a23bcced7bbb366",
+   "from": "orders@facerealityskincare.com",
+   "intent": "INTERESTED",
+   "status": "SENT",
+   "draft": "Great to hear from you. Which product should we feature? The first 15 second video is free, so pick the one you most want customers to feel. If WhatsApp is faster for you, just send the product link t"
+  },
+  {
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a23bcc35f78bb8c",
+   "from": "support@sunnyhealthfitness.com",
    "intent": "GENERAL",
    "status": "SENT",
    "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
   },
   {
    "mailbox": "gmail_cred11788539",
-   "thread": "1a230da508ce75a0",
-   "from": "care@biosil.beauty",
+   "thread": "1a23bc033493c2ea",
+   "from": "team@theouai.com",
    "intent": "GENERAL",
    "status": "SENT",
    "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
   },
   {
    "mailbox": "gmail_cred11788539",
-   "thread": "1a2290f185c89855",
-   "from": "support@xtool.com",
+   "thread": "1a23bbb1372c6632",
+   "from": "hello@sundayriley.com",
    "intent": "GENERAL",
    "status": "SENT",
    "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
   },
   {
-   "mailbox": "irebamiwaree",
-   "thread": "1a2369699c9e6747",
-   "from": "no-reply@substack.zendesk.com",
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a23bb6688bfeeb2",
+   "from": "customerservice@ninashoes.com",
    "intent": "GENERAL",
    "status": "SENT",
    "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
   },
   {
-   "mailbox": "irebamiwaree",
-   "thread": "1a236953694d9141",
-   "from": "help@health-ade.com",
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a23bb1ac04bf6c7",
+   "from": "questions@pourri.com",
    "intent": "GENERAL",
    "status": "SENT",
    "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
   },
   {
-   "mailbox": "irebamiwaree",
-   "thread": "1a232f63f27b391d",
-   "from": "hello@streak.com",
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a2376e857f10baf",
+   "from": "hello@e.instantly.ai",
    "intent": "GENERAL",
    "status": "SENT",
    "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
   },
   {
-   "mailbox": "irebamiwaree",
-   "thread": "1a22c0f0ae5641bd",
-   "from": "info@outdoorresearch.com",
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a2374b235f192c3",
+   "from": "glasp@substack.com",
    "intent": "GENERAL",
    "status": "SENT",
    "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
   },
   {
-   "mailbox": "irebamiwaree",
-   "thread": "1a2283d4c7757ef4",
-   "from": "support@aloyoga.com",
+   "mailbox": "gmail_cred11788539",
+   "thread": "1a23742885f27f98",
+   "from": "contato@zee-dog.com",
    "intent": "GENERAL",
    "status": "SENT",
    "draft": "Thanks for getting back to me. The short version: we build 15 second AI product videos where your customer is the hero and the product is the guide. The first one is free. Which product should we feat"
   }
  ],
- "suppressed": [],
- "skipped": []
+ "suppressed": [
+  "info@agtwc.com",
+  "hello@e.instantly.ai"
+ ],
+ "skipped": [
+  {
+   "thread": "1a2372b668bf1c7a",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a236bfb5240c179",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a236bd74761056a",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a236bd2b955a5fe",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a21c91b260d6c6c",
+   "from": "team@saucymahi.co",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a23bb6696a6d64f",
+   "from": "howdy@pintoranch.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2372b668bf1c7a",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a236bfb5240c179",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a236bd74761056a",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a236bd2b955a5fe",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a21c91b260d6c6c",
+   "from": "team@saucymahi.co",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a23bb6696a6d64f",
+   "from": "howdy@pintoranch.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a23bb1d0dfcaa01",
+   "from": "hello@revisionskincare.com",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a2372b668bf1c7a",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a236bfb5240c179",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a236bd74761056a",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  },
+  {
+   "thread": "1a236bd2b955a5fe",
+   "from": "info@notifications.unspam.email",
+   "why": "reply cap"
+  }
+ ]
 }
