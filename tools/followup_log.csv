@@ -100,3 +100,51 @@ utc_time,email,brand,status,gateway_ref,mailbox
 2026-12-01T19:59:19.027103+00:00,info@crossfitexceed.com,Crossfit Exceed,SENT,"{""id"":""1a23330b0df5f87a"",""threadId"":""1a228851c1b72",gmail_cred11788539
 2026-12-01T20:00:24.747126+00:00,janice@crossfittherock.com,Crossfit The Rock,SENT,"{""id"":""1a23331b0cce099a"",""threadId"":""1a22882d57067",gmail_cred11788539
 2026-12-01T20:00:32.203198+00:00,manny@northeasthealthperformance.com,NorthEast Health Performance,SENT,"{""id"":""1a23331c402ddd63"",""threadId"":""1a2288143ad99",gmail_cred11788539
+2026-12-03T16:47:05.169549+00:00,info@hudsonriverathletics.com,Hudson River Athletics,SENT,"{""id"":""1a23ccd69d1d1aed"",""threadId"":""1a22879bdf37a",gmail_cred11788539
+2026-12-03T16:47:09.773524+00:00,info@theboroughnyc.com,The Borough: CrossFit East Harlem,SENT,"{""id"":""1a23ccd7d7ba378a"",""threadId"":""1a228795e43dd",gmail_cred11788539
+2026-12-03T16:47:14.607057+00:00,crossfitdynamix@gmail.com,CrossFit Dynamix,SENT,"{""id"":""1a23ccd8e62f600a"",""threadId"":""1a228795122ee",gmail_cred11788539
+2026-12-03T16:47:19.350593+00:00,info@crossfitqueens.com,CrossFit Queens,SENT,"{""id"":""1a23ccda273fa3b4"",""threadId"":""1a22879322a76",gmail_cred11788539
+2026-12-03T16:47:24.392047+00:00,studiomanager0696@orangetheoryfitness.com,Orangetheory Fitness,SENT,"{""id"":""1a23ccdb45acc62f"",""threadId"":""1a22886c7eba8",gmail_cred11788539
+2026-12-03T16:48:29.471751+00:00,daniel@trainlyfe.com,Lyfe Fitness,SENT,"{""id"":""1a23cceb3461bccb"",""threadId"":""1a22883fbffe4",gmail_cred11788539
+2026-12-03T16:48:33.798082+00:00,info@5townscrossfit.com,5 Towns CrossFit,SENT,"{""id"":""1a23ccec47b18085"",""threadId"":""1a2288136c50c",gmail_cred11788539
+2026-12-03T16:48:38.158226+00:00,miamiglowtanning1@gmail.com,Miami Glow Tanning,SENT,"{""id"":""1a23cced7862ca85"",""threadId"":""1a2287f7d2ad6",gmail_cred11788539
+2026-12-03T16:48:42.487209+00:00,jay@crossfitgantry.com,CrossFit Gantry,SENT,"{""id"":""1a23ccee7585cc59"",""threadId"":""1a22875485e2a",gmail_cred11788539
+2026-12-03T16:48:47.211910+00:00,anthony@crossfitbridgeandtunnel.com,CrossFit Bridge & Tunnel,SENT,"{""id"":""1a23ccef6c7222a5"",""threadId"":""1a22875289b30",gmail_cred11788539
+2026-12-03T16:49:12.283248+00:00,contact@crossfitvirtuosity.com,CrossFit Virtuosity,SENT,"{""id"":""1a23ccf5b023f012"",""threadId"":""1a228751b1853",gmail_cred11788539
+2026-12-03T16:49:16.840172+00:00,care@audience1medical.com,Audience 1 Medical,SENT,"{""id"":""1a23ccf6df6c0f62"",""threadId"":""1a228731ae126",gmail_cred11788539
+2026-12-03T16:49:21.599809+00:00,joi@slimmingsolutionsspa.com,Slimming Solutions Med Spa,SENT,"{""id"":""1a23ccf7e3a7e66b"",""threadId"":""1a2286dfd0dd7",gmail_cred11788539
+2026-12-03T16:49:26.477955+00:00,crownpoint185@thedripbar.com,The DRIPBaR Crown Point,SENT,"{""id"":""1a23ccf91e83212e"",""threadId"":""1a2286d6021b5",gmail_cred11788539
+2026-12-03T16:49:31.115643+00:00,skybalancemedspa@gmail.com,SkyBalance MedSpa,SENT,"{""id"":""1a23ccfa581eb8cc"",""threadId"":""1a2286d537011",gmail_cred11788539
+2026-12-03T16:50:36.289252+00:00,laserskinwellness99@gmail.com,Laser Skin & Wellness Center,SENT,"{""id"":""1a23cd0a3da5337d"",""threadId"":""1a2286d470f37",gmail_cred11788539
+2026-12-03T16:50:40.604010+00:00,dbpogoff@gmail.com,Chi-Town Bodywork and Movement,SENT,"{""id"":""1a23cd0b4dc425e3"",""threadId"":""1a228659a9e4a",gmail_cred11788539
+2026-12-03T16:50:44.820947+00:00,info@newestbeginnings.com,Newest Beginnings Wellness Center,SENT,"{""id"":""1a23cd0c41dd5d99"",""threadId"":""1a22861435488",gmail_cred11788539
+2026-12-03T16:50:49.524900+00:00,info@theskybarre.com,The Sky Barre Downtown Beltline,SENT,"{""id"":""1a23cd0d730deec2"",""threadId"":""1a2285f3764db",gmail_cred11788539
+2026-12-03T16:50:53.878414+00:00,info@raisingyourbarre.com,Raising Your Barre,SENT,"{""id"":""1a23cd0e96221e3a"",""threadId"":""1a2285f2a441a",gmail_cred11788539
+2026-12-03T16:51:18.996437+00:00,tribarreatl@gmail.com,Tri Barre,SENT,"{""id"":""1a23cd14b33773b5"",""threadId"":""1a2285f1dbb9a",gmail_cred11788539
+2026-12-03T16:51:23.540178+00:00,barrefusionatl@gmail.com,Barre Fusion,SENT,"{""id"":""1a23cd15a63cd9ea"",""threadId"":""1a2285efebb07",gmail_cred11788539
+2026-12-03T16:51:28.283399+00:00,info@chi50.com,CHI50 Megaformer Chicago,SENT,"{""id"":""1a23cd16ecb4d767"",""threadId"":""1a2285d724d73",gmail_cred11788539
+2026-12-03T16:51:32.688929+00:00,tayloredmovements@gmail.com,"Taylored Movements, Inc.",SENT,"{""id"":""1a23cd17f3e7ef19"",""threadId"":""1a2285d661900",gmail_cred11788539
+2026-12-03T16:51:37.282101+00:00,hello@engagepilatesstudio.com,Engage Pilates,SENT,"{""id"":""1a23cd1904cb0778"",""threadId"":""1a2285d5a1032",gmail_cred11788539
+2026-12-03T16:52:02.067490+00:00,hello@thepracticeclub.com,Continuum Fitness Studio,SENT,"{""id"":""1a23cd1f28650300"",""threadId"":""1a2285cd706fe",gmail_cred11788539
+2026-12-03T16:52:06.669722+00:00,info@pilatesconnectionchicago.com,Pilates Connection,SENT,"{""id"":""1a23cd2057bc9f70"",""threadId"":""1a2285cc8a146",gmail_cred11788539
+2026-12-03T16:52:11.295495+00:00,info@injectablesbymina.com,Caras Clinic Aesthetics and Wellness,SENT,"{""id"":""1a23cd2177ebc3dc"",""threadId"":""1a2285caec021",gmail_cred11788539
+2026-12-03T16:52:15.739752+00:00,valarieawc@gmail.com,ValaRiea WellSpa,SENT,"{""id"":""1a23cd2270224850"",""threadId"":""1a2285ba9fc13",gmail_cred11788539
+2026-12-03T16:52:20.543301+00:00,classicpilatesinfo@gmail.com,Classic Pilates,SENT,"{""id"":""1a23cd23a1f7ef30"",""threadId"":""1a2285b0f8806",gmail_cred11788539
+2026-12-03T16:53:25.550485+00:00,mauragatesatc@gmail.com,Flex Wellness - Activation & Pilates,SENT,"{""id"":""1a23cd339257eb9e"",""threadId"":""1a2285b004845",gmail_cred11788539
+2026-12-03T16:53:30.054378+00:00,pilatesincchicago@gmail.com,Pilatesinc,SENT,"{""id"":""1a23cd34b6bf3163"",""threadId"":""1a2285ae78374",gmail_cred11788539
+2026-12-03T16:53:34.725788+00:00,alyssa@innersolstudiochi.com,Inner Sol Studio,SENT,"{""id"":""1a23cd35da10c069"",""threadId"":""1a22859d01cd2",gmail_cred11788539
+2026-12-03T16:53:39.161426+00:00,customerservice@bodysenseusa.com,BodySense - Holistic Wellness Center & Spa,SENT,"{""id"":""1a23cd36c6bf2d58"",""threadId"":""1a228581442c6",gmail_cred11788539
+2026-12-03T16:53:43.748132+00:00,contact@studioforma.com,Studio Forma,SENT,"{""id"":""1a23cd37e26b3c75"",""threadId"":""1a22856e2e4c8",gmail_cred11788539
+2026-12-03T16:54:08.906976+00:00,shane@movementmedchicago.com,Movement Med,SENT,"{""id"":""1a23cd3e35609ca0"",""threadId"":""1a22856d46b21",gmail_cred11788539
+2026-12-03T16:54:14.011771+00:00,staff@athleticoutcomes.com,Athletic Outcomes,SENT,"{""id"":""1a23cd3f55def014"",""threadId"":""1a228552a75b7",gmail_cred11788539
+2026-12-03T16:54:18.308719+00:00,info@urbanlagree.com,Urban Lagree - East Austin,SENT,"{""id"":""1a23cd406e680fb9"",""threadId"":""1a22854f37fda",gmail_cred11788539
+2026-12-03T16:54:22.872171+00:00,austin@motivfitness.com,Mōtiv Fitness,SENT,"{""id"":""1a23cd418613823c"",""threadId"":""1a228518ded5b",gmail_cred11788539
+2026-12-03T16:54:27.568020+00:00,truepilateschi@gmail.com,True Pilates Chicago,SENT,"{""id"":""1a23cd42ad7a9bfb"",""threadId"":""1a228517a180a",gmail_cred11788539
+2026-12-03T16:55:32.531246+00:00,info@flowchicago.com,Flow Studio,SENT,"{""id"":""1a23cd5282fca3f0"",""threadId"":""1a22850f92ecf",gmail_cred11788539
+2026-12-03T16:55:37.328123+00:00,hello@pageonepilates.com,Page One Pilates,SENT,"{""id"":""1a23cd53aa040153"",""threadId"":""1a22850eb6683",gmail_cred11788539
+2026-12-03T16:55:41.739486+00:00,riverwestfit@gmail.com,River West Fitness,SENT,"{""id"":""1a23cd54dd81fc36"",""threadId"":""1a22850dedfdb",gmail_cred11788539
+2026-12-03T16:55:46.288234+00:00,alignpilatesmovement@gmail.com,Align Pilates & Movement,SENT,"{""id"":""1a23cd55f1b9c88f"",""threadId"":""1a2284fb09647",gmail_cred11788539
+2026-12-03T16:55:50.715671+00:00,centeredonnorth@gmail.com,Centered on North,SENT,"{""id"":""1a23cd56ebc72f90"",""threadId"":""1a2284ea997bc",gmail_cred11788539
+2026-12-03T16:56:15.646099+00:00,help@thewrkt.com,The Wrkt Chicago,SENT,"{""id"":""1a23cd5d195d5cbc"",""threadId"":""1a2284e1d6995",gmail_cred11788539
+2026-12-03T16:56:20.213684+00:00,connect@namastateofmind.com,Namastate of Mind,SENT,"{""id"":""1a23cd5e2d4633d3"",""threadId"":""1a2284e02423c",gmail_cred11788539
+2026-12-03T16:56:24.744725+00:00,tab@tabpilates.com,Tabpilates & Bodyworks Center Inc,SENT,"{""id"":""1a23cd5f5e3fecfd"",""threadId"":""1a2284de9d224",gmail_cred11788539
