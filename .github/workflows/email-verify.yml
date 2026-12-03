@@ -12,9 +12,6 @@ on:
     paths:
       - "tools/verify_queue.txt"
       - "tools/smtp_verify.py"
-  schedule:
-    # Wednesdays 09:30 UTC
-    - cron: "30 9 * * 3"
 
 jobs:
   verify:
